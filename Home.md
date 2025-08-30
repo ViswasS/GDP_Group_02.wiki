@@ -1,5 +1,7 @@
 # Welcome to the EdgeCare-Triage wiki!
 
+***
+
 Date: Wednesday, 08/27/2025,
 Time: 07:00 PM,
 Location: Zoom meetings
@@ -7,10 +9,10 @@ Location: Zoom meetings
 
 **1. Attendees**
 
-* Viswas Setty
-* Himaja Kaishetty
-* Vamshi Krishna Balupari
-* Tharun Guda
+1. Viswas Setty
+1. Himaja Kaishetty
+1. Vamshi Krishna Balupari
+1. Tharun Guda
 
 
 **2. Meeting Agenda**
@@ -48,6 +50,9 @@ A clear problem statement and scope for the project.
 User requirements list gathered through brainstorming.
 Initial wireframe sketches or workflow diagrams.
 Questions for the client about resource constraints and data availability.
+
+
+***
 
 
 **6. Next Meeting:**
