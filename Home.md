@@ -1,11 +1,11 @@
-Welcome to the EdgeCare-Triage wiki!
+# Welcome to the EdgeCare-Triage wiki!
 
-Date: Wednesday, 08/27/2025
-Time: 07:00 PM
+Date: Wednesday, 08/27/2025,
+Time: 07:00 PM,
 Location: Zoom meetings
 
 
-1. Attendees
+**1. Attendees**
 
 * Viswas Setty
 * Himaja Kaishetty
@@ -13,7 +13,7 @@ Location: Zoom meetings
 * Tharun Guda
 
 
-2. Meeting Agenda
+**2. Meeting Agenda**
 
 * Review of project topic (#1, #2, #3, #4, #5).
 * Assigning responsibilities for initial research.
@@ -22,7 +22,7 @@ Location: Zoom meetings
 * Schedule the next group meeting.
 
 
-3. Questions Asked & By Whom
+**3. Questions Asked & By Whom**
 
 Viswas: What is the expected level of technical depth in the presentation?
 
@@ -33,7 +33,7 @@ Vamsi: Should we focus more on user experience or backend implementation for the
 Tharun: Will the client provide any additional datasets/resources?
 
 
-4. Answers Given & By Whom
+**4. Answers Given & By Whom**
 
 Himaja: The instructor emphasized prioritizing clear requirements over implementation in the first demo.
 
@@ -42,7 +42,7 @@ Viswas: Shared that we only need wireframes or conceptual workflows at this stag
 Group Consensus: Client feedback will clarify resource availability, so no assumption yet.
 
 
-5. Action Items (What to Show the Client Next)
+**5. Action Items (What to Show the Client Next)**
 
 A clear problem statement and scope for the project.
 User requirements list gathered through brainstorming.
@@ -50,8 +50,8 @@ Initial wireframe sketches or workflow diagrams.
 Questions for the client about resource constraints and data availability.
 
 
-6. Next Meeting
+**6. Next Meeting:**
 
-Date: 09/10/2025
-Time: 09:00 AM
+Date: 09/10/2025,
+Time: 09:00 AM,
 Location: In-person
