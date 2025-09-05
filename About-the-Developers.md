@@ -15,8 +15,8 @@ This page introduces the development team behind EdgeCare-Triage.
 ## Developer 2: Himaja Kaishetty
 - **GitHub Username:** HimajaK2306
 - **GitHub Profile:** [HimajaK2306 Profile Page](https://github.com/HimajaK2306)
-- **Strengths:** [add here]  
-- **Interests:** [add here]  
+- **Strengths:** Web development and programming languages like java, C, Python  
+- **Interests:** PHP, Django, Bootstrap, Android Studio, machine learning and deep learning 
 
 ---
 
@@ -28,7 +28,7 @@ This page introduces the development team behind EdgeCare-Triage.
 
 ---
 
-## Developer 4: Vamsi Krishna Balupari
+## Developer 4: Vamshi Krishna Balupari
 - **GitHub Username:** Vamshi6665 
 - **GitHub Profile:** [Vamshi6665 Profile Page](https://github.com/Vamshi6665)  
 - **Strengths:** Strong expertise in Power BI and data visualization, with experience building scalable, real-time dashboards.
