@@ -10,18 +10,18 @@ Patients often face delays and uncertainty when deciding whether they need to se
 
 **Patient Mobile App**
 
-Symptom questionnaire input
+*Symptom questionnaire input
 
-Rash photo capture using the device camera
+*Rash photo capture using the device camera
 
-AI-based triage result displayed within 10 seconds
+*AI-based triage result displayed within 10 seconds
 
 **Doctor Portal**
 
-Secure access to patient triage reports
+*Secure access to patient triage reports
 
-Ability to confirm or override results
+*Ability to confirm or override results
 
-Patient history view with editing features
+*Patient history view with editing features
 
 
