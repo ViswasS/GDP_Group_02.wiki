@@ -1,4 +1,5 @@
 **1)Brief summary of the problem:**
+
 EdgeCare Triage is a mobile and web application that uses Edge Artificial Intelligence (AI) which helps patients to pre-screen their symptoms before visiting a doctor. This app runs lightweight AI models directly on the device, ensuring fast results and data privacy without requiring internet-based processing.
 
 2)**Motivation for solving the problems: how will this improve the client's workflow?**
