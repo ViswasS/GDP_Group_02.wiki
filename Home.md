@@ -8,8 +8,8 @@ Location: Zoom meetings
 
 
 ## Pages
-- [Project Overview](Project-Overview)
-- [Data & Methodology](Data-and-Methodology)
+<!-- [Project Overview](Project-Overview)
+- [Data & Methodology](Data-and-Methodology) -->
 - [About the Developers](https://github.com/ViswasS/GDP_Group_02/wiki/About-the-Developers)
 
 **1. Attendees**
