@@ -7,13 +7,17 @@ Time: 07:00 PM,
 Location: Zoom meetings
 
 
+## Pages
+- [Project Overview](Project-Overview)
+- [Data & Methodology](Data-and-Methodology)
+- [About the Developers](https://github.com/ViswasS/GDP_Group_02/wiki/About-the-Developers)
+
 **1. Attendees**
 
 1. Viswas Setty
 1. Himaja Kaishetty
 1. Vamshi Krishna Balupari
 1. Tharun Guda
-
 
 **2. Meeting Agenda**
 
