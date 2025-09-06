@@ -38,11 +38,10 @@ This page introduces the development team behind EdgeCare-Triage.
 - **GitHub Profile:** [Vamshi6665 Profile Page](https://github.com/Vamshi6665)  
 - **Strengths:** Strong expertise in Power BI and data visualization, with experience building scalable, real-time dashboards.
                  Skilled in SQL and data modeling, optimizing performance and accessibility across large datasets.
-                 Proficient in automation tools (Power Automate, RPA, SharePoint workflows) to streamline business processes.
+                 Proficient in automation tools like Power Automate, RPA, SharePoint workflows to streamline business processes.
                  Ability to translate business needs into actionable insights, ensuring stakeholder alignment and measurable impact.
-- **Interests:** Exploring advanced analytics and AI integration in BI tools (e.g., predictive insights with Power BI + Python).
+- **Interests:** Exploring advanced analytics and AI integration in BI tools.
                  Expanding expertise in ML models for scalable data solutions.
-                 Contributing to open-source analytics projects and experimenting with GitHub-hosted dashboards/tools.
                  Continuous learning in data storytelling, visualization best practices, and user experience design.
 
 
