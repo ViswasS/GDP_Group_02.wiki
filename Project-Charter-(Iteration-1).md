@@ -1,4 +1,4 @@
-***1. Brief summary of the problem:***
+**1. Brief summary of the problem:**
 
 EdgeCare Triage is an AI-powered app that has been designed to provide patients with a preliminary assessment of their health problems, particularly skin-related problems such as rashes. The moment a patient detects unusual skin manifestations, the app allows them to input related information, which AI processes using sophisticated analysis methods. Based on the analysis, EdgeCare Triage identifies the likely nature of the rash or skin problem and provides detailed insights into safe precautionary action and recovery procedures.
 
@@ -6,7 +6,7 @@ The primary purpose of EdgeCare Triage is to inform patients about the condition
 
 To healthcare professionals, the app generates well-structured triage reports on the patient's symptoms and AI-driven assessment, enabling doctors to streamline consultations and make educated decisions more efficiently. Overall, EdgeCare Triage is a reliable starting point in patient care, promoting awareness, prevention, and timely medical attention where needed.
 
- ***2. Motivation for solving the problems: how will this improve the client's workflow?***
+ **2. Motivation for solving the problems: how will this improve the client's workflow?**
 
 The principal motive for the creation of EdgeCare Triage is to keep patients informed about their health conditions in a timely manner, particularly when it is not possible to have direct access to the doctor. By providing an AI-predicated first opinion, the app educates patients about their symptoms, possible illnesses, and safety precautions. The app enables patients to take precautionary steps towards their health, discarding uncertainty and fear.
 
@@ -15,7 +15,7 @@ In addition, the application allows for timely recognition of the potential for 
 From the patient's perspective, the process is improved immensely: triage reports in a proper format are delivered to physicians in advance, allowing them to assess the need and priority of each case at once. It reduces unnecessary consultations, streamlines clinical decision-making, and allows health workers to address patients who require urgent care. Overall, EdgeCare Triage increases efficiency, promotes preventive care, and improves collaboration between patients and health workers.
 
 
-***3. A brief rundown of the required functionality or a link to your functional requirements document***
+**3. A brief rundown of the required functionality or a link to your functional requirements document**
 
 **Required Capabilities: EdgeCare Triage**
 
