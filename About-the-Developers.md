@@ -15,16 +15,21 @@ This page introduces the development team behind EdgeCare-Triage.
 ## Developer 2: Himaja Kaishetty
 - **GitHub Username:** HimajaK2306
 - **GitHub Profile:** [HimajaK2306 Profile Page](https://github.com/HimajaK2306)
-- **Strengths:** Web development and programming languages like java, C, Python  
-- **Interests:** PHP, Django, Bootstrap, Android Studio, machine learning and deep learning 
+- **Strengths:** Web development and programming languages like Java, C, Python  
+- **Interests:** PHP, Django, Bootstrap, Android Studio, machine learning, and deep learning 
 
 ---
 
 ## Developer 3: Tharun Guda
 - **GitHub Username:** Tharun7075  
 - **GitHub Profile:** [Tharun7075 Profile Page](https://github.com/Tharun7075)  
-- **Strengths:** [add here]  
-- **Interests:** [add here]  
+- **Strengths:** I'm skilled in HTML, CSS, JavaScript, ReactJS, and MongoDB, and I also have a solid grasp of Java and Python. I've got experience in
+                 creating responsive, modern, and interactive web applications. One of my standout projects was a 3D website that really showcased my 
+                 advanced frontend skills.
+- **Interests:** Passionate about frontend development and creating engaging user interfaces.
+                 Exploring web animations, 3D design, and interactive experiences.Interested in combining AI with web development to build smart 
+                 applications.Enthusiastic about working on real-world projects that improve user experience and efficiency.Keen to learn new frameworks 
+                 and libraries to stay current with industry trends.
 
 ---
 
