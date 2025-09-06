@@ -19,13 +19,13 @@ From the patient's perspective, the process is improved immensely: triage report
 
 **Required Capabilities: EdgeCare Triage**
 
-*Symptom Entry and Data Capture*
+1. Symptom Entry and Data Capture
 
 * It is possible for users to input their symptoms, here skin conditions such as rashes, through an user-friendly interface.
 
 * The app is capable of capturing additional information such as images.
 
-*AI-Based Analysis and Condition Judgment*
+2. AI-Based Analysis and Condition Judgment
 
 * The app interprets the input data through AI-based algorithms.
 
@@ -33,25 +33,25 @@ From the patient's perspective, the process is improved immensely: triage report
 
 * Assesses the severity and risk factor of the condition.
 
-*Patient Guidance and Precautionary Actions*
+3. Patient Guidance and Precautionary Actions
 
 * Delivers personalized self-care guidance, actions of recovery, and precautionary actions according to the diagnosed condition.
 
 * Instructs the patient on the sickness, potential complications, and when to seek expert medical care.
 
-*Triage Reporting for Physicians*
+4. Triage Reporting for Physicians
 
 * Reports organized summaries of patient feedback, AI interpretation, and severity rating.
 
 * Facilitates physicians to quickly understand the condition of the patient before consultation, enhancing work process and decision-making.
 
-*Accessibility and Anytime Access*
+5. Accessibility and Anytime Access
 
 * Functional in-device so that the patient can utilize it anywhere, at any time, even in circumstances when no doctor is around.
 
 * Enables rapid response to calm down the anxiety and confusion of the patient.
 
-*Alerts for Serious Cases*
+6. Alerts for Serious Cases
 
 * Labels high-priority or prolonged conditions to notify the patient and doctor.
 
