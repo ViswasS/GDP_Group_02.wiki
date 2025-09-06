@@ -44,13 +44,13 @@ Professor: Emphasized that precision of images is critical for training effectiv
 
 **5. Actionable Items (What to Show the Client Next)**
 
-Develop a clear scope document defining the problem boundaries and initial focus areas for the project.
+* Develop a clear scope document defining the problem boundaries and initial focus areas for the project.
 
-Conduct research on potential data sources (public repositories, open-source datasets, or client-provided data) and prepare a list of feasible options.
+* Conduct research on potential data sources (public repositories, open-source datasets, or client-provided data) and prepare a list of feasible options.
 
-Define data quality requirements, such as accuracy of labels, completeness of metadata, image clarity, and consistency across samples.
+* Define data quality requirements, such as accuracy of labels, completeness of metadata, image clarity, and consistency across samples.
 
-Outline a data preprocessing and refinement plan, including steps like cleaning, annotation, normalization, and augmentation to prepare the dataset for machine learning models.
+* Outline a data preprocessing and refinement plan, including steps like cleaning, annotation, normalization, and augmentation to prepare the dataset for machine learning models.
 
 **6. Next Meeting Timeline:** 
 
