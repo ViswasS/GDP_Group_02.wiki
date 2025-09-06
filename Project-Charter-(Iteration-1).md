@@ -1,10 +1,6 @@
 **1. Brief summary of the problem:**
 
-EdgeCare Triage is an AI-powered app that has been designed to provide patients with a preliminary assessment of their health problems, particularly skin-related problems such as rashes. The moment a patient detects unusual skin manifestations, the app allows them to input related information, which AI processes using sophisticated analysis methods. Based on the analysis, EdgeCare Triage identifies the likely nature of the rash or skin problem and provides detailed insights into safe precautionary action and recovery procedures.
-
-The primary purpose of EdgeCare Triage is to inform patients about the condition of disease before they consulting a doctor. By providing accurate first opinions and concise self-care directions, the app allows patients to manage minor conditions in a safe way, reduces unnecessary clinic visits, and increases overall confidence in managing one's own health.
-
-To healthcare professionals, the app generates well-structured triage reports on the patient's symptoms and AI-driven assessment, enabling doctors to streamline consultations and make educated decisions more efficiently. Overall, EdgeCare Triage is a reliable starting point in patient care, promoting awareness, prevention, and timely medical attention where needed.
+EdgeCare Triage is a symptom entry and image analysis artificial intelligence-driven application that helps patients assess skin-related conditions like rashes. It provides safe self-care recommendations, avoids unnecessary clinic visits, and boosts patient confidence. It also generates organized triage reports, allowing for faster, better-informed decisions for physicians and overall efficiency in healthcare.
 
  **2. Motivation for solving the problems: how will this improve the client's workflow?**
 
