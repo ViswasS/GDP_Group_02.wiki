@@ -1,0 +1,7 @@
+Currently, the process of determining whether a patient requires medical treatment has some deficiencies and inefficiencies. Patients may delay consulting a doctor because they are unsure of the severity of their symptoms. This leads to hospitalization for more severe conditions or even delayed treatment of serious conditions. Physicians also take time on treating trivial cases that could have been pre-screened. Below is a detailed description of each end user.
+
+**Patients:**
+Patients often struggle to appreciate the severity of their symptoms. Patients lack access to reliable, confidential, and fast pre-screening tools. Thus, they either skip important warning signs or visit physicians unnecessarily with complaints that are not important. Patients also worry about privacy when visiting online symptom checkers because most run data on third-party servers.
+
+**Doctors:**
+Doctors are faced with inefficiencies in pre-screening patients. They are forced to invest time evaluating cases that could have been pre-screened quickly beforehand, which takes away from the time devoted to more critical patients. They are not able to see pre-screening results quickly without a merged system, and they are unable to override or approve results easily from a central platform. This leads to duplicate work and slowed-down decision-making.
