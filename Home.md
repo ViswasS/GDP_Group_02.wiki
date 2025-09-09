@@ -10,7 +10,9 @@ Location: Zoom meetings
 ## Pages
 <!-- - [Data & Methodology](Data-and-Methodology) -->
 - [About the Developers](https://github.com/ViswasS/GDP_Group_02/wiki/About-the-Developers)
+- [Client meeting #0](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-0)
 - [Client Meeting #1](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-1)
 - [Problem Statement](https://github.com/ViswasS/GDP_Group_02/wiki/Problem-Statement)
 - [Project Charter](https://github.com/ViswasS/GDP_Group_02/wiki/Project-Charter-(Iteration-1))
+
 
