@@ -1,4 +1,4 @@
-Project Functional Requirements: Viswas Setty, Himaja Kaishetty, Vamshi Balupari, Tharun Guda
+Project Functional Requirements: Viswas Setty, Himaja Kaishetty, Vamshi Krishna Balupari, Tharun Guda
 
 Edgecare Triage - 
 
