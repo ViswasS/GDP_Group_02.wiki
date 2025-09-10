@@ -6,17 +6,16 @@ Edgecare Triage -
 
 The system SHALL:
 
-Allow patients to get answer to the symptom-related questions through a mobile or web interface.
+* Allow patients to answer symptom questions through a web or mobile interface.
 
-Enable patients to upload or capture images of their rash or affected area.
+* Allow patients to upload or photograph their rash or affected area.
 
-Run an AI model on-device to classify the image and generate a triage result within 10 seconds.
+* Conduct an AI model to classify the image and generate a triage result within 10 seconds.
 
-Display the triage result clearly to the patient (e.g., "Seek care", "Monitor at home").
+* Display the triage result clearly to the patient (e.g., "Seek care", "Monitor at home").
 
-Store patient triage results securely on the device and/or in a database for doctor access.
+* Securely store patient triage results on the device and/or in a database for physician access.
 
-Provide doctors with a secure portal to view patient triage history.
+* Provide doctors with a secure portal to look at the history of patient triage.
 
-Allow doctors to confirm, override, or comment on AI-generated triage results.
-
+Allow doctors to confirm, override, or comment on AI-powered triage results.
