@@ -18,4 +18,4 @@ The system SHALL:
 
 * Provide doctors with a secure portal to look at the history of patient triage.
 
-Allow doctors to confirm, override, or comment on AI-powered triage results.
+* Allow doctors to confirm, override, or comment on AI-powered triage results.
