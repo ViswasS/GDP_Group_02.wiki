@@ -1,3 +1,6 @@
+Date: Wednesday, 09/10/2025, Time: 09:00 AM, Location: In-person
+***
+
 **1. Attendees**
 
 Viswas Setty
