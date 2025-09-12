@@ -4,7 +4,7 @@ Edgecare Triage -
 
 **Functional Requirements**
 
-The system SHALL:
+**The system SHALL:**
 
 * The system SHALL allow patients to answer symptom questions through a web or mobile interface.
 
@@ -20,7 +20,7 @@ The system SHALL:
 
 * The system SHALL allow doctors to confirm, override, or comment on AI-powered triage results.
 
-The system SHOULD:
+**The system SHOULD:**
 
 * The system SHOULD accept standard format images (JPG, PNG), permit questionnaires in multiple languages, and provide accessibility options such as voice input and large text size.
 
@@ -34,7 +34,7 @@ The system SHOULD:
 
 * The system SHOULD enable physicians to view structured triage reports, annotate, override AI-produced report output, download reports, and optionally conduct teleconsultations.
 
-The system MAY:
+**The system MAY:**
 
 * The system MAY recommend future actions such as scheduling a doctor's visit, OTC medication use, or lifestyle changes.
 
