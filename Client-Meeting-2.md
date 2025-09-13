@@ -34,7 +34,7 @@ Tharun: Do we need to prepare evaluation metrics for the models at this stage?
 
 Professor: Continue with skin conditions for now; expanding too early will dilute focus.
 
-Professor: Using augmented or synthetic data is acceptable for early demos, but make clear it’s not final.
+Professor: In the early stages, it is acceptable to utilize synthetic or augmented datasets to illustrate the concept, as long as it is clear they do not represent the final production data.
 
 Professor: The next demo should focus more on clear workflows and conceptual clarity rather than full implementation.
 
