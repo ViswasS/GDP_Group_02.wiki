@@ -1,4 +1,4 @@
-1. Attendees
+**1. Attendees**
 
 Viswas Setty
 
@@ -10,7 +10,7 @@ Tharun Guda
 
 Professor Mark Chai
 
-2. Meeting Agenda
+**2.Meeting Agenda**
 
 * Clarify dataset acquisition progress.
 
@@ -20,7 +20,7 @@ Professor Mark Chai
 
 * Confirm documentation requirements for the further procedure.
 
-3. Questions Asked & By Whom
+**3. Questions Asked & By Whom**
 
 Viswas: Are we on the right track with focusing on skin conditions, or do we need to broaden the scope?
 
@@ -30,7 +30,7 @@ Vamshi Krishna: What level of technical implementation is expected in the next p
 
 Tharun: Do we need to prepare evaluation metrics for the models at this stage?
 
-4. Answers Given & By Whom
+**4. Answers Given & By Whom**
 
 Professor: Continue with skin conditions for now; expanding too early will dilute focus.
 
@@ -41,7 +41,7 @@ Professor: The next demo should focus more on clear workflows and conceptual cla
 Professor: Evaluation metrics can be noted but don’t need to be deeply implemented yet.
 
 
-5. Actionable Items (What to Show the Client Next)
+**5. Actionable Items (What to Show the Client Next)**
 
 * Narrow disease scope and finalize a small set of conditions.
 
@@ -52,6 +52,6 @@ Professor: Evaluation metrics can be noted but don’t need to be deeply impleme
 * Add a section on planned evaluation metrics for later phases.
 
 
-6. Next Meeting Timeline:
+**6. Next Meeting Timeline:**
 
 Date: 09/17/2025, Time: 09:00 AM, Location: In-person
