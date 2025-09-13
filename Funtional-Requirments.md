@@ -47,3 +47,9 @@ Edgecare Triage -
 * The system MAY facilitate teleconsultation through optional video or chat consults with physicians and patients directly from within the app.
 
 * The system MAY support multi-language and regional customization through the alteration of questionnaires and recommendations for use in different cultures and healthcare systems.
+
+**The system SHALL NOT:**
+
+* The system SHALL NOT  store user passwords in plain text.
+* The system SHALL NOT  disclose patient health information to third parties without explicit patient consent.
+* The system SHALL NOT  only do AI inference in the cloud if absolutely necessary, to preserve privacy.
