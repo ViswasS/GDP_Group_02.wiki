@@ -14,6 +14,8 @@ Physicians have significant inefficiencies in handling patient flow. They spend 
 
 
 **9/17/2025-- updated**
+
+
 **Patient Awareness & Trust Issues**
 
 * Patients are hesitant to use pre-screening tools due to privacy and data protection concerns.
