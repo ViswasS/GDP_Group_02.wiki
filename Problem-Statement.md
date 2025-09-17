@@ -11,3 +11,31 @@ Patients typically struggle to understand the severity of their symptoms. As muc
 
 **Doctors:**
 Physicians have significant inefficiencies in handling patient flow. They spend much of their time with marginal or non-emergency patients that need to have been pre-screened, taking away time from more severe patients. Physicians cannot easily review pre-screening data, validate or override findings, or seamlessly incorporate triage reports into diagnosis without an integrated system. This duplication of effort leads to late consultation, administrative burden, and delays in the provision of care to patients who indeed need urgent attention. Physicians thus need a solution that provides decision-ready reports, efficient case triaging, and automated workflows to improve time management as well as patient outcomes.
+
+**Patient Awareness & Trust Issues**
+
+* Patients are hesitant to use pre-screening tools due to privacy and data protection concerns.
+
+* Fear of misuse of sensitive images of health (e.g., skin rashes) keeps early action at bay.
+
+* Many patients ignore early warning signals or delay seeking treatment, potentially worsening ailments.
+
+**Delayed or Inappropriate Consultations**
+
+* Extremely minor conditions are usually brought to clinics by patients.
+
+* Severe symptoms, on the other hand, will not be detected until they get worse, which leads to delayed hospitalization.
+
+**Doctor Workload & Time Management**
+
+* Physicians waste valuable time on frivolous or emergency-free cases instead of pouring heart and soul into vital patients.
+
+* Insufficient formal triage reports force physicians to repeat effort by repeating the same symptoms.
+
+**Technology Shortfalls**
+
+* Existing symptom-checker apps rely on third-party servers, exposing them to security and privacy risks.
+
+* Limited hospital system integration means pre-screening findings are not easily accessible for use at consultations.
+
+* Current AI models have the potential to be opaque and inconsistent, decreasing patient trust in their counsel.
