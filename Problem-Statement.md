@@ -13,7 +13,7 @@ Patients typically struggle to understand the severity of their symptoms. As muc
 Physicians have significant inefficiencies in handling patient flow. They spend much of their time with marginal or non-emergency patients that need to have been pre-screened, taking away time from more severe patients. Physicians cannot easily review pre-screening data, validate or override findings, or seamlessly incorporate triage reports into diagnosis without an integrated system. This duplication of effort leads to late consultation, administrative burden, and delays in the provision of care to patients who indeed need urgent attention. Physicians thus need a solution that provides decision-ready reports, efficient case triaging, and automated workflows to improve time management as well as patient outcomes.
 
 
-**9/17/2025-- updated**
+# 9/17/2025-- updated
 
 
 **Patient Awareness & Trust Issues**
