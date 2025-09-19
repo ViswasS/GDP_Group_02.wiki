@@ -30,7 +30,7 @@
 
 **Prototype Output:** Mock result text + sample precautionary advice (static or rule-based).
 
-##5. Basic Doctor Portal
+## 5. Basic Doctor Portal
 
 **Description:** Secure login page (basic auth) where doctors can view patient submissions.
 
