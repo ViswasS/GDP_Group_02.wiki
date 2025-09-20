@@ -27,6 +27,7 @@ Option to share report with doctor
 # Use Case 2 (Severe Condition): Send a Skin Complaint
 
 **Objective:** Patient sends a skin complaint that indicates high severity.
+
 **Actor:** Patient
 
 **Inputs:**
@@ -49,5 +50,30 @@ Direct option to share the report with a doctor right away
 
 <img width="1740" height="534" alt="image" src="https://github.com/user-attachments/assets/0c8abbdb-bb7b-4bf7-b341-9dd26bf7ff4a" />
 
+# Use Case 3: Review a Skin Complaint
+
+**Objective:** Doctor reviews and manages a patient’s submitted complaint.
+
+**Actor:** Doctor
+
+**Inputs:**
+
+Patient’s submitted report (text, photo, or voice description).
+
+System-provided triage advice and severity level.
+
+**System Actions:**
+
+Authenticate doctor login securely.
+
+Retrieve and display the patient’s complaint with details and history.
+
+Allow the doctor to validate or override the system’s triage advice.
+
+Record the doctor’s notes and decisions for future reference.
+
+**Outputs:**
+
+Updated case status
 
 <img width="1577" height="466" alt="image" src="https://github.com/user-attachments/assets/414398c6-0589-46e5-a772-287df9750348" />
