@@ -1,4 +1,4 @@
-![alt](url)# Use Case 1: Send a Skin Complaint (Text)
+# Use Case 1: Send a Skin Complaint (Text)
 **Objective:** Patient sends a skin complaint by text.
 
 **Actor:** Patient
