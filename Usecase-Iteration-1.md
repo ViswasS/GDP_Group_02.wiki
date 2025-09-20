@@ -46,3 +46,5 @@ Generate an urgent recommendation to consult a doctor immediately and log the ca
 Clear warning message: “Your symptoms may require urgent medical attention. Please consult a doctor.”
 
 Direct option to share the report with a doctor right away
+
+<img width="1746" height="533" alt="image" src="https://github.com/user-attachments/assets/1e82b212-33d7-4a4f-a8f6-e65455a5f609" />
