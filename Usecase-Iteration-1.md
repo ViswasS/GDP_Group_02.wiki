@@ -1,11 +1,11 @@
-# Use Case 1: Send a Skin Complaint (Text)
-**Objective:** Patient sends a skin complaint by text.
+# Use Case 1: Send a Skin Complaint 
+**Objective:** Patient sends a skin complaint
 
 **Actor:** Patient
 
 **Inputs:**
 
-Text description of the skin condition (location, duration, pain/itch scale, recent changes).
+Description of the skin condition (location, duration, pain/itch scale, recent changes).
 
 **System Actions:**
 
