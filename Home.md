@@ -17,5 +17,5 @@ Location: Zoom meetings
 - [Project Charter](https://github.com/ViswasS/GDP_Group_02/wiki/Project-Charter-(Iteration-1))
 - [Functional Requirements](https://github.com/ViswasS/GDP_Group_02/wiki/Functional-Requirements)
 - [Proposed-List-of-Prototypes](https://github.com/ViswasS/GDP_Group_02/wiki/Proposed-List-of-Prototypes)
-- [Usecase-Iteration 1]
+- [Usecase-Iteration 1](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-1)
 
