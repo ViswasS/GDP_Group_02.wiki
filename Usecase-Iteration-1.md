@@ -9,20 +9,18 @@ Text description of the skin condition (location, duration, pain/itch scale, rec
 
 **System Actions:**
 
-Validate input (required fields, length, image quality checks).
+Validate and securely store the patient’s text input.
 
-Store report securely (edge-only by default; upload to server only with patient's permission).
+Review the submitted details to check severity of the condition.
 
-Conduct on-device pre-screening:
+Generate triage advice and log the case in patient history.
 
-Run an edge AI model on text + image.
+**Outputs:**
 
-Apply red-flag detection rules for urgent cases.
+Patient confirmation message.
 
-Generate triage advice (e.g., "self-care" vs. "seek medical attention").
+Visible advice shown overtly.
 
-Allow sharing with the doctor (with the patient's consent).
-
-Log entry in patient's history.
+Option to share report with doctor
 
 ![WhatsApp Image 2025-09-19 at 20 21 01_8bb81fdd](https://github.com/user-attachments/assets/a0e054d2-f24e-4360-b5dc-9ee561dd42c7)
