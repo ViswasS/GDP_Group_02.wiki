@@ -1,75 +1,18 @@
-## 1 Symptom Questionnaire Interface
+**Project Description:**
 
-**Description:** A simple mobile/web form where patients answer structured questions (itchiness, duration, pain level, etc.).
+EdgeCare Triage is a mobile and web app that allows patients to submit basic symptom information and an image of a rash or affected area. Using on-device AI, the app analyzes patient-provided images and symptom inputs to deliver fast and private triage results. It also provides doctors with a centralized portal to view patient history, confirm or override results, and improve efficiency in clinical decision-making.
 
-**Goal:** Collect standardized symptom input.
+### Symptom Input Prototype
+A simple and user-friendly mobile/web form where patients can answer a small set of questions about their symptoms, such as duration, severity, and other related details. The form will be designed to be quick and easy to fill out.
 
-**Prototype Output:** Store inputs in a lightweight backend or local database.
+**Goal:** Show that the system can successfully capture patient input in a structured format and store it for later use in the triage process. This ensures that symptom information can be combined with image data during analysis.
 
-## 2. Image Upload & Preview Component
+### Image Upload Prototype
+A basic but functional feature that lets patients either take a photo using their camera or upload an existing image of the affected area. The prototype will include a preview option so patients can preview their image before submitting it.
 
-**Description:** Patients can capture or upload a photo of their skin condition and preview it.
+**Goal:** Demonstrate that the app can successfully capture and display the patient’s image, which will serve as an input to the AI model for further analysis. This is an important first step toward implementing image-based classification.
 
-**Goal:** Validate usability of image capture for future AI processing.
+### Mock AI Result
+A simple placeholder feature that takes the patient’s submitted data (symptoms and image) and generates a mock triage result. This version will not yet use a fully trained AI model but will simulate how the output might look by showing results such as “Seek Care” or “Monitor at Home,” along with basic precautionary steps.
 
-**Prototype Output:** Uploaded image displayed on screen, linked with symptom entry.
-
-## 3. Mock AI Triage Response (Stub Integration)
-
-**Description:** A placeholder classifier simulates AI output (using mock rules or a lightweight pre-trained model).
-
-**Goal:** Test UI responsiveness and flow without needing a production-ready AI.
-
-**Prototype Output:** Displays basic outcomes like “Monitor at home” or “Seek care” with a dummy confidence score.
-
-## 4. Triage Result Display
-
-**Description:** Patient sees a structured triage result.
-
-**Goal:** Design a clear, user-friendly result page.
-
-**Prototype Output:** Mock result text + sample precautionary advice (static or rule-based).
-
-## 5. Basic Doctor Portal
-
-**Description:** Secure login page (basic auth) where doctors can view patient submissions.
-
-**Goal:** Give doctors access to triage data for testing workflows.
-
-**Prototype Output:** Displays dummy patient entries with symptom, image preview, and mock triage result.
-
-## 6. Database & Data Handling Prototype
-
-**Description:** Schema for storing patient inputs, image paths, and triage outcomes.
-
-**Goal:** Demonstrate secure handling of test data.
-
-**Prototype Output:** Store and retrieve sample cases.
-
-## 7. Navigation & Workflow Integration
-
-**Description:** Clickable prototype connecting patient flow → image upload → triage result → doctor view.
-
-**Goal:** Validate smooth end-to-end usability.
-
-**Prototype Output:** Functional mock workflow using test data.
-
-## 8. Documentation & Wiki
-
-**Description:** Keep GitHub Wiki updated with prototype progress, design choices, and architecture diagrams.
-
-**Goal:** Ensure project is well-documented for future expansion.
-
-**Prototype Output:** Updated wiki pages with system flow diagrams and evaluation notes.
-
-## Scope & Limitations
-
-### In Scope (Semester):
-
-* Functional prototype simulating triage workflow.
-
-* Basic doctor and patient interfaces.
-
-* Mock AI triage with placeholder outputs.
-
-* Database prototype for storing structured cases.
+**Goal:** Provide a clear proof-of-concept that the system can process input data and return a result to the patient within a few seconds, giving an early idea of how the full AI integration will work in future iterations.
