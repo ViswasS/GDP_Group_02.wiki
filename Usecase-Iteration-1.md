@@ -50,3 +50,4 @@ Direct option to share the report with a doctor right away
 <img width="1740" height="534" alt="image" src="https://github.com/user-attachments/assets/0c8abbdb-bb7b-4bf7-b341-9dd26bf7ff4a" />
 
 
+<img width="1577" height="466" alt="image" src="https://github.com/user-attachments/assets/414398c6-0589-46e5-a772-287df9750348" />
