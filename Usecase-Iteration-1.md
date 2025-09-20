@@ -47,4 +47,5 @@ Clear warning message: “Your symptoms may require urgent medical attention. Pl
 
 Direct option to share the report with a doctor right away
 
-<img width="1746" height="533" alt="image" src="https://github.com/user-attachments/assets/1e82b212-33d7-4a4f-a8f6-e65455a5f609" />
+<img width="1827" height="646" alt="image" src="https://github.com/user-attachments/assets/8dd253c7-c033-4307-903a-7c7b29252d02" />
+
