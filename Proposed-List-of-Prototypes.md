@@ -1,4 +1,4 @@
-###Project Description:###
+### Project Description:
 
 EdgeCare Triage is a mobile and web app that allows patients to submit basic symptom information and an image of a rash or affected area. Using on-device AI, the app analyzes patient-provided images and symptom inputs to deliver fast and private triage results. It also provides doctors with a centralized portal to view patient history, confirm or override results, and improve efficiency in clinical decision-making.
 
