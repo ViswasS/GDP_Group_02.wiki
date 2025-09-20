@@ -17,8 +17,6 @@ Generate triage advice and log the case in patient history.
 
 **Outputs:**
 
-Patient confirmation message.
-
 Visible advice shown overtly.
 
 Option to share report with doctor
