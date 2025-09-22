@@ -21,7 +21,7 @@
 
 * The system SHALL allow doctors to confirm, override, or comment on AI-powered triage results.
 
-* Updated
+**Updated**
 
 * The system SHALL allow patients to update or correct demographic information (e.g., gender, age, allergies, known conditions).
 
