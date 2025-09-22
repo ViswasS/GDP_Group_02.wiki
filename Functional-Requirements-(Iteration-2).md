@@ -2,9 +2,9 @@ EdgeCare-Triage
 
 Team Members: Himaja Kaishetty, Tharun Guda, Viswas Setty, Vamshi Krishna Balupari
 
-Functional Requirements
+**Functional Requirements**
 
-The system SHALL:
+**The system SHALL:**
 
 * The system SHALL allow patients to update or correct demographic information (e.g., gender, age, allergies, known conditions).
 
