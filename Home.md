@@ -18,4 +18,5 @@ Location: Zoom meetings
 - [Functional Requirements](https://github.com/ViswasS/GDP_Group_02/wiki/Functional-Requirements-(Iteration-1))
 - [Proposed-List-of-Prototypes](https://github.com/ViswasS/GDP_Group_02/wiki/Proposed-List-of-Prototypes)
 - [Usecase-Iteration 1](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-1)
+- [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2)
 
