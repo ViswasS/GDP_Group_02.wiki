@@ -1,4 +1,4 @@
-##Investigation: Requirements Engineering
+## Investigation: Requirements Engineering
 
 The EdgeCare Triage project requires a methodical process in ensuring patient needs and clinical expectations are met. The goal is to have clearly stated functional and non-functional requirements that guide the system development, as well as define constraints such as availability of datasets, ethical use of medical data, and technical viability.
 
