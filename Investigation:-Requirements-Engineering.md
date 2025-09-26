@@ -1,69 +1,69 @@
-## Investigation: Requirements Engineering
+##Investigation: Requirements Engineering
 
-The EdgeCare Triage project requires a structured approach to ensure that both patient needs and clinical expectations are met. The goal is to clearly define the functional and non-functional requirements that guide the system’s development, while also identifying constraints such as dataset availability, ethical use of medical data, and technical feasibility.
+The EdgeCare Triage project requires a methodical process in ensuring patient needs and clinical expectations are met. The goal is to have clearly stated functional and non-functional requirements that guide the system development, as well as define constraints such as availability of datasets, ethical use of medical data, and technical viability.
 
 **1. Problem Understanding**
 
-Patients often experience uncertainty when deciding whether to seek medical care. This results in:
+Patients tend to feel ambiguous when they choose to seek medical care. This results in:
 
 Delayed consultations and worsening conditions.
 
-Unnecessary clinic visits that burden healthcare providers.
+Useless clinic visits that burden healthcare practitioners.
 
-Lack of awareness about precautionary measures or self-care.
+Lack of awareness of precautionary procedures or self-management.
 
-Doctors, on the other hand, lack structured pre-screening data that could streamline decision-making.
+Physicians, on the other hand, lack pre-screening information with structured format that might ease decision-making.
 
 **2. Stakeholder Goals**
 
-Patients: Gain an initial understanding of their condition, receive self-care guidance, and know when to seek professional care.
+Patients: Receive a preliminary assessment of their condition, receive referred to self-care, and know when to see a professional.
 
-Doctors: Access structured triage reports with severity classification to save time in consultations.
+Physicians: Obtain structured triage reports with severity grading to reduce consultation time.
 
-Healthcare Systems: Reduce unnecessary visits and optimize resources.
+Healthcare Systems: Reduce unnecessary visits and maximize utilization.
 
 **3. Functional Requirements**
 
-Ability to upload images of skin conditions.
+Image upload feature for skin condition photos.
 
-Symptom input form (itchiness, duration, severity, etc.).
+Symptom input form (itch, duration, severity, etc.).
 
-AI-based disease classification (e.g., acne, eczema, psoriasis).
+Disease classification using AI (e.g., acne, eczema, psoriasis).
 
-Severity prediction and precautionary steps.
+Severity prediction and precautionary measures.
 
-Generation of structured triage reports for doctors.
+Auto-generating structured triage report for physicians.
 
-Doctor dashboard for reviewing patient cases and analytics.
+Physician's dashboard for case viewing of patients and analytics.
 
 **4. Non-Functional Requirements**
 
-Accuracy: Reliable predictions with explainability support.
+Accuracy: Reliable predictions with explainability features.
 
-Scalability: Ability to expand to more diseases in the future.
+Scalability: Scalable to other diseases in the future.
 
-Security & Privacy: Patient data must be encrypted and anonymized.
+Security & Privacy: Patient information needs to be encrypted and anonymized.
 
-Usability: Simple, intuitive interface accessible to non-technical users.
+Usability: Simple, intuitive interface for non-technical users.
 
-Performance: Quick predictions for real-time triage use.
+Performance: High-speed predictions for real-time triage use.
 
 **5. Constraints**
 
-Limited access to high-quality medical datasets.
+Limited datasets of high-quality medical images.
 
-Requirement for refined and well-labeled images.
+Requirement of high-quality and well-annotated images.
 
-Ethical and regulatory considerations (HIPAA/GDPR compliance).
+Ethical and regulatory compliance (HIPAA/GDPR).
 
-Limited compute power for deployment on mobile/edge devices.
+Limited compute resources for mobile/edge deployment.
 
 **6. Success Criteria**
 
-Early prototype successfully classifies at least 3 common skin conditions.
+Prototype correctly classifies at least 3 common skin ailments.
 
-Provides actionable precautionary measures and clear next steps.
+Provides actionable preventive steps with clear next actions.
 
-Generates structured reports that doctors can validate and trust.
+Provides structured reports that are easily auditable by doctors and trustworthy.
 
-Achieves explainability through Grad-CAM/SHAP visualizations.
+Explainability is delivered through Grad-CAM/SHAP visualizations.
