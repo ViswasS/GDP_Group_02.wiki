@@ -12,7 +12,7 @@
 
 * The system SHALL allow patients to see their most recent triage results before the app or web session is closed.
 
-* The system will give patients immediate access to emergency contact numbers (e.g., 911) when risky symptoms are detected.
+* The system SHALL give patients immediate access to emergency contact numbers (e.g., 911) when risky symptoms are detected.
 
 * The system SHALL have session timeouts with logoff to maintain patient privacy in case the app is left idle.
 
