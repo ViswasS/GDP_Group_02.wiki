@@ -26,8 +26,6 @@ Team Members: Himaja Kaishetty, Tharun Guda, Viswas Setty, Vamshi Krishna Balupa
 
 * The system SHOULD allow for customization of questionnaires based on regional medical guidelines (e.g., dengue questions in tropical, Lyme disease in temperate climates).
 
-* The system SHOULD provide backup and disaster recovery so that patient records are not lost.
-
 **The system MAY:**
 
 * The system MAY interoperate with pharmacy systems to allow direct ordering by patients of prescribed medication.
