@@ -22,7 +22,7 @@ Team Members: Himaja Kaishetty, Tharun Guda, Viswas Setty, Vamshi Krishna Balupa
 
 * The system SHOULD have personalized health dashboards compiling key metrics (new symptoms, AI severity scores, follow-up reminders) instead of raw history.
 
-* The system SHOULD allow selectively exporting patients' data (e.g., only last month's results, or only AI-generated vs doctor-approved reports) rather than full backups. 
+* The system SHOULD allow selectively exporting patient's data (e.g., only last month's results, or only AI-generated vs doctor-approved reports) rather than full backups. 
 
 * The system SHOULD allow for customization of questionnaires based on regional medical guidelines (e.g., dengue questions in tropical, Lyme disease in temperate climates).
 
