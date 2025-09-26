@@ -14,17 +14,17 @@ Team Members: Himaja Kaishetty, Tharun Guda, Viswas Setty, Vamshi Krishna Balupa
 
 * The system will give patients immediate access to emergency contact numbers (e.g., 911) when risky symptoms are detected.
 
-* The system will offer backup and restoration of stored patient triage records to prevent loss of data.
+* The system SHALL have session timeouts with logoff to maintain patient privacy in case the app is left idle.
 
 **The system SHOULD:**
 
 * The system SHOULD dynamically modify triage questionnaires based on patient input (e.g., follow-up queries if pain intensity >7).
 
-* The system SHOULD issue  push/email/SMS notifications for triage results, upcoming appointments, and prescription reminders.
+*The system SHOULD have personalized health dashboards compiling key metrics (new symptoms, AI severity scores, follow-up reminders) instead of raw history.
 
-* The system SHOULD facilitate visualizing symptom trends (plots of frequency, duration, or worsening of symptoms).
+* The system SHOULD allow selectively exporting patients' data (e.g., only last month's results, or only AI-generated vs doctor-approved reports) rather than full backups. 
 
-* The system SHOULD support multiple user types: patients, doctors, system administrators, and health coordinators.
+* The system SHOULD allow for customization of questionnaires based on regional medical guidelines (e.g., dengue questions in tropical, Lyme disease in temperate climates).
 
 * The system SHOULD provide backup and disaster recovery so that patient records are not lost.
 
