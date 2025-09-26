@@ -20,7 +20,7 @@ Team Members: Himaja Kaishetty, Tharun Guda, Viswas Setty, Vamshi Krishna Balupa
 
 * The system SHOULD dynamically modify triage questionnaires based on patient input (e.g., follow-up queries if pain intensity >7).
 
-*The system SHOULD have personalized health dashboards compiling key metrics (new symptoms, AI severity scores, follow-up reminders) instead of raw history.
+* The system SHOULD have personalized health dashboards compiling key metrics (new symptoms, AI severity scores, follow-up reminders) instead of raw history.
 
 * The system SHOULD allow selectively exporting patients' data (e.g., only last month's results, or only AI-generated vs doctor-approved reports) rather than full backups. 
 
