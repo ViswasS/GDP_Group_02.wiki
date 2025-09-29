@@ -21,5 +21,5 @@ Location: Zoom meetings
 - [Usecase-Iteration 1](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-1)
 - [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2)
 - [Investigation:-Requirements-Engineering](https://github.com/ViswasS/GDP_Group_02/wiki/Investigation:-Requirements-Engineering)
-- [Investigation:-Requirements-Engineering](https://github.com/ViswasS/GDP_Group_02/wiki/Investigation:-Requirements-Engineering)
+- [Investigation:-Requirements-Engineering](https://github.com/ViswasS/GDP_Group_02/wiki/Investigation:-Requirements-Engineering-(Iteration%E2%80%902))
 
