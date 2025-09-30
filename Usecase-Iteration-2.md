@@ -18,3 +18,21 @@ System confirms and updates the information.
 
 **Postcondition:** Updated demographic information is stored securely
 <img width="1289" height="565" alt="image" src="https://github.com/user-attachments/assets/78bb0c46-aff5-4d1e-ac1c-84327cf0c795" />
+
+## 2.Submit Symptoms or Upload Photos
+
+**Goal:** Allow patients to submit symptoms or upload a picture for AI triage.
+
+**Actors:** Patient.
+
+**Precondition:** Patient is authenticated and sends a triage request.
+
+**Main Flow:**
+
+Patient enters symptoms and/or uploads image.
+
+System processes input.
+
+System provides immediate confirmation message.
+
+**Postcondition:** Patient is notified that their submission was successful.
