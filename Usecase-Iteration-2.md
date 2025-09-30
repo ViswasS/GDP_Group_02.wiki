@@ -1,10 +1,19 @@
-Use Case 1: Send a Skin Complaint
-Objective: Patient sends a skin complaint
+## 1.Update Demographic Information
 
-Actor: Patient
+**Goal:** Allow patients to update or rectify their personal information.
 
-Inputs:
+**Actors:** Patient.
 
-Description of the skin condition (location, duration, pain/itch scale, recent changes).
+**Precondition:** Patient is logged into the system.
 
-System Actions:
+**Main Flow:**
+
+Patient navigates to profile settings.
+
+Patient updates demographic information (e.g., age, allergies).
+
+Patient clicks Save.
+
+System confirms and updates the information.
+
+**Postcondition:** Updated demographic information is stored securely
