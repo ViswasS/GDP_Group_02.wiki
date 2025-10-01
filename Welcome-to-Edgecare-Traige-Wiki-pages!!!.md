@@ -1,6 +1,3 @@
-# Welcome to Edgecare Traige Wiki pages!!!
-
-
 
 ## Pages
 <!-- - [Data & Methodology](Data-and-Methodology) -->
