@@ -1,9 +1,5 @@
+# Welcome to Edgecare Traige Wiki pages!!!
 
-***
-
-Date: Wednesday, 08/27/2025,
-Time: 07:00 PM,
-Location: Zoom meetings
 
 
 ## Pages
