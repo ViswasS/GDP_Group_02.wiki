@@ -36,3 +36,4 @@ System processes input.
 System provides immediate confirmation message.
 
 **Postcondition:** Patient is notified that their submission was successful.
+<img width="1309" height="779" alt="image" src="https://github.com/user-attachments/assets/5942329a-a2db-452d-9367-82764f0577e6" />
