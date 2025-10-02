@@ -1,5 +1,5 @@
 ## Welcome to Edgecare Traige Wiki pages!!!
-## Pages
+
 <!-- - [Data & Methodology](Data-and-Methodology) -->
 - [About the Developers](https://github.com/ViswasS/GDP_Group_02/wiki/About-the-Developers)
 - [Client meeting #0](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-0)
