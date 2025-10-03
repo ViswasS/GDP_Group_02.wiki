@@ -47,7 +47,7 @@ Visual confirmation message displayed to the patient, acknowledging their data h
 
 ## 3: View Latest Triage Results
 
-**Objective:** Allow patients to view their latest triage results before the app or web session is closed.
+**Goal:** Allow patients to view their latest triage results before the app or web session is closed.
 
 **Actor:** Patient
 
