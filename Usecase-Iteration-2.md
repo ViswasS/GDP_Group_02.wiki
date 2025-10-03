@@ -45,3 +45,22 @@ Trigger confirmation message on successful submission.
 Visual confirmation message displayed to the patient, acknowledging their data has been submitted successfully.
 ![Blank diagram](https://github.com/user-attachments/assets/46b7a398-388f-4610-b779-eb5975696ed6)
 
+## 3: View Latest Triage Results
+
+**Objective:** Allow patients to view their latest triage results before the app or web session is closed.
+
+**Actor:** Patient
+
+**Inputs:**
+
+Patient request to view the patient's recent triage report.
+
+**System Actions:**
+
+Retrieve the patient's most recent triage record from the database.
+
+Format and display the results in a readable, user-friendly format.
+
+**Outputs:**
+
+Triage summary displayed, for example, severity level and next steps.
