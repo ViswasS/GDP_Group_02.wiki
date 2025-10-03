@@ -64,3 +64,4 @@ Format and display the results in a readable, user-friendly format.
 **Outputs:**
 
 Triage summary displayed, for example, severity level and next steps.
+<img width="870" height="590" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/226b0753-2670-4c84-81ea-883455ef7c91" />
