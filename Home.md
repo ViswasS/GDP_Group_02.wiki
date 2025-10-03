@@ -1,6 +1,5 @@
 ## Welcome to Edgecare Traige Wiki pages!!!
 
-<!-- - [Data & Methodology](Data-and-Methodology) -->
 - [About the Developers](https://github.com/ViswasS/GDP_Group_02/wiki/About-the-Developers)
 - [Client meeting #0](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-0)
 - [Client Meeting #1](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-1)
@@ -14,4 +13,5 @@
 - [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2)
 - [Investigation:-Requirements-Engineering (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Investigation:-Requirements-Engineering)
 - [Investigation:-Requirements-Engineering (Iteration-2)](https://github.com/ViswasS/GDP_Group_02/wiki/Investigation:-Requirements-Engineering-(Iteration%E2%80%902))
+- [Non-Functional Requirements (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))
 
