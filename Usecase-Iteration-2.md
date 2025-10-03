@@ -1,22 +1,24 @@
 ## 1.Update Demographic Information
 
-**Goal:** Allow patients to update or rectify their personal information.
+**Goal:** Allow patients to update or correct their own individual details.
 
-**Actors:** Patient.
+**Actor:** Patient
 
-**Precondition:** Patient is logged into the system.
+**Inputs:**
 
-**Main Flow:**
+Updated demographic data (e.g., gender, age, allergies, known conditions).
 
-Patient navigates to profile settings.
+**System Actions:**
 
-Patient updates demographic information (e.g., age, allergies).
+Confirm the input data.
 
-Patient clicks Save.
+Update the patient's record within the database.
 
-System confirms and updates the information.
+Securely store the updated data.
 
-**Postcondition:** Updated demographic information is stored securely
+**Outputs:**
+
+Success message for demographic data update.
 <img width="1289" height="565" alt="image" src="https://github.com/user-attachments/assets/78bb0c46-aff5-4d1e-ac1c-84327cf0c795" />
 
 ## 2.Submit Symptoms or Upload Photos
