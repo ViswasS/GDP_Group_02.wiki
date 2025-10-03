@@ -42,4 +42,5 @@ Trigger confirmation message on successful submission.
 **Outputs:**
 
 Visual confirmation message displayed to the patient, acknowledging their data has been submitted successfully.
-<img width="1309" height="779" alt="image" src="https://github.com/user-attachments/assets/5942329a-a2db-452d-9367-82764f0577e6" />
+![Blank diagram](https://github.com/user-attachments/assets/46b7a398-388f-4610-b779-eb5975696ed6)
+
