@@ -65,3 +65,25 @@ Format and display the results in a readable, user-friendly format.
 
 Triage summary displayed, for example, severity level and next steps.
 <img width="870" height="590" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/226b0753-2670-4c84-81ea-883455ef7c91" />
+
+## 4: Offer Emergency Contact Numbers Access
+
+**Goal:** Give patients direct access to emergency contact numbers upon identifying risky symptoms.
+
+**Actor:** Patient
+
+**Inputs:**
+
+High-risk symptom information recognized by the system.
+
+**System Actions:**
+
+Evaluate patient symptoms and risk level.
+
+If high risk level, invoke emergency response interface.
+
+Display emergency contact numbers (e.g., 911) on screen.
+
+**Outputs:**
+
+Emergency numbers highlighted with call or quick-access options.
