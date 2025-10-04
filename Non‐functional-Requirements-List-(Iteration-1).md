@@ -2,52 +2,48 @@
 
 ## 1. Performance
 
-The Edge AI device must analyze posture and provide feedback quickly to support real-time therapy adjustments.
+The EdgeCare AI system must process uploaded images and symptom data quickly to provide near real-time triage feedback.
 
-The mobile application should load promptly and feel responsive for smooth user interactions.
+The application should load interfaces and display results promptly, ensuring smooth user interaction for patients and doctors.
 
-Reminders for exercises and therapy sessions must be delivered reliably and on schedule.
+Notifications and alerts regarding precautionary measures or severity assessments must be delivered reliably without delays.
 
 ## 2. Security
 
-All data captured by the Edge AI device, including video and posture information, must be encrypted before transmission to the app or server.
+All patient data, including images, symptom inputs, and generated reports, must be encrypted during storage and transmission.
 
-Patient accounts must be secured with strong authentication mechanisms to prevent unauthorized access.
+User accounts (patients and physicians) must be protected with strong authentication mechanisms to prevent unauthorized access.
 
 ## 3. Stability & Reliability
 
-The Edge AI device should continue functioning offline if internet connectivity is lost, syncing results once connection is restored.
+The application must handle crashes, network interruptions, or unexpected shutdowns gracefully without data loss.
 
-The mobile application should recover gracefully from crashes, network interruptions, or unexpected shutdowns.
-
-Daily reminders and notifications must be sent consistently without failure.
+Generated triage reports and notifications should remain consistent and accurate under variable workloads.
 
 ## 4. Availability
 
-The doctor dashboard must remain accessible whenever required.
-
-Patients should still be able to perform exercises and store results locally, even if the server is temporarily unavailable.
+Patients should be able to use the app to check preliminary assessments and view precautionary measures even if the central server is temporarily unavailable.
 
 ## 5. Usability
 
-The mobile app should be easy to use for elderly patients, with clear buttons, readable fonts, and intuitive voice/text instructions.
+The interface should be simple, intuitive, and user-friendly for non-technical patients.
 
-Feedback should be displayed in simple, actionable terms (e.g., “straighten your back”) rather than technical scores alone.
+Results, alerts, and guidance must be displayed in clear, actionable language (e.g., “apply topical care” or “schedule a doctor visit”), avoiding technical errors or faults.
 
 ## 6. Scalability
 
-The platform should support a growing number of patients and doctors without performance degradation.
+The platform should efficiently handle a growing number of patients, doctors, and triage cases without performance degradation.
 
-Cloud services should automatically scale to handle peak usage periods, such as mornings when multiple patients perform exercises simultaneously.
+The backend should allow easy integration of additional diseases or conditions, ensuring future expansion of the system.
 
 ## 7. Maintainability
 
-AI models on the Edge device should be updateable independently, without requiring a full system reinstall.
+AI models and classification algorithms should be updateable independently without requiring a complete system reinstall.
 
-The system code should be modular to allow easy addition of new features, such as new exercise types or monitoring metrics.
+The codebase must remain modular, allowing seamless addition of new disease categories, reporting features, or analytics tools.
 
 ## 8. Privacy & Compliance
 
-Only authorized doctors should have access to patient exercise data.
+Only authorized physicians should access patient data and generated triage reports.
 
-Patients must retain control over their personal data, including the ability to delete or download it as needed, in compliance with privacy regulations.
+Patients must retain full control over their personal data, including options to download or delete information, ensuring strict compliance with healthcare regulations.
