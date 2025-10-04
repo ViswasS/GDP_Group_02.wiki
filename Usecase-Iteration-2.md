@@ -19,7 +19,7 @@ Securely store the updated data.
 **Outputs:**
 
 Success message for demographic data update.
-<img width="870" height="910" alt="Blank diagram" src="https://github.com/user-attachments/assets/871e34e7-5c6b-4ea7-ad3c-351ba759ed4f" />
+<img width="770" height="428" alt="6" src="https://github.com/user-attachments/assets/9aeff055-f702-488c-ba67-6512436936d8" />
 
 
 ## 2:Submit Symptoms or Upload Photos
