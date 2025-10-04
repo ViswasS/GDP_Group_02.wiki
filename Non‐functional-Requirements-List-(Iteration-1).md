@@ -42,7 +42,19 @@ AI models and classification algorithms should be updateable independently witho
 
 The codebase must remain modular, allowing seamless addition of new disease categories, reporting features, or analytics tools.
 
-## 8. Privacy & Compliance
+## 8 Explainability
+
+AI predictions must be interpretable for both patients and doctors, providing visual explanations (e.g., Grad-CAM or SHAP) that highlight why a certain condition was identified.
+
+Explainable outputs help build trust in AI decisions and support informed clinical action.
+
+## 9 Interoperability
+
+The AI-generated outputs should be easily understandable by all types of users doctors, patients, and caregivers.
+
+Each triage result must include step-by-step instructions and clear precautionary measures, ensuring users can confidently follow the suggested next steps without medical or technical expertise.
+
+## 10. Privacy & Compliance
 
 Only authorized physicians should access patient data and generated triage reports.
 
