@@ -115,7 +115,8 @@ Send the user to the login screen.
 **Outputs:**
 
 User is securely logged out and session is terminated to protect privacy.
-<img width="1280" height="1040" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/41909cd1-8961-4a50-bb0d-59a9d50a75d0" />
+<img width="1884" height="216" alt="4" src="https://github.com/user-attachments/assets/f43c6b51-7cb0-4fd6-a1d2-0444c3dd8324" />
+
 
 ## 6: Dynamic triage questionnaire adaptation
 
