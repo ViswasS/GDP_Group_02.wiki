@@ -190,7 +190,8 @@ Prepare the file for secure download.
 **Outputs:**
 
 Export file containing only the desired data, available to be downloaded or shared.
-<img width="840" height="918" alt="Blank diagram (6)" src="https://github.com/user-attachments/assets/3501d499-e442-43bc-971f-48b652581245" />
+<img width="795" height="315" alt="8" src="https://github.com/user-attachments/assets/02a8ca7f-8a97-4130-a73f-1d457d611248" />
+
 
 
 ## 9: Regional Customization of Questionnaires
