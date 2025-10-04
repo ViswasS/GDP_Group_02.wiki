@@ -159,3 +159,49 @@ Display data as unambiguous, structured dashboard displays (e.g., charts, lists)
 **Outputs:**
 
 Personalized dashboard displaying key measures instead of raw history.
+
+## 3: Selective Data Export
+
+**Goal:** Allow patients to export portions of their data based on filters.
+
+**Actor:** Patient
+
+**Inputs:**
+
+Filters selected by patient (e.g., last month's data, AI reports only).
+
+**System Actions:**
+
+Apply selected filters to patient's stored data.
+
+Generate a file containing only the filtered data.
+
+Prepare the file for secure download.
+
+**Outputs:**
+
+Export file containing only the desired data, available to be downloaded or shared.
+
+## 4: Regional Customization of Questionnaires
+
+**Goal:** Triage questionnaires personalized based on regional medical guidelines.
+
+Actor: Patient
+
+Inputs:
+
+Patient's region (detected automatically or entered manually).
+
+System Actions:
+
+Determine region via location services or manual entry.
+
+Retrieve region-specific medical guidelines (e.g., local diseases).
+
+Personalize the questionnaire with relevant regional questions.
+
+Present the personalized questionnaire to the patient.
+
+Outputs:
+
+Region-specific questionnaire presented to the patient, with increased contextual relevance.
