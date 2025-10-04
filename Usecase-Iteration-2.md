@@ -88,3 +88,27 @@ Display emergency contact numbers (e.g., 911) on screen.
 
 Emergency numbers highlighted with call or quick-access options.
 <img width="1240" height="800" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/b89c3b3f-fe3c-4363-8ad3-5f9e68ea1d58" />
+
+## 5: Session Timeout for Privacy
+
+**Goal:** Protect patient privacy by logging out inactive users after a timeout session.
+
+**Actor:** System (Patient indirectly affected)
+
+**Inputs:**
+
+System-detected inactivity period.
+
+**System Actions:**
+
+Track inactivity time for each session.
+
+Issue a warning prior to the timeout.
+
+In case of no user interaction, log the patient out automatically.
+
+Send the user to the login screen.
+
+**Outputs:**
+
+User is securely logged out and session is terminated to protect privacy.
