@@ -217,4 +217,5 @@ Present the personalized questionnaire to the patient.
 Outputs:
 
 Region-specific questionnaire presented to the patient, with increased contextual relevance.
-<img width="840" height="918" alt="Blank diagram (5)" src="https://github.com/user-attachments/assets/6e60f835-9205-4adb-a488-971626bff9d1" />
+<img width="1939" height="141" alt="9" src="https://github.com/user-attachments/assets/f8421e7a-8b80-498f-a2d6-420e363e9059" />
+
