@@ -113,3 +113,49 @@ Send the user to the login screen.
 
 User is securely logged out and session is terminated to protect privacy.
 <img width="1280" height="1040" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/41909cd1-8961-4a50-bb0d-59a9d50a75d0" />
+
+## 6: Dynamic triage questionnaire adaptation
+
+**Goal:** Dynamically adapt triage questionnaires based on patient responses.
+
+**Actor:** Patient
+
+**Inputs:**
+
+Patient response on the questionnaire (e.g., pain rating > 7).
+
+**System Actions:**
+
+Monitor patient responses as the patient completes the questionnaire.
+
+Detect specific trigger conditions (e.g., high pain rating).
+
+Load and display dynamically follow-up questions pertinent to the detected condition.
+
+incorporate new responses into the current triage process.
+
+**Outputs:**
+
+Personalized and adaptive questionnaire shown to the patient in real time.
+
+## 7: Personalized Health Dashboard
+
+**Goal:** Display patients with a personalized health dashboard of significant health facts.
+
+**Actor:** Patient
+
+**Inputs:**
+
+Patient's clinical information such as symptoms, AI severity ratings, and reminders.
+
+**System Actions:**
+
+Fetch patient information from secure storage applicable to the case.
+
+Integrate and process the information to highlight the key points.
+
+Display data as unambiguous, structured dashboard displays (e.g., charts, lists).
+
+**Outputs:**
+
+Personalized dashboard displaying key measures instead of raw history.
