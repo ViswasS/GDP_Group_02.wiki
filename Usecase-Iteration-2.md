@@ -43,7 +43,8 @@ Trigger confirmation message on successful submission.
 **Outputs:**
 
 Visual confirmation message displayed to the patient, acknowledging their data has been submitted successfully.
-<img width="1277" height="273" alt="1" src="https://github.com/user-attachments/assets/6e801455-e1c4-427a-ad6a-1a27505152cd" />
+<img width="1134" height="275" alt="10" src="https://github.com/user-attachments/assets/654530ef-524f-483f-8264-3c192888facb" />
+
 
 
 ## 3: View Latest Triage Results
