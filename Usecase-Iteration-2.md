@@ -89,7 +89,8 @@ Display emergency contact numbers (e.g., 911) on screen.
 **Outputs:**
 
 Emergency numbers highlighted with call or quick-access options.
-<img width="1240" height="800" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/b89c3b3f-fe3c-4363-8ad3-5f9e68ea1d58" />
+<img width="1718" height="220" alt="3" src="https://github.com/user-attachments/assets/a34660d0-e8ba-4f3e-9188-4b60471f4ea7" />
+
 
 ## 5: Session Timeout for Privacy
 
