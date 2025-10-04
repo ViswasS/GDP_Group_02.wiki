@@ -141,7 +141,8 @@ incorporate new responses into the current triage process.
 **Outputs:**
 
 Personalized and adaptive questionnaire shown to the patient in real time.
-<img width="1440" height="1160" alt="Blank diagram (4)" src="https://github.com/user-attachments/assets/5a6fc397-920b-4a6b-ac9b-a45dcbd01e06" />
+<img width="865" height="404" alt="7" src="https://github.com/user-attachments/assets/98a342ed-283a-4bc9-8f15-41ac6966e91c" />
+
 
 
 ## 7: Personalized Health Dashboard
