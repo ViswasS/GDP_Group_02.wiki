@@ -112,3 +112,4 @@ Send the user to the login screen.
 **Outputs:**
 
 User is securely logged out and session is terminated to protect privacy.
+<img width="1280" height="1040" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/41909cd1-8961-4a50-bb0d-59a9d50a75d0" />
