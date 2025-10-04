@@ -162,7 +162,7 @@ Display data as unambiguous, structured dashboard displays (e.g., charts, lists)
 
 Personalized dashboard displaying key measures instead of raw history.
 
-## 3: Selective Data Export
+## 8: Selective Data Export
 
 **Goal:** Allow patients to export portions of their data based on filters.
 
@@ -184,7 +184,7 @@ Prepare the file for secure download.
 
 Export file containing only the desired data, available to be downloaded or shared.
 
-## 4: Regional Customization of Questionnaires
+## 9: Regional Customization of Questionnaires
 
 **Goal:** Triage questionnaires personalized based on regional medical guidelines.
 
@@ -207,3 +207,4 @@ Present the personalized questionnaire to the patient.
 Outputs:
 
 Region-specific questionnaire presented to the patient, with increased contextual relevance.
+<img width="840" height="918" alt="Blank diagram (5)" src="https://github.com/user-attachments/assets/6e60f835-9205-4adb-a488-971626bff9d1" />
