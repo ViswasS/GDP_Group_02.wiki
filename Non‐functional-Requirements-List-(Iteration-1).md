@@ -1,44 +1,53 @@
-## Requirements
-**Performance**
+## Non-Functional Requirements
 
-The system must provide image-based triage results within a reasonable time (e.g. triage inference end-to-end ≤ 10 seconds).
+## 1. Performance
 
-The system must load pages in the doctor portal (patient history, triage results) in under ~3 seconds under nominal load.
+The Edge AI device must analyze posture and provide feedback quickly to support real-time therapy adjustments.
 
-**Security & Privacy**
+The mobile application should load promptly and feel responsive for smooth user interactions.
 
-All communication between app and server (if used) must be encrypted (HTTPS / TLS).
+Reminders for exercises and therapy sessions must be delivered reliably and on schedule.
 
-Stored patient data and images must be encrypted at rest.
+## 2. Security
 
-Access control must limit data visibility: patients can view only their own data; doctors only their assigned patients.
+All data captured by the Edge AI device, including video and posture information, must be encrypted before transmission to the app or server.
 
-The system must not expose sensitive APIs or raw patient images to unauthorized parties.
+Patient accounts must be secured with strong authentication mechanisms to prevent unauthorized access.
 
-**Usability**
+## 3. Stability & Reliability
 
-UI forms and symptom questionnaires must be simple and intuitive, enabling users to finish input in under ~2 minutes.
+The Edge AI device should continue functioning offline if internet connectivity is lost, syncing results once connection is restored.
 
-Error and feedback messages must be clear, instructive, and non-technical.
+The mobile application should recover gracefully from crashes, network interruptions, or unexpected shutdowns.
 
-**Reliability & Availability**
+Daily reminders and notifications must be sent consistently without failure.
 
-The system should support offline capture and deferred syncing when connection is available.
+## 4. Availability
 
-The system should maintain uptime in the doctor portal (i.e. low downtime).
+The doctor dashboard must remain accessible whenever required.
 
-**Maintainability & Logging**
+Patients should still be able to perform exercises and store results locally, even if the server is temporarily unavailable.
 
-Actions (triage generation, override, edits) must be logged with timestamps for traceability.
+## 5. Usability
 
-The codebase should be modular and documented to allow future updates (e.g. swapping AI model).
+The mobile app should be easy to use for elderly patients, with clear buttons, readable fonts, and intuitive voice/text instructions.
 
-**Portability / Platform Support**
+Feedback should be displayed in simple, actionable terms (e.g., “straighten your back”) rather than technical scores alone.
 
-The prototype should run on Android mobile devices (for patient app) and modern web browsers for the doctor portal.
+## 6. Scalability
 
-The system should be deployable in web environments (e.g. cloud, server or hosting service) without heavy platform dependencies.
+The platform should support a growing number of patients and doctors without performance degradation.
 
-**Compliance / Disclosure**
+Cloud services should automatically scale to handle peak usage periods, such as mornings when multiple patients perform exercises simultaneously.
 
-The app must display a disclaimer that it is a preliminary triage tool and does not replace medical diagnosis.
+## 7. Maintainability
+
+AI models on the Edge device should be updateable independently, without requiring a full system reinstall.
+
+The system code should be modular to allow easy addition of new features, such as new exercise types or monitoring metrics.
+
+## 8. Privacy & Compliance
+
+Only authorized doctors should have access to patient exercise data.
+
+Patients must retain control over their personal data, including the ability to delete or download it as needed, in compliance with privacy regulations.
