@@ -87,3 +87,4 @@ Display emergency contact numbers (e.g., 911) on screen.
 **Outputs:**
 
 Emergency numbers highlighted with call or quick-access options.
+<img width="1240" height="800" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/b89c3b3f-fe3c-4363-8ad3-5f9e68ea1d58" />
