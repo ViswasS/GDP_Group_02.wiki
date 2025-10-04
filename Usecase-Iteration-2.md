@@ -1,4 +1,4 @@
-## 1.Update Demographic Information
+## 1:Update Demographic Information
 
 **Goal:** Allow patients to update or correct their own individual details.
 
@@ -22,7 +22,7 @@ Success message for demographic data update.
 <img width="870" height="910" alt="Blank diagram" src="https://github.com/user-attachments/assets/871e34e7-5c6b-4ea7-ad3c-351ba759ed4f" />
 
 
-## 2.Submit Symptoms or Upload Photos
+## 2:Submit Symptoms or Upload Photos
 
 **Goal:** Send confirmation messages to patients immediately after successful transmission of symptom details or images.
 
