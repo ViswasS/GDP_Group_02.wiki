@@ -165,6 +165,8 @@ Display data as unambiguous, structured dashboard displays (e.g., charts, lists)
 **Outputs:**
 
 Personalized dashboard displaying key measures instead of raw history.
+<img width="1904" height="240" alt="5" src="https://github.com/user-attachments/assets/cd88fd3c-c76a-4f80-8c13-d105570cfec8" />
+
 
 ## 8: Selective Data Export
 
