@@ -1,4 +1,3 @@
-## Non-Functional Requirements
 
 ## 1. Performance
 The EdgeCare AI system needs to quickly process uploaded images and symptom data to provide feedback for triage that feels almost real-time.
