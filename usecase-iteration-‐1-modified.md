@@ -9,7 +9,7 @@
 
 •Supporting: System 
 
-**Input**
+**Inputs**
 
 •Patient is authenticated, and the symptom form is open.
 
@@ -33,12 +33,6 @@
 
 • If unsuccessful: The patient is informed clearly; missing fields are highlighted, and submission is blocked until corrections are made.
 
-**Acceptance Criteria**
-
-• If any required field is left blank, an alert will list the missing fields, the first missing field will be highlighted and gain focus, and submission will be blocked.
-
- • Errors must be accessible and announced through accessibility tools.
-
 
 **Use Case: Maintain Audit Log**
 
@@ -54,7 +48,7 @@
 
 •Supporting: System (Generate Triage Result, Maintain Audit Log).
 
-**inputs:**
+**Inputs:**
  User (patient or doctor) is authenticated.
  An auditable event occurs (submission, triage result, or override).
 Audit store is reachable, or a local queue is enabled for temporary persistence.
@@ -89,7 +83,7 @@ Audit store is reachable, or a local queue is enabled for temporary persistence.
 
 •Supporting: System — Image Optimizer (validation, resize/compress), Media Provider (camera/gallery), 
 
-**inputs**
+**Inputs**
 
 •Patient is on the image step of a case (capture or choose from gallery).
 
@@ -123,7 +117,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
 •Supporting: System 
 
-**inputs*
+**Inputs**
 
 •Patient is on the image upload screen (camera or gallery).
 
@@ -159,7 +153,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
 •Supporting Services: Authentication (AuthN), Authorization/RBAC Policy Engine (AuthZ), Assignment Directory (doctor↔patient mapping), Case Data Service, Audit Logger
 
-**inputs:**
+**Inputs:**
 
 • The user is logged in, and their role (patient or doctor) is confirmed. 
 
@@ -169,7 +163,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
  • RBAC policy for read. The case is set to default-deny.
 
-**System Actions :**
+**System Actions:**
 
 1. The actor requests case data (for example, details of an open case or a list). 
 
@@ -177,13 +171,14 @@ Upload/stream the optimized image to the AI service and continue the triage flow
   Subject: {userId, role}
  Action: read.case 
  Resource: {caseId} or query filter 
-3.RBAC Policy Evaluation o If the actor is a Patient: Access is granted only if userId matches case.patientId. 
-4.If the actor is a Doctor: Access is granted only if case.patientId is doctorAssignedPatients(userId) (or caseId is in doctorAssignedCases). 
+3. RBAC Policy Evaluation o If the actor is a Patient: Access is granted only if the userId matches case.patientId. 
+4. If the actor is a Doctor: Access is granted only if case.patientId is doctorAssignedPatients(userId) (or caseId is in doctorAssignedCases). 
 Otherwise: Access is denied (default).
-1.On Permit:
+1 . On Permit:
 Case Data Service returns the authorized data only (e.g., fields scoped to role).
   On Deny:
 System returns Access Denied without leaking resource existence or details 
+
 **outputs**
 • Success: The actor receives only the data they are allowed to see, and the access decision is logged.
 • Failure: No case data is exposed; a clear Access Denied message is displayed; the event is recorded for compliance and monitoring.
