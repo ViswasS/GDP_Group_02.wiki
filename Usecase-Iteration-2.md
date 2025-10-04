@@ -198,13 +198,13 @@ Export file containing only the desired data, available to be downloaded or shar
 
 **Goal:** Triage questionnaires personalized based on regional medical guidelines.
 
-Actor: Patient
+**Actor:** Patient
 
-Inputs:
+**Inputs:**
 
 Patient's region (detected automatically or entered manually).
 
-System Actions:
+**System Actions:**
 
 Determine region via location services or manual entry.
 
@@ -214,7 +214,7 @@ Personalize the questionnaire with relevant regional questions.
 
 Present the personalized questionnaire to the patient.
 
-Outputs:
+**Outputs:**
 
 Region-specific questionnaire presented to the patient, with increased contextual relevance.
 <img width="1939" height="141" alt="9" src="https://github.com/user-attachments/assets/f8421e7a-8b80-498f-a2d6-420e363e9059" />
