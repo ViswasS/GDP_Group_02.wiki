@@ -9,13 +9,13 @@
 
 •Supporting: System 
 
-**Preconditions**
+**Input**
 
 •Patient is authenticated, and the symptom form is open.
 
 •The list of required fields is loaded for the current questionnaire.
 
-**Main Flow**
+**System Actions**
 1. Open the Symptom Questionnaire.
 2. Complete the Required Fields.
 3. Submit the Questionnaire. 
@@ -27,7 +27,7 @@
 3. The system highlights the missing fields, focuses on the first one, and scrolls it into view.
 4. The patient fills in the missing information and resubmits the form.
 
-**Postconditions:**
+**outputs:**
 
 • If successful: The form is validated. 
 
@@ -54,12 +54,12 @@
 
 •Supporting: System (Generate Triage Result, Maintain Audit Log).
 
-**Preconditions:**
+**inputs:**
  User (patient or doctor) is authenticated.
  An auditable event occurs (submission, triage result, or override).
 Audit store is reachable, or a local queue is enabled for temporary persistence.
 
-**Main Flow**
+**System Actions**
 1. The patient submits their case, triggering an event. 
 2. The system automatically generates a triage result. 
 3. The doctor then overrides the triage result. 
@@ -67,7 +67,7 @@ Audit store is reachable, or a local queue is enabled for temporary persistence.
 5. The audit log adds a new entry, which includes the timestamp, actor ID/role, action type, case ID, and references for before and after. 
 6. The entry is successfully saved in the audit log.
 
-**Postconditions:**
+**outputs:**
 
  • On Success: The entry is saved in an append-only format, with all necessary details (timestamp, actor/role, action type, case ID, device, diff/hash). 
  The system keeps a complete, tamper-proof audit trail.
@@ -89,13 +89,13 @@ Audit store is reachable, or a local queue is enabled for temporary persistence.
 
 •Supporting: System — Image Optimizer (validation, resize/compress), Media Provider (camera/gallery), 
 
-**Preconditions**
+**inputs**
 
 •Patient is on the image step of a case (capture or choose from gallery).
 
 •App has camera/gallery permission and can read image headers.
 
-**Main Flow:**
+**System Actions:**
 
 1. Capture or select an image (using the camera or gallery).
 2. Check the size and dimensions: - Read the headers (file size, width/height, EXIF orientation, color space). - Compare against set thresholds to determine if the image is small enough or very large. 
@@ -104,7 +104,7 @@ Audit store is reachable, or a local queue is enabled for temporary persistence.
 1. Proceed to AI Processing (with optimized image)
 Upload/stream the optimized image to the AI service and continue the triage flow.
 
-**Postconditions:**
+**outputs:**
  
 •A case image is attached (the original if it’s small, otherwise the optimized version). 
 
@@ -123,13 +123,13 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
 •Supporting: System 
 
-**Preconditions**
+**inputs*
 
 •Patient is on the image upload screen (camera or gallery).
 
 •An upload attempt has been initiated and fails (e.g., network, file limit, unsupported format).
 
-**Main Flow** 
+**system Actions** 
 
 1. The upload service sends back a failure response or event
 2. The user interface shows an error message inline, as a banner, or as a toast notification that: - Clearly states that the image upload has failed (using plain language). - Optionally includes an error code or reference. - Does not suggest any resolution steps in this scenario. 
@@ -137,7 +137,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 4. The system logs the failure for future reference.
 
 
-**Postconditions:**
+**outputs:**
 
 •A visible error message clearly indicates the upload failed.
 
@@ -159,7 +159,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
 •Supporting Services: Authentication (AuthN), Authorization/RBAC Policy Engine (AuthZ), Assignment Directory (doctor↔patient mapping), Case Data Service, Audit Logger
 
-**Preconditions:**
+**inputs:**
 
 • The user is logged in, and their role (patient or doctor) is confirmed. 
 
@@ -169,7 +169,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 
  • RBAC policy for read. The case is set to default-deny.
 
-**Main Flow :**
+**System Actions :**
 
 1. The actor requests case data (for example, details of an open case or a list). 
 
@@ -184,7 +184,7 @@ Otherwise: Access is denied (default).
 Case Data Service returns the authorized data only (e.g., fields scoped to role).
   On Deny:
 System returns Access Denied without leaking resource existence or details 
-**Postconditions**
+**outputs**
 • Success: The actor receives only the data they are allowed to see, and the access decision is logged.
 • Failure: No case data is exposed; a clear Access Denied message is displayed; the event is recorded for compliance and monitoring.
 
