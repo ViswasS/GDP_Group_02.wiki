@@ -1,4 +1,4 @@
-**Use Case: Validate Required Symptom Fields (Alert Missing)**
+## Use Case: Validate Required Symptom Fields (Alert Missing)
 <img width="975" height="305" alt="image" src="https://github.com/user-attachments/assets/2e8cc622-b90f-429b-a9aa-938da193e35a" />
 
 **Goal**: To ensure that the patient properly fills out the symptom form and to notify them if any essential fields are left empty promptly.
@@ -20,12 +20,10 @@
 2. Complete the Required Fields.
 3. Submit the Questionnaire. 
 4. Perform Client-side Validation (Check for Required Fields). 
-         
- **Alternate / Exception Flow (required fields missing)**
-1. The system identifies one or more required fields that are not filled in. 
-2. The system sends an alert to the patient with a clear message indicating which fields are missing.
-3. The system highlights the missing fields, focuses on the first one, and scrolls it into view.
-4. The patient fills in the missing information and resubmits the form.
+5. The system identifies one or more required fields that are not filled in. 
+6. The system sends an alert to the patient with a clear message indicating which fields are missing.
+7. The system highlights the missing fields, focuses on the first one, and scrolls it into view.
+8. The patient fills in the missing information and resubmits the form.
 
 **outputs:**
 
@@ -34,7 +32,7 @@
 • If unsuccessful: The patient is informed clearly; missing fields are highlighted, and submission is blocked until corrections are made.
 
 
-**Use Case: Maintain Audit Log**
+## Use Case: Maintain Audit Log
 
 <img width="975" height="465" alt="image" src="https://github.com/user-attachments/assets/cb87f4f6-5975-41a6-af6b-f489cb313b05" />
 
@@ -69,7 +67,7 @@ Audit store is reachable, or a local queue is enabled for temporary persistence.
  •On Failure:  If there's an issue, the entry is queued for a retry and won't be lost. o The main action (submit/result/override) will still go through, even if there's a slight delay in logging the audit.
 
 
-**Use Case: Optimize Image for Triage (Compress/Resize Very Large Images)**
+## Use Case: Optimize Image for Triage (Compress/Resize Very Large Images)
 
 <img width="975" height="180" alt="image" src="https://github.com/user-attachments/assets/51cd01b7-aae6-4890-8626-dc1547b485f4" />
 
@@ -105,7 +103,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 •The image meets the size and dimension requirements for timely AI inference, resulting in reduced expected latency.
 
 
-**Use Case 4: Display Clear Error Messages on Upload/AI Failure**
+## Use Case 4: Display Clear Error Messages on Upload/AI Failure
 
 <img width="975" height="203" alt="image" src="https://github.com/user-attachments/assets/05c4252a-797a-4fe1-811e-d771e4e58834" />
 
@@ -138,7 +136,7 @@ Upload/stream the optimized image to the AI service and continue the triage flow
 •Patient’s entered data remains intact on the page.
 
 
-**Use Case: Enforce Role-Based Access**
+## Use Case: Enforce Role-Based Access
 
 <img width="975" height="362" alt="image" src="https://github.com/user-attachments/assets/32489042-3c61-494f-b441-58fbecf71a46" />
 
