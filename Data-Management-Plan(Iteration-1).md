@@ -60,66 +60,84 @@
 
 * **Patient_ID:** The patient who submitted the case.
 
-Questionnaire_ID: The questionnaire associated with the case.
-Is_Emergency: Indicates whether the case is marked as an emergency.
-Doctor_ID: The doctor who is assigned to the case.
+* **Questionnaire_ID:** The questionnaire associated with the case.
 
-8. Response Information
+* **Is_Emergency:** Indicates whether the case is marked as an emergency.
 
-Response_ID: A unique response identifier for each response submitted.
-Case_ID: The triage case of the response.
-Question_ID: The question being answered.
+* **Doctor_ID:** The doctor who is assigned to the case.
 
-9. Image Information
+### 8. Response Information
 
-Image_ID: A unique ID for each uploaded image.
-Case_ID: Points to the case with which the image is associated.
-Question_Flags: Annotations or flags connecting the image to specific questions or conditions.
+* **Response_ID:** A unique response identifier for each response submitted.
 
-10. AI Model Information
+* **Case_ID:** The triage case of the response.
 
-Model_ID: A unique ID for each AI model version.
-Name: The name of the used AI model for inference.
-Version: The deployed version number of the AI model.
+* **Question_ID:** The question being answered.
 
-11. AI Inference Information
+### 9. Image Information
 
-Inference_ID: A unique ID for each AI inference process.
-Case_ID: The reference case which was triaged.
-Predicted: The predicted outcome or classification result of the model.
+* **Image_ID:** A unique ID for each uploaded image.
 
-12. Triage Result Information
+* **Case_ID:** Points to the case with which the image is associated.
 
-Result_ID: A result ID unique for each triage result.
-Case_ID: Refers to the case for which the result is produced.
-Recommendation: The final AI-suggested advice or triage recommendation (e.g., "Seek care", "Monitor at home").
+* **Question_Flags:** Annotations or flags connecting the image to specific questions or conditions.
 
-13. Doctor Review Information
+### 10. AI Model Information
 
-Review_ID: A review ID unique for each doctor's review.
-Case_ID: Refers to the triage case being reviewed.
-Doctor_ID: Refers to the physician performing the review.
-Action_Notes: The physician's notes, ruling, or override on the basis of the AI output.
+* **Model_ID:** A unique ID for each AI model version.
 
-14. Notification Information
+* **Name:** The name of the used AI model for inference.
 
-Notification_ID: A unique identifier for each notification.
-User_ID: The user to whom the notification is addressed.
-Message: Content of the notification message.
-Status: Indicates whether the notification has been sent, delivered, or read.
+* **Version:** The deployed version number of the AI model.
 
-15. Session Information
+### 11. AI Inference Information
 
-Session_ID: A unique identifier for each user session.
-User_ID: Refers to the currently logged-in user.
-Created_Time: Time stamp indicating when the session was initiated.
-Expired_Time: Time and date at which the session ended or expired.
+* **Inference_ID:** A unique ID for each AI inference process.
 
-16. Audit Log Information
+* **Case_ID:** The reference case which was triaged.
 
-Audit_ID: Unique number for all logged activities.
-User_ID: User who took the action.
-Action: Action taken (e.g., created, updated, deleted).
-Resource_ID: Resource upon which action was taken.
-Resource_Type: Resource type affected (e.g., Case, Questionnaire).
+* **Predicted:** The predicted outcome or classification result of the model.
+
+### 12. Triage Result Information
+
+* **Result_ID:** A result ID unique for each triage result.
+
+* **Case_ID:** Refers to the case for which the result is produced.
+
+* **Recommendation:** The final AI-suggested advice or triage recommendation (e.g., "Seek care", "Monitor at home").
+
+### 13. Doctor Review Information
+
+* **Review_ID:** A review ID unique for each doctor's review.
+
+* **Case_ID:** Refers to the triage case being reviewed.
+
+* **Doctor_ID:** Refers to the physician performing the review.
+
+* **Action_Notes:** The physician's notes, ruling, or override on the basis of the AI output.
+
+### 14. Notification Information
+
+* **Notification_ID:** A unique identifier for each notification.
+
+* **User_ID:** The user to whom the notification is addressed.
+
+* **Message:** Content of the notification message.
+
+* **Status:** Indicates whether the notification has been sent, delivered, or read.
+
+### 15. Session Information
+
+* **Session_ID:** A unique identifier for each user session.
+* **User_ID:** Refers to the currently logged-in user.
+* **Created_Time:** Time stamp indicating when the session was initiated.
+* **Expired_Time:** Time and date at which the session ended or expired.
+
+### 16. Audit Log Information
+
+* **Audit_ID:** Unique number for all logged activities.
+* **User_ID:** User who took the action.
+* **Action:** Action taken (e.g., created, updated, deleted).
+* **Resource_ID:** Resource upon which action was taken.
+* **Resource_Type:** Resource type affected (e.g., Case, Questionnaire).
 
