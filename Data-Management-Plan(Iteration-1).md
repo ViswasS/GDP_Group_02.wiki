@@ -2,21 +2,21 @@
 
 ### 1. User Information
 
-**User_ID:** Identifier for each user in the system.
+* **User_ID:** Identifier for each user in the system.
 
-**Role:** Represents the user's role (Admin, Doctor, or Patient).
+* **Role:** Represents the user's role (Admin, Doctor, or Patient).
 
-**Email:** User's registered email address for authentication.
+* **Email:** User's registered email address for authentication.
 
-**Password:** Password encrypted to enable secure logon.
+* **Password:** Password encrypted to enable secure logon.
 
-**MFA_Enabled:** Flag to indicate whether Multi-Factor Authentication is enabled for the user.
+* **MFA_Enabled:** Flag to indicate whether Multi-Factor Authentication is enabled for the user.
 
 ### 2. Admin Information
 
-**Admin_ID:** Identifier for each admin.
+* **Admin_ID:** Identifier for each admin.
 
-**Admin_Level:** Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
+* **Admin_Level:** Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
 
 3. Doctor Profile
 
