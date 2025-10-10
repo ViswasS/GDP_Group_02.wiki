@@ -129,15 +129,22 @@
 ### 15. Session Information
 
 * **Session_ID:** A unique identifier for each user session.
+
 * **User_ID:** Refers to the currently logged-in user.
+
 * **Created_Time:** Time stamp indicating when the session was initiated.
+
 * **Expired_Time:** Time and date at which the session ended or expired.
 
 ### 16. Audit Log Information
 
 * **Audit_ID:** Unique number for all logged activities.
+
 * **User_ID:** User who took the action.
+
 * **Action:** Action taken (e.g., created, updated, deleted).
+
 * **Resource_ID:** Resource upon which action was taken.
+
 * **Resource_Type:** Resource type affected (e.g., Case, Questionnaire).
 
