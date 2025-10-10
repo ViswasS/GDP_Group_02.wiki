@@ -1,71 +1,79 @@
 ## 1. Performance
-The EdgeCare AI system needs to quickly process uploaded images and symptom data to provide feedback for triage that feels almost real-time.
 
-The application should load interfaces and show results without delay, ensuring a smooth experience for both patients and doctors.
+The EdgeCare AI platform will need to process uploaded images and symptom data quickly enough to provide feedback for triage in under 5 seconds such that results will appear nearly real-time.
 
-Notifications and alerts about precautionary measures or severity assessments must come through reliably and without any holdups.
+The app will need to load interfaces and render results within 2 seconds, so users and doctors have a smooth experience.
+
+Warnings and alerts about cautionary measures or severity grading will need to propagate reliably in 2 seconds after an event has been triggered and not be delayed.
 
 ## 2. Security
-All patient data, including images, symptom entries, and generated reports, must be securely encrypted during both storage and transmission.
 
-User accounts for patients and physicians should be safeguarded with robust authentication methods to keep unauthorized access at bay.
+Patient information in the form of images, symptom entries, and reports produced must be securely stored using AES-256 encryption and securely transmitted using TLS 1.3.
 
-The end-to-end triage processing, from upload to result display, must be completed in under 10 seconds.
+Patient and physician user accounts need to be secured with top-of-the-line authentication mechanisms such as two-factor authentication (2FA) and at least a 12-character password to prevent unauthorized access.
+
+End-to-end triage processing, from upload to display of results, must be achieved in under 10 seconds with 99% reliability. 
 
 ## 3. Stability & Reliability
-The application should gracefully handle crashes, network hiccups, or unexpected shutdowns without losing any data.
 
-Generated triage reports and notifications need to stay consistent and accurate, even when the workload varies.
+The software must recover well from crashes, network malfunctions, or abrupt shutdowns without data loss and recover within 60 seconds of failure.
 
-The system's core services must maintain an uptime of 99.9%.
+Triage reports and notifications created must be consistent and accurate, at least 99% consistent even in fluctuating workloads.
 
-The system must guarantee zero data loss for in-progress or completed triage cases during an unexpected shutdown.
+The main services of the system must have an uptime of 99.9% for the whole year.
+
+The system must support zero loss of data for continuous or completed triage cases during an unplanned shutdown.
 
 ## 4. Availability
-Patients should be able to access the app to check preliminary assessments and view precautionary measures, even if the central server is temporarily down.
-The system uptime Maintain at least 99.5% uptime for all critical services to ensure continuous accessibility.
 
-The Load Handling Support up to 1000 concurrent users without degradation in response time under 5 seconds per request.
+Users should be able to access the application to view initial diagnoses and view precautionary measures even if the central server is down for a brief period. The system must support at least 99.5% uptime for all mission-critical services to ensure round-the-clock availability.
+
+It must support up to 1,000 concurrent users without degradation in response time, with responses occurring less than 5 seconds per request.
 
 ## 5. Usability
-The interface should be straightforward, intuitive, and user-friendly for patients who may not be tech-savvy.
 
-Results, alerts, and guidance must be presented in clear, actionable language (like “apply topical care” or “schedule a doctor visit”), steering clear of any technical jargon or errors.
+The interface must be easy to use, intuitive, and uncomplicated by patients who are not necessarily computer literate, receiving a usability rating of at least 85% during testing.
 
-The primary task of submitting a case for triage must be completed by 95% of first-time users without assistance.
+Results, reminders, and advice must be presented in clear, actionable language (e.g., "use topical treatment" or "schedule doctor appointment"), at no higher than a Grade 8 level of readability, and without any technical vocabulary or spelling errors.
 
+The first step of inputting a case for triage must be achieved by 95% of new users independently.
 
 ## 6. Scalability
-The platform should efficiently manage an increasing number of patients, doctors, and triage cases without any drop in performance.
 
-The backend should support easy integration of additional diseases or conditions, paving the way for future growth of the system.
+The system should manage an increasing volume of patients, doctors, and cases of triage with no degradation in performance and support 2,000 users with less than 10% degradation in performance.
 
-The system must support 1000 concurrent users without degrading the established performance metrics.
+The backend should facilitate easy incorporation of new diseases or conditions within 2 hours of configuration to prepare for system future extension.
+
+The system should be able to sustain 1,000 concurrent users without affecting the defined performance levels.
 
 ## 7. Maintainability
-AI models and classification algorithms should be updatable independently, so there’s no need for a complete system reinstall.
 
-The codebase must remain modular, making it easy to add new disease categories, reporting features, or analytics tools.
+AI models and classification algorithms need to be able to be updatable independently within 15 minutes without needing a complete reinstall of the system.
 
-The system must be capable of supporting a scheduled monthly release cycle. This ensures that all updates, including AI model improvements, feature enhancements, and bug fixes, are delivered to users in a timely and predictable manner at least once per month.
+The codebase should be modular, less than 10% overlap in code, so it is easy to add new disease categories, reporting, or analytics tools.
+
+The platform must be capable of supporting a scheduled monthly release schedule so that updates like AI model improvement, feature introduction, and bug fixes are released at least once a month.
 
 ## 8. Explainability
-It's crucial for AI predictions to be clear and understandable for both patients and doctors. This means providing visual explanations, like Grad-CAM or SHAP, that show why a particular condition was flagged.
 
-Having explainable outputs is key to building trust in AI decisions and empowering informed clinical actions.
+AI predictions must be transparent and understandable to both patients and physicians. This entails providing visual explanations, such as Grad-CAM or SHAP, which present the reasons why a certain condition was emphasized in less than 3 seconds per prediction.
 
-For a given prediction, if the input image is slightly altered, the new explanation generated must be highly consistent with the original. Specifically, at least 2 of the top 3 contributing factors identified must remain the same. This ensures the model's reasoning is robust and trustworthy.
+Being explainable is critical to the build-up of trust in AI-driven decisions and facilitating well-grounded clinical decisions, with at least 85% of doctors assessing explanations as clear or extremely clear.
+
+For any prediction, if the input image is slightly altered, the new explanation generated should strongly resemble the one generated before. Specifically, at least 2 of the top 3 contributing factors emphasized should remain unchanged.
 
 ## 9. Interoperability
-The outputs generated by AI should be straightforward for everyone to grasp doctors, patients, and caregivers alike.
 
-Each triage result needs to come with easy-to-follow instructions and clear precautionary measures, so users can confidently take the next steps without needing any medical or technical background.
+The outputs generated by AI should be simple for everyone to comprehend—physicians, patients, and caregivers.
 
-The Comprehension rate must be least 90% of users including non-medical individuals should correctly interpret AI-generated recommendations in usability testing.
+Each triage result should come with easy-to-follow instructions and easy-to-take precautionary measures so consumers can proceed with confidence without having to know any medical or technical details.
+
+The comprehension rate should be a minimum of 90% of users, both medical and non-medical, which should be able to correctly understand AI-driven suggestions in usability testing.
 
 ## 10. Privacy & Compliance
-Access to patient data and generated triage reports should be limited to authorized physicians only.
 
-Patients should have complete control over their personal information, including the ability to download or delete their data, ensuring full compliance with healthcare regulations.
+Authorized physicians should be able to access patient data and automated triage reports only using role-based access control (RBAC).
 
-Each log must capture the user ID, the specific patient data accessed, the user's IP address, a precise timestamp, and the exact action performed 
+Full control over their personal data should be provided to patients, with download or delete options, for 100% HIPAA and GDPR compliancy.
+
+Each log must capture the user ID, the accessed patient data in particular, the user IP address, a unique timestamp, and the specific action performed, with the logs retaining at least 1 year of storage.
