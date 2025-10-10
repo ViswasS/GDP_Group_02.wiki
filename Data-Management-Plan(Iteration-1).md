@@ -148,3 +148,97 @@
 
 * **Resource_Type:** Resource type affected (e.g., Case, Questionnaire).
 
+
+Data Security Plans
+Access Controls
+
+Role-Based Access Control (RBAC):
+User access is determined by the Role attribute in the USER table and admin_level in ADMIN_PROFILE.
+
+Admin: Full access to user administration, system logs, triage cases, and AI models.
+
+Doctor: Access to assigned or escalated triage cases, possible to review, confirm, or override AI results.
+
+Patient: Limited to their own triage history, images, and results.
+
+Authentication:
+Strong password policy with optional Multi-Factor Authentication (MFA) through mfa_enabled in the USER table.
+
+Session Control:
+Sessions are controlled through the Session table in order to keep each login time-limited and traceable through created_time and expired_time.
+
+Data Encryption
+
+At Rest:
+Critical data like passwords, emails, images, and AI predictions are encrypted through AES-256 encryption.
+
+In Transit:
+All communication between client and server uses HTTPS/TLS for safe data transfer.
+
+Sensitive Fields:
+
+USER.password: Salted and hashed.
+
+IMAGE.question_flags: Encrypted if they contain identifiable data.
+
+AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
+
+Regular Security Audits
+
+Conduct periodic vulnerability scans, code audits, and penetration testing.
+
+All administrator and doctor activities are written to the AUDIT_LOG table through fields such as user_id, action, and resource_type.
+
+Logs are immutable and retained for compliance and audit purposes.
+
+Data Backup and Recovery
+
+Automatic Daily Backups: Database and media (images, results) backed up on a daily basis to secure cloud storage.
+
+Version Control: All backups are time-stamped and can be rolled back to recover.
+
+Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER, and AI_INFERENCE.
+
+Privacy and Compliance
+
+Preferential patient consent is stored in PATIENT_PROFILE.consent_status and enforced rigorously.
+
+Personal Health Information (PHI) is anonymized or pseudonymized when used for training AI models.
+
+Compliance requirements followed: HIPAA and GDPR (where applicable).
+
+⚙️ Mapping of Functional Requirements to Data Storage
+1. User Registration and Management
+
+Related Tables: USER, ADMIN_PROFILE, DOCTOR_PROFILE, PATIENT_PROFILE, SESSION
+Description: Stores user credentials, roles, MFA, and session activity. Users and Admins create users and apply privileges.
+
+2. Submission of Triage Cases
+
+Related Tables: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
+Description: Patients submit triage cases by responding to questionnaires and uploading images. Each case points to a specific patient, questionnaire, and  doctor association.
+
+3. AI Evaluation and Recommendations
+
+Related Tables: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
+Description: Every case submitted is processed by an AI model. Predictions are recorded in AI_INFERENCE, and the resulting recommendation is stored in TRIAGE_RESULT.
+
+4. Doctor Review and Decision
+
+Related Tables: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
+Description: Doctors can check or override AI results and add comments. All review operations are traced for auditing purposes.
+
+5. Notifications
+
+Related Tables: Notification
+Description: Sends and tracks notifications of triage status, review completion, or system messages to doctors and patients.
+
+6. Auditing and Security
+
+Related Tables: USER, ADMIN_PROFILE, Session, AUDIT_LOG
+Description: Logs session activities, tracks user interactions, and provides end-to-end traceability for admin and clinical operations.
+
+7. Data Management and AI Governance
+
+Related Tables: AI_INFERENCE, AI_MODEL, AUDIT_LOG
+Description: Tracks model versions, predictions, and their usage in patient triage. All inferences are auditable, ensuring transparency of AI usage.
