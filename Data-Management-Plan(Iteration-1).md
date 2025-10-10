@@ -1,263 +1,152 @@
-Data Management Plan — EdgeCare Triage
-1) Summary of Data to Be Stored (field-level, non-technical friendly)
-A. User & Access
+Summary of Data to be Stored
 
-User (all app accounts)
+1. Admin Information
 
-user_id (UUID)
+Admin ID: Unique identifier for every admin 
+Admin Level/Role: Authorization level or role for the admin 
+Email & Auth: Admin's login identity and security settings (USER.email, USER.password, USER.mfa_enabled).
 
-role (Patient | Doctor | Admin)
+2. User Information
 
-name_first, name_last
+User ID: Unique identifier for every system user (USER.user_id).
+Email & Auth: Email, password (hashed), MFA flag (USER.email, USER.password, USER.mfa_enabled).
+Role: User role (Patient, Doctor, Admin) (USER.role).
 
-email (unique)
+3. Patient Profile
 
-phone (optional)
+Patient ID: Unique per patient (PATIENT_PROFILE.patient_id).
+Language: Preferred language (PATIENT_PROFILE.Language).
+Consent Status: Data consent/permission status (PATIENT_PROFILE.consent_status).
 
-password_hash (never store raw passwords)
+4. Doctor Profile
 
-mfa_enabled (boolean)
+Doctor ID: Unique per doctor (DOCTOR_PROFILE.doctor_id).
+License Number: Professional license number (DOCTOR_PROFILE.license_number).
+Specialty: Medical specialty (DOCTOR_PROFILE.specialty).
+Experience: Years or experience level (DOCTOR_PROFILE.experience).
 
-status (active, suspended)
+5. Triage Case Details
 
-created_at, updated_at
+Case ID: Unique per case (TRIAGE_CASE.case_id).
+Patient ID: Patient owning the case (TRIAGE_CASE.patient_id).
+Questionnaire ID: Associated questionnaire used (TRIAGE_CASE.questionnaire_id).
+Emergency Flag: Whether or not the case is flagged as emergency (TRIAGE_CASE.is_emergency).
+Assigned Doctor: Optional doctor assigned (TRIAGE_CASE.doctor_id).
 
-Patient Profile
+6. Questionnaire & Questions
 
-patient_id (FK → User.user_id)
+Questionnaire: Unique identifier, title, status if activated, duration, context for meds
+(QUESTIONNAIRE.questionnaire_id, title, is_active, duration, medications).
+Question: Every question associated with a questionnaire
+(QUESTION.question_id, QUESTION.questionnaire_id).
 
-dob, sex (optional), primary_language
+7. Patient Responses (Answers)
 
-consent_status (granted | revoked | pending)
+Response ID: Unique ID for every answer (RESPONSE.response_id).
+Case ID: Case that this answer belongs to (RESPONSE.case_id).
+Question ID: Question being responded to (RESPONSE.question_id).
 
-consent_timestamp
+8. Images (Clinical Photos)
 
-Doctor Profile
+Image ID: Unique ID for every image uploaded (IMAGE.image_id).
+Case ID: Case that this image belongs to (IMAGE.case_id).
+Question Flags: Tags/notes linking image to specific questions or findings (IMAGE.question_flags).
 
-doctor_id (FK → User.user_id)
+9. AI Models & Inference
 
-license_number, specialty
+Model: Model ID, name, version of the AI model used
+(AI_MODEL.model_id, name, version).
+Inference: Model output per case (AI_INFERENCE.inference_id, case_id, predicted).
 
-clinic_name
+10. Triage Result (Final Recommendation)
 
-Admin Profile
+Result ID: Unique ID of the outcome (TRIAGE_RESULT.result_id).
+Case ID: Case where result is received (TRIAGE_RESULT.case_id).
+Recommendation: Patient advice (e.g., "Seek care", "Monitor at home")
+(TRIAGE_RESULT.recommendation).
 
-admin_id (FK → User.user_id)
+11. Doctor Review & Notes
 
-admin_level (super, standard)
+Review ID: Unique ID for each review (ADOCTOR_REVIEW.review_id).
+Case ID / Doctor ID: Refer to reviewed case and review doctor
+(ADOCTOR_REVIEW.case_id, ADOCTOR_REVIEW.doctor_id).
+Action Notes: Confirmation/override notes, guidance (ADOCTOR_REVIEW.action_notes).
 
-B. Questionnaires & Responses
+12. Notifications
 
-Questionnaire (versioned set of questions)
+Notification ID: Unique ID for every notification (Notification.notification_id).
+User ID: User receiving the notification (Notification.user_id).
+Message & Status: Notification content and delivery/read status
+(Notification.message, Notification.Status).
 
-questionnaire_id
+13. Sessions & Audit Logging
 
-title (e.g., “Skin Rash Intake v1.2”)
+Session: Session tracking for authenticated sessions (Session.session_id, user_id, created_time, expired_time).
+Audit Log: Sensitive/privileged actions logging
+(AUDIT_LOG.audit_id, user_id, action, resource_id, resource_type).
 
-version
+Data Security Plans
+Access Restrictions (RBAC)
 
-is_active
+Roles: Use USER.role (Patient, Doctor, Admin) and admin levels via ADMIN_PROFILE.admin_level.
 
-created_by (Admin)
+Scope: Patients view only their own TRIAGE_CASE data; physicians view assigned/highest-priority cases; admins view config and users.
 
-created_at
+Least Privilege: Role/level allowlisted API endpoints.
 
-Question
+Authentication
 
-question_id
+Strong passwords (hashed + salted), MFA via USER.mfa_enabled.
 
-questionnaire_id (FK)
+Short-lived Session tokens with refresh; invalidate on risk events (password change, device changed).
 
-text
+Data Encryption
 
-type (scale, boolean, text, select)
+In transit: HTTPS/TLS for all client and service requests.
 
-required (boolean)
+At rest: Encrypt object store and DB volumes; field-level encryption for IMAGE payload/URIs, sensitive RESPONSE values, and USER.email can be considered.
 
-order_index
+Keys: KMS Managed; keys need to be rotated periodically.
 
-Case (TriageCase) — one patient submission session
+Regular Security Audits
 
-case_id
+Periodic vulnerability scans, dependency scanning, and pen-tests.
 
-patient_id (FK)
+Monitor and alert on anomalous access patterns; correlate with AUDIT_LOG.
 
-questionnaire_id (FK)
+Data Backup & Recovery
 
-submitted_at
+Regular, encrypted backup; point-in-time restore for DB.
 
-status (open | triaged | doctor_reviewed | closed)
+Versioned object store for images; periodic restore drill.
 
-Response
+Mapping of Functional Requirements to Data Storage
+User Registration and Management
 
-response_id
+Related Data Storage: USER, PATIENT_PROFILE, DOCTOR_PROFILE, Session, AUDIT_LOG
+Requirement: Securely create/manage accounts; enforce MFA; log admin actions and sessions.
 
-case_id (FK)
+Triage Case Creation & Patient Input
 
-question_id (FK)
+Related Data Storage: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
+Requirement: Patients input questionnaires and add photos; system stores answers and photos per case.
 
-answer_text (normalized text value)
+AI Evaluation & Recommendation
 
-answer_numeric (optional)
+Related Data Storage: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
+Requirement: Store what model/version ran, store prediction, and store final recommendation.
 
-answer_choice (optional)
+Doctor Review & Override
 
-C. Images & AI Inference
+Related Data Storage: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
+Requirement: Doctors view cases, confirm/override results, add notes; all actions are traceable.
 
-Image
+Notifications
 
-image_id
+Related Data Storage: Notification
+Requirement: Notify users (e.g., result ready, doctor commented) and track delivery/status.
 
-case_id (FK)
+Security & Compliance Operations
 
-storage_uri (object storage path; images are not stored inside DB)
-
-thumbnail_uri (optional)
-
-captured_at
-
-quality_flags (e.g., blurry=true, low_light=true)
-
-hash (for deduplication)
-
-AI Model Registry
-
-model_id
-
-name, version
-
-framework (TF Lite, etc.)
-
-quantization (int8, fp16)
-
-deployed_at
-
-AI Inference
-
-inference_id
-
-case_id (FK)
-
-model_id (FK)
-
-predicted_condition (text label)
-
-severity (low | moderate | high)
-
-confidence (0–1)
-
-latency_ms
-
-ran_on_device (boolean)
-
-inferred_at
-
-D. Triage Results, Doctor Actions & Guidance
-
-Triage Result
-
-result_id
-
-case_id (FK)
-
-recommendation (“Monitor at home”, “Seek care”)
-
-self_care_advice (text)
-
-follow_up_window (e.g., “48h”)
-
-generated_at
-
-Doctor Review / Override
-
-review_id
-
-case_id (FK)
-
-doctor_id (FK)
-
-action (confirmed | overridden)
-
-final_diagnosis (optional)
-
-notes
-
-reviewed_at
-
-E. Notifications, Tele-consult, Audit
-
-Notification
-
-notification_id
-
-user_id (FK)
-
-channel (app, email, sms)
-
-message
-
-sent_at
-
-delivery_status
-
-Teleconsult (optional, if prototyped)
-
-tele_id
-
-case_id (FK)
-
-doctor_id (FK)
-
-scheduled_start, scheduled_end
-
-join_link (if external provider)
-
-status
-
-Audit Log
-
-audit_id
-
-actor_user_id (FK)
-
-action (view_case, edit_result, override, export_pdf, login, etc.)
-
-resource_type (Case, Image, Result, User, etc.)
-
-resource_id
-
-ip_address, user_agent
-
-timestamp
-
-F. Security, Session & Keys
-
-Session
-
-session_id
-
-user_id (FK)
-
-created_at, expires_at
-
-ip_address
-
-revoked (boolean)
-
-KeyStore / Secrets (stored in a secure secrets manager; only references in DB)
-
-key_id
-
-purpose (encryption_at_rest, signing, etc.)
-
-rotation_date
-
-
-
-Add: 
-doctors profile : experience
-Question: itching level or pain level, duration(from how many days), medications taken till now for that rash, had this had previously,part of the body??
-emergency case: also add doctor option in emergency case
-
-
-Remove: teleconsult,
+Related Data Storage: Session, AUDIT_LOG, ADMIN_PROFILE, USER
+Requirement: Enforce access controls, audit privileged actions, and offer traceability.
