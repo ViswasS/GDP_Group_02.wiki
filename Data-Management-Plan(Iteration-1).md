@@ -18,36 +18,48 @@
 
 * **Admin_Level:** Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
 
-3. Doctor Profile
+### 3. Doctor Profile
 
-Doctor_ID: ID for each doctor.
-License_Number: Professional license number issued to the doctor.
-Specialty: Medical specialty domain (e.g., Dermatology).
-Experience: Years of experience or expertise level of the doctor.
+* **Doctor_ID:** ID for each doctor.
 
-4. Patient Profile
+* **License_Number:** Professional license number issued to the doctor.
 
-Patient_ID: ID for each patient.
-Language: Preferred language of communication for the patient.
-Consent_Status: Whether or not the patient has consented to data processing.
+* **Specialty:** Medical specialty domain (e.g., Dermatology).
 
-5. Questionnaire Information
+* **Experience:** Years of experience or expertise level of the doctor.
 
-Questionnaire_ID: Unique identifier for each questionnaire.
-Title: Title or name of the questionnaire.
-Is_Active: Indicates whether or not the questionnaire is active.
-Duration: Average time taken to complete the questionnaire.
-Medications: Optional field listing out any medications relating to the questions.
+### 4. Patient Profile
 
-6. Question Information
+* **Patient_ID:** ID for each patient.
 
-Question_ID: Unique identifier for each question.
-Questionnaire_ID: Points to the questionnaire the question belongs to.
+* **Language:** Preferred language of communication for the patient.
 
-7. Triage Case Details
+* **Consent_Status:** Whether or not the patient has consented to data processing.
 
-Case_ID: A unique case identifier for each triage case submitted by a patient.
-Patient_ID: The patient who submitted the case.
+### 5. Questionnaire Information
+
+* **Questionnaire_ID:** Unique identifier for each questionnaire.
+
+* **Title:** Title or name of the questionnaire.
+
+* **Is_Active:** Indicates whether or not the questionnaire is active.
+
+* **Duration:** Average time taken to complete the questionnaire.
+
+* **Medications:** Optional field listing out any medications relating to the questions.
+
+### 6. Question Information
+
+* **Question_ID:** Unique identifier for each question.
+
+* **Questionnaire_ID:** Points to the questionnaire the question belongs to.
+
+### 7. Triage Case Details
+
+* **Case_ID:** A unique case identifier for each triage case submitted by a patient.
+
+* **Patient_ID:** The patient who submitted the case.
+
 Questionnaire_ID: The questionnaire associated with the case.
 Is_Emergency: Indicates whether the case is marked as an emergency.
 Doctor_ID: The doctor who is assigned to the case.
