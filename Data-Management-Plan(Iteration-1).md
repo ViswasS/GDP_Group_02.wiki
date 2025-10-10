@@ -1,152 +1,107 @@
 Summary of Data to be Stored
+1. User Information
 
-1. Admin Information
+User_ID: Identifier for each user in the system.
+Role: Represents the user's role (Admin, Doctor, or Patient).
+Email: User's registered email address for authentication.
+Password: Password encrypted to enable secure logon.
+MFA_Enabled: Flag to indicate whether Multi-Factor Authentication is enabled for the user.
 
-Admin ID: Unique identifier for every admin 
-Admin Level/Role: Authorization level or role for the admin 
-Email & Auth: Admin's login identity and security settings (USER.email, USER.password, USER.mfa_enabled).
+2. Admin Information
 
-2. User Information
+Admin_ID: Identifier for each admin.
+Admin_Level: Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
 
-User ID: Unique identifier for every system user (USER.user_id).
-Email & Auth: Email, password (hashed), MFA flag (USER.email, USER.password, USER.mfa_enabled).
-Role: User role (Patient, Doctor, Admin) (USER.role).
+3. Doctor Profile
 
-3. Patient Profile
+Doctor_ID: ID for each doctor.
+License_Number: Professional license number issued to the doctor.
+Specialty: Medical specialty domain (e.g., Dermatology).
+Experience: Years of experience or expertise level of the doctor.
 
-Patient ID: Unique per patient (PATIENT_PROFILE.patient_id).
-Language: Preferred language (PATIENT_PROFILE.Language).
-Consent Status: Data consent/permission status (PATIENT_PROFILE.consent_status).
+4. Patient Profile
 
-4. Doctor Profile
+Patient_ID: ID for each patient.
+Language: Preferred language of communication for the patient.
+Consent_Status: Whether or not the patient has consented to data processing.
 
-Doctor ID: Unique per doctor (DOCTOR_PROFILE.doctor_id).
-License Number: Professional license number (DOCTOR_PROFILE.license_number).
-Specialty: Medical specialty (DOCTOR_PROFILE.specialty).
-Experience: Years or experience level (DOCTOR_PROFILE.experience).
+5. Questionnaire Information
 
-5. Triage Case Details
+Questionnaire_ID: Unique identifier for each questionnaire.
+Title: Title or name of the questionnaire.
+Is_Active: Indicates whether or not the questionnaire is active.
+Duration: Average time taken to complete the questionnaire.
+Medications: Optional field listing out any medications relating to the questions.
 
-Case ID: Unique per case (TRIAGE_CASE.case_id).
-Patient ID: Patient owning the case (TRIAGE_CASE.patient_id).
-Questionnaire ID: Associated questionnaire used (TRIAGE_CASE.questionnaire_id).
-Emergency Flag: Whether or not the case is flagged as emergency (TRIAGE_CASE.is_emergency).
-Assigned Doctor: Optional doctor assigned (TRIAGE_CASE.doctor_id).
+6. Question Information
 
-6. Questionnaire & Questions
+Question_ID: Unique identifier for each question.
+Questionnaire_ID: Points to the questionnaire the question belongs to.
 
-Questionnaire: Unique identifier, title, status if activated, duration, context for meds
-(QUESTIONNAIRE.questionnaire_id, title, is_active, duration, medications).
-Question: Every question associated with a questionnaire
-(QUESTION.question_id, QUESTION.questionnaire_id).
+7. Triage Case Details
 
-7. Patient Responses (Answers)
+Case_ID: A unique case identifier for each triage case submitted by a patient.
+Patient_ID: The patient who submitted the case.
+Questionnaire_ID: The questionnaire associated with the case.
+Is_Emergency: Indicates whether the case is marked as an emergency.
+Doctor_ID: The doctor who is assigned to the case.
 
-Response ID: Unique ID for every answer (RESPONSE.response_id).
-Case ID: Case that this answer belongs to (RESPONSE.case_id).
-Question ID: Question being responded to (RESPONSE.question_id).
+8. Response Information
 
-8. Images (Clinical Photos)
+Response_ID: A unique response identifier for each response submitted.
+Case_ID: The triage case of the response.
+Question_ID: The question being answered.
 
-Image ID: Unique ID for every image uploaded (IMAGE.image_id).
-Case ID: Case that this image belongs to (IMAGE.case_id).
-Question Flags: Tags/notes linking image to specific questions or findings (IMAGE.question_flags).
+9. Image Information
 
-9. AI Models & Inference
+Image_ID: A unique ID for each uploaded image.
+Case_ID: Points to the case with which the image is associated.
+Question_Flags: Annotations or flags connecting the image to specific questions or conditions.
 
-Model: Model ID, name, version of the AI model used
-(AI_MODEL.model_id, name, version).
-Inference: Model output per case (AI_INFERENCE.inference_id, case_id, predicted).
+10. AI Model Information
 
-10. Triage Result (Final Recommendation)
+Model_ID: A unique ID for each AI model version.
+Name: The name of the used AI model for inference.
+Version: The deployed version number of the AI model.
 
-Result ID: Unique ID of the outcome (TRIAGE_RESULT.result_id).
-Case ID: Case where result is received (TRIAGE_RESULT.case_id).
-Recommendation: Patient advice (e.g., "Seek care", "Monitor at home")
-(TRIAGE_RESULT.recommendation).
+11. AI Inference Information
 
-11. Doctor Review & Notes
+Inference_ID: A unique ID for each AI inference process.
+Case_ID: The reference case which was triaged.
+Predicted: The predicted outcome or classification result of the model.
 
-Review ID: Unique ID for each review (ADOCTOR_REVIEW.review_id).
-Case ID / Doctor ID: Refer to reviewed case and review doctor
-(ADOCTOR_REVIEW.case_id, ADOCTOR_REVIEW.doctor_id).
-Action Notes: Confirmation/override notes, guidance (ADOCTOR_REVIEW.action_notes).
+12. Triage Result Information
 
-12. Notifications
+Result_ID: A result ID unique for each triage result.
+Case_ID: Refers to the case for which the result is produced.
+Recommendation: The final AI-suggested advice or triage recommendation (e.g., "Seek care", "Monitor at home").
 
-Notification ID: Unique ID for every notification (Notification.notification_id).
-User ID: User receiving the notification (Notification.user_id).
-Message & Status: Notification content and delivery/read status
-(Notification.message, Notification.Status).
+13. Doctor Review Information
 
-13. Sessions & Audit Logging
+Review_ID: A review ID unique for each doctor's review.
+Case_ID: Refers to the triage case being reviewed.
+Doctor_ID: Refers to the physician performing the review.
+Action_Notes: The physician's notes, ruling, or override on the basis of the AI output.
 
-Session: Session tracking for authenticated sessions (Session.session_id, user_id, created_time, expired_time).
-Audit Log: Sensitive/privileged actions logging
-(AUDIT_LOG.audit_id, user_id, action, resource_id, resource_type).
+14. Notification Information
 
-Data Security Plans
-Access Restrictions (RBAC)
+Notification_ID: A unique identifier for each notification.
+User_ID: The user to whom the notification is addressed.
+Message: Content of the notification message.
+Status: Indicates whether the notification has been sent, delivered, or read.
 
-Roles: Use USER.role (Patient, Doctor, Admin) and admin levels via ADMIN_PROFILE.admin_level.
+15. Session Information
 
-Scope: Patients view only their own TRIAGE_CASE data; physicians view assigned/highest-priority cases; admins view config and users.
+Session_ID: A unique identifier for each user session.
+User_ID: Refers to the currently logged-in user.
+Created_Time: Time stamp indicating when the session was initiated.
+Expired_Time: Time and date at which the session ended or expired.
 
-Least Privilege: Role/level allowlisted API endpoints.
+16. Audit Log Information
 
-Authentication
+Audit_ID: Unique number for all logged activities.
+User_ID: User who took the action.
+Action: Action taken (e.g., created, updated, deleted).
+Resource_ID: Resource upon which action was taken.
+Resource_Type: Resource type affected (e.g., Case, Questionnaire).
 
-Strong passwords (hashed + salted), MFA via USER.mfa_enabled.
-
-Short-lived Session tokens with refresh; invalidate on risk events (password change, device changed).
-
-Data Encryption
-
-In transit: HTTPS/TLS for all client and service requests.
-
-At rest: Encrypt object store and DB volumes; field-level encryption for IMAGE payload/URIs, sensitive RESPONSE values, and USER.email can be considered.
-
-Keys: KMS Managed; keys need to be rotated periodically.
-
-Regular Security Audits
-
-Periodic vulnerability scans, dependency scanning, and pen-tests.
-
-Monitor and alert on anomalous access patterns; correlate with AUDIT_LOG.
-
-Data Backup & Recovery
-
-Regular, encrypted backup; point-in-time restore for DB.
-
-Versioned object store for images; periodic restore drill.
-
-Mapping of Functional Requirements to Data Storage
-User Registration and Management
-
-Related Data Storage: USER, PATIENT_PROFILE, DOCTOR_PROFILE, Session, AUDIT_LOG
-Requirement: Securely create/manage accounts; enforce MFA; log admin actions and sessions.
-
-Triage Case Creation & Patient Input
-
-Related Data Storage: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
-Requirement: Patients input questionnaires and add photos; system stores answers and photos per case.
-
-AI Evaluation & Recommendation
-
-Related Data Storage: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
-Requirement: Store what model/version ran, store prediction, and store final recommendation.
-
-Doctor Review & Override
-
-Related Data Storage: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
-Requirement: Doctors view cases, confirm/override results, add notes; all actions are traceable.
-
-Notifications
-
-Related Data Storage: Notification
-Requirement: Notify users (e.g., result ready, doctor commented) and track delivery/status.
-
-Security & Compliance Operations
-
-Related Data Storage: Session, AUDIT_LOG, ADMIN_PROFILE, USER
-Requirement: Enforce access controls, audit privileged actions, and offer traceability.
