@@ -1,3 +1,6 @@
+
+<img width="3005" height="1624" alt="third usecase 2" src="https://github.com/user-attachments/assets/77f97d8a-a5f9-4d00-9a46-c4b2ad35b18f" />
+
 ## Summary of Data to be Stored
 
 ### 1. User Information
