@@ -8,7 +8,7 @@ Warnings and alerts about cautionary measures or severity grading will need to p
 
 ## 2. Security
 
-Patient information in the form of images, symptom entries, and reports produced must be securely stored using AES-256 encryption and securely transmitted using TLS 1.3.
+Patient information in the form of images, symptom entries, and reports produced must be securely stored using Advanced Encryption Standard-256 encryption and securely transmitted using Transport Layer Security 1.3.
 
 Patient and physician user accounts need to be secured with top-of-the-line authentication mechanisms such as two-factor authentication (2FA) and at least a 12-character password to prevent unauthorized access.
 
