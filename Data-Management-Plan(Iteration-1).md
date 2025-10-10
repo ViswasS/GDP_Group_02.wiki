@@ -152,65 +152,61 @@
 * **Resource_Type:** Resource type affected (e.g., Case, Questionnaire).
 
 
-Data Security Plans
-Access Controls
+## Data Security Plans
 
-Role-Based Access Control (RBAC):
-User access is determined by the Role attribute in the USER table and admin_level in ADMIN_PROFILE.
+1. Access Controls
 
-Admin: Full access to user administration, system logs, triage cases, and AI models.
+* Role-Based Access Control (RBAC): User access is determined by the Role attribute in the USER table and admin_level in ADMIN_PROFILE.
 
-Doctor: Access to assigned or escalated triage cases, possible to review, confirm, or override AI results.
+* Admin: Full access to user administration, system logs, triage cases, and AI models.
 
-Patient: Limited to their own triage history, images, and results.
+* Doctor: Access to assigned or escalated triage cases, possible to review, confirm, or override AI results.
 
-Authentication:
-Strong password policy with optional Multi-Factor Authentication (MFA) through mfa_enabled in the USER table.
+* Patient: Limited to their own triage history, images, and results.
 
-Session Control:
-Sessions are controlled through the Session table in order to keep each login time-limited and traceable through created_time and expired_time.
+* Authentication: Strong password policy with optional Multi-Factor Authentication (MFA) through mfa_enabled in the USER table.
 
-Data Encryption
+* Session Control: Sessions are controlled through the Session table in order to keep each login time-limited and traceable through created_time and expired_time.
 
-At Rest:
-Critical data like passwords, emails, images, and AI predictions are encrypted through AES-256 encryption.
+2. Data Encryption
 
-In Transit:
-All communication between client and server uses HTTPS/TLS for safe data transfer.
+* At Rest: Critical data like passwords, emails, images, and AI predictions are encrypted through AES-256 encryption.
 
-Sensitive Fields:
+* In Transit: All communication between client and server uses HTTPS/TLS for safe data transfer.
 
-USER.password: Salted and hashed.
+* Sensitive Fields:
 
-IMAGE.question_flags: Encrypted if they contain identifiable data.
+   USER.password: Salted and hashed.
 
-AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
+   IMAGE.question_flags: Encrypted if they contain identifiable data.
 
-Regular Security Audits
+   AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
 
-Conduct periodic vulnerability scans, code audits, and penetration testing.
+3. Regular Security Audits
 
-All administrator and doctor activities are written to the AUDIT_LOG table through fields such as user_id, action, and resource_type.
+* Conduct periodic vulnerability scans, code audits, and penetration testing.
 
-Logs are immutable and retained for compliance and audit purposes.
+* All administrator and doctor activities are written to the AUDIT_LOG table through fields such as user_id, action, and resource_type.
 
-Data Backup and Recovery
+* Logs are immutable and retained for compliance and audit purposes.
 
-Automatic Daily Backups: Database and media (images, results) backed up on a daily basis to secure cloud storage.
+4. Data Backup and Recovery
 
-Version Control: All backups are time-stamped and can be rolled back to recover.
+* Automatic Daily Backups: Database and media (images, results) backed up on a daily basis to secure cloud storage.
 
-Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER, and AI_INFERENCE.
+* Version Control: All backups are time-stamped and can be rolled back to recover.
 
-Privacy and Compliance
+* Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER, and AI_INFERENCE.
 
-Preferential patient consent is stored in PATIENT_PROFILE.consent_status and enforced rigorously.
+5. Privacy and Compliance
 
-Personal Health Information (PHI) is anonymized or pseudonymized when used for training AI models.
+* Preferential patient consent is stored in PATIENT_PROFILE.consent_status and enforced rigorously.
 
-Compliance requirements followed: HIPAA and GDPR (where applicable).
+* Personal Health Information (PHI) is anonymized or pseudonymized when used for training AI models.
 
-⚙️ Mapping of Functional Requirements to Data Storage
+* Compliance requirements followed: HIPAA and GDPR (where applicable).
+
+## Mapping of Functional Requirements to Data Storage
 1. User Registration and Management
 
 Related Tables: USER, ADMIN_PROFILE, DOCTOR_PROFILE, PATIENT_PROFILE, SESSION
