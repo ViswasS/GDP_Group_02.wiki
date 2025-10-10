@@ -154,7 +154,7 @@
 
 ## Data Security Plans
 
-1. Access Controls
+### 1. Access Controls
 
 * Role-Based Access Control (RBAC): User access is determined by the Role attribute in the USER table and admin_level in ADMIN_PROFILE.
 
@@ -168,7 +168,7 @@
 
 * Session Control: Sessions are controlled through the Session table in order to keep each login time-limited and traceable through created_time and expired_time.
 
-2. Data Encryption
+### 2. Data Encryption
 
 * At Rest: Critical data like passwords, emails, images, and AI predictions are encrypted through AES-256 encryption.
 
@@ -176,13 +176,13 @@
 
 * Sensitive Fields:
 
-   USER.password: Salted and hashed.
+   * USER.password: Salted and hashed.
 
-   IMAGE.question_flags: Encrypted if they contain identifiable data.
+   * IMAGE.question_flags: Encrypted if they contain identifiable data.
 
-   AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
+   *  AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
 
-3. Regular Security Audits
+### 3. Regular Security Audits
 
 * Conduct periodic vulnerability scans, code audits, and penetration testing.
 
@@ -190,7 +190,7 @@
 
 * Logs are immutable and retained for compliance and audit purposes.
 
-4. Data Backup and Recovery
+### 4. Data Backup and Recovery
 
 * Automatic Daily Backups: Database and media (images, results) backed up on a daily basis to secure cloud storage.
 
@@ -198,7 +198,7 @@
 
 * Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER, and AI_INFERENCE.
 
-5. Privacy and Compliance
+### 5. Privacy and Compliance
 
 * Preferential patient consent is stored in PATIENT_PROFILE.consent_status and enforced rigorously.
 
@@ -207,37 +207,45 @@
 * Compliance requirements followed: HIPAA and GDPR (where applicable).
 
 ## Mapping of Functional Requirements to Data Storage
-1. User Registration and Management
 
-Related Tables: USER, ADMIN_PROFILE, DOCTOR_PROFILE, PATIENT_PROFILE, SESSION
-Description: Stores user credentials, roles, MFA, and session activity. Users and Admins create users and apply privileges.
+### 1. User Registration and Management
 
-2. Submission of Triage Cases
+* Related Tables: USER, ADMIN_PROFILE, DOCTOR_PROFILE, PATIENT_PROFILE, SESSION
 
-Related Tables: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
-Description: Patients submit triage cases by responding to questionnaires and uploading images. Each case points to a specific patient, questionnaire, and  doctor association.
+* Description: Stores user credentials, roles, MFA, and session activity. Users and Admins create users and apply privileges.
 
-3. AI Evaluation and Recommendations
+### 2. Submission of Triage Cases
 
-Related Tables: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
-Description: Every case submitted is processed by an AI model. Predictions are recorded in AI_INFERENCE, and the resulting recommendation is stored in TRIAGE_RESULT.
+* Related Tables: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
 
-4. Doctor Review and Decision
+* Description: Patients submit triage cases by responding to questionnaires and uploading images. Each case points to a specific patient, questionnaire, and  doctor association.
 
-Related Tables: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
-Description: Doctors can check or override AI results and add comments. All review operations are traced for auditing purposes.
+### 3. AI Evaluation and Recommendations
 
-5. Notifications
+* Related Tables: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
 
-Related Tables: Notification
-Description: Sends and tracks notifications of triage status, review completion, or system messages to doctors and patients.
+* Description: Every case submitted is processed by an AI model. Predictions are recorded in AI_INFERENCE, and the resulting recommendation is stored in TRIAGE_RESULT.
 
-6. Auditing and Security
+### 4. Doctor Review and Decision
 
-Related Tables: USER, ADMIN_PROFILE, Session, AUDIT_LOG
-Description: Logs session activities, tracks user interactions, and provides end-to-end traceability for admin and clinical operations.
+* Related Tables: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
 
-7. Data Management and AI Governance
+* Description: Doctors can check or override AI results and add comments. All review operations are traced for auditing purposes.
 
-Related Tables: AI_INFERENCE, AI_MODEL, AUDIT_LOG
-Description: Tracks model versions, predictions, and their usage in patient triage. All inferences are auditable, ensuring transparency of AI usage.
+### 5. Notifications
+
+* Related Tables: Notification
+
+* Description: Sends and tracks notifications of triage status, review completion, or system messages to doctors and patients.
+
+### 6. Auditing and Security
+
+* Related Tables: USER, ADMIN_PROFILE, Session, AUDIT_LOG
+
+* Description: Logs session activities, tracks user interactions, and provides end-to-end traceability for admin and clinical operations.
+
+### 7. Data Management and AI Governance
+
+* Related Tables: AI_INFERENCE, AI_MODEL, AUDIT_LOG
+
+* Description: Tracks model versions, predictions, and their usage in patient triage. All inferences are auditable, ensuring transparency of AI usage.
