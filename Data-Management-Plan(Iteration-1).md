@@ -1,16 +1,19 @@
-Summary of Data to be Stored
-1. User Information
+## Summary of Data to be Stored
 
-User_ID: Identifier for each user in the system.
-Role: Represents the user's role (Admin, Doctor, or Patient).
-Email: User's registered email address for authentication.
-Password: Password encrypted to enable secure logon.
-MFA_Enabled: Flag to indicate whether Multi-Factor Authentication is enabled for the user.
+### 1. User Information
 
-2. Admin Information
+**User_ID:** Identifier for each user in the system.
 
-Admin_ID: Identifier for each admin.
-Admin_Level: Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
+**Role:** Represents the user's role (Admin, Doctor, or Patient).
+**Email:** User's registered email address for authentication.
+**Password:** Password encrypted to enable secure logon.
+**MFA_Enabled:** Flag to indicate whether Multi-Factor Authentication is enabled for the user.
+
+### 2. Admin Information
+
+**Admin_ID:** Identifier for each admin.
+
+**Admin_Level:** Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
 
 3. Doctor Profile
 
