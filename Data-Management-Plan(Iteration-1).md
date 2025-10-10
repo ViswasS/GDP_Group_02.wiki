@@ -5,8 +5,11 @@
 **User_ID:** Identifier for each user in the system.
 
 **Role:** Represents the user's role (Admin, Doctor, or Patient).
+
 **Email:** User's registered email address for authentication.
+
 **Password:** Password encrypted to enable secure logon.
+
 **MFA_Enabled:** Flag to indicate whether Multi-Factor Authentication is enabled for the user.
 
 ### 2. Admin Information
