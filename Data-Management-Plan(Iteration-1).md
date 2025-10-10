@@ -1,5 +1,5 @@
 
-<img width="800" height="900" alt="third usecase 2" src="https://github.com/user-attachments/assets/77f97d8a-a5f9-4d00-9a46-c4b2ad35b18f" />
+<img width="1200" height="1000" alt="third usecase 2" src="https://github.com/user-attachments/assets/77f97d8a-a5f9-4d00-9a46-c4b2ad35b18f" />
 
 ## Summary of Data to be Stored
 
