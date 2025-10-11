@@ -130,11 +130,6 @@
 
 * **Action:** Action taken (e.g., created, updated, deleted).
 
-* **Resource_ID:** Resource upon which action was taken.
-
-* **Resource_Type:** Resource type affected (e.g., Case, Questionnaire).
-
-
 ## Data Security Plans
 
 ### 1. Access Controls
