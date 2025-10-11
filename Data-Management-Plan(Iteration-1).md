@@ -158,13 +158,11 @@
 
    * IMAGE.question_flags: Encrypted if they contain identifiable data.
 
-   *  AI_INFERENCE.predicted: Encrypted to prevent exposure of model outputs.
-
 ### 3. Regular Security Audits
 
 * Conduct periodic vulnerability scans, code audits, and penetration testing.
 
-* All administrator and doctor activities are written to the AUDIT_LOG table through fields such as user_id, action, and resource_type.
+* All administrator and doctor activities are written to the AUDIT_LOG table through fields such as user_id, action.
 
 * Logs are immutable and retained for compliance and audit purposes.
 
@@ -174,7 +172,7 @@
 
 * Version Control: All backups are time-stamped and can be rolled back to recover.
 
-* Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER, and AI_INFERENCE.
+* Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USERE.
 
 ### 5. Privacy and Compliance
 
