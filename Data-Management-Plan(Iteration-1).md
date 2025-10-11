@@ -172,7 +172,7 @@
 
 * Version Control: All backups are time-stamped and can be rolled back to recover.
 
-* Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USERE.
+* Recovery Policy: Supports point-in-time recovery for important tables such as TRIAGE_CASE, USER.
 
 ### 5. Privacy and Compliance
 
