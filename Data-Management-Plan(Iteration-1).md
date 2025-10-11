@@ -5,7 +5,7 @@
 
 ## Summary of Data to be Stored
 
-### 1. User Information
+### 1. User 
 
 * **User_ID:** Identifier for each user in the system.
 
@@ -13,11 +13,11 @@
 
 * **Email:** User's registered email address for authentication.
 
-* **Password:** Password encrypted to enable secure logon.
+* **Password:** Password encrypted to enable secure login.
 
-* **MFA_Enabled:** Flag to indicate whether Multi-Factor Authentication is enabled for the user.
+* **MFA_Enabled:** Multi-Factor Authentication is enabled for the user.
 
-### 2. Admin Information
+### 2. Admin 
 
 * **Admin_ID:** Identifier for each admin.
 
@@ -31,7 +31,7 @@
 
 * **Specialty:** Medical specialty domain (e.g., Dermatology).
 
-* **Experience:** Years of experience or expertise level of the doctor.
+* **Experience:** Years of experience.
 
 ### 4. Patient Profile
 
@@ -39,27 +39,22 @@
 
 * **Language:** Preferred language of communication for the patient.
 
-* **Consent_Status:** Whether or not the patient has consented to data processing.
+* **Consent_Status:** Whether or not the patient has consented previously.
 
 ### 5. Questionnaire Information
 
-* **Questionnaire_ID:** Unique identifier for each questionnaire.
+* **Questionnaire_ID:** Unique identifier for each question.
 
-* **Title:** Title or name of the questionnaire.
+* **Title:** Description of the problem.
 
-* **Is_Active:** Indicates whether or not the questionnaire is active.
+* **Is_Active:** Indicates whether or not the session is active.
 
-* **Duration:** Average time taken to complete the questionnaire.
+* **Duration:** Duration of the problem.
 
-* **Medications:** Optional field listing out any medications relating to the questions.
+* **Medications:** Optional field listing out any medications used.
 
-### 6. Question Information
 
-* **Question_ID:** Unique identifier for each question.
-
-* **Questionnaire_ID:** Points to the questionnaire the question belongs to.
-
-### 7. Triage Case Details
+### 6. Triage Case 
 
 * **Case_ID:** A unique case identifier for each triage case submitted by a patient.
 
@@ -71,15 +66,9 @@
 
 * **Doctor_ID:** The doctor who is assigned to the case.
 
-### 8. Response Information
 
-* **Response_ID:** A unique response identifier for each response submitted.
 
-* **Case_ID:** The triage case of the response.
-
-* **Question_ID:** The question being answered.
-
-### 9. Image Information
+### 7. Image 
 
 * **Image_ID:** A unique ID for each uploaded image.
 
@@ -87,7 +76,7 @@
 
 * **Question_Flags:** Annotations or flags connecting the image to specific questions or conditions.
 
-### 10. AI Model Information
+### 8. AI Model Information
 
 * **Model_ID:** A unique ID for each AI model version.
 
@@ -95,15 +84,7 @@
 
 * **Version:** The deployed version number of the AI model.
 
-### 11. AI Inference Information
-
-* **Inference_ID:** A unique ID for each AI inference process.
-
-* **Case_ID:** The reference case which was triaged.
-
-* **Predicted:** The predicted outcome or classification result of the model.
-
-### 12. Triage Result Information
+### 9. Triage Result 
 
 * **Result_ID:** A result ID unique for each triage result.
 
@@ -111,7 +92,7 @@
 
 * **Recommendation:** The final AI-suggested advice or triage recommendation (e.g., "Seek care", "Monitor at home").
 
-### 13. Doctor Review Information
+### 10. Doctor Review 
 
 * **Review_ID:** A review ID unique for each doctor's review.
 
@@ -121,7 +102,7 @@
 
 * **Action_Notes:** The physician's notes, ruling, or override on the basis of the AI output.
 
-### 14. Notification Information
+### 11. Notification 
 
 * **Notification_ID:** A unique identifier for each notification.
 
@@ -131,7 +112,7 @@
 
 * **Status:** Indicates whether the notification has been sent, delivered, or read.
 
-### 15. Session Information
+### 12. Session 
 
 * **Session_ID:** A unique identifier for each user session.
 
@@ -141,7 +122,7 @@
 
 * **Expired_Time:** Time and date at which the session ended or expired.
 
-### 16. Audit Log Information
+### 13. Audit Log Information
 
 * **Audit_ID:** Unique number for all logged activities.
 
