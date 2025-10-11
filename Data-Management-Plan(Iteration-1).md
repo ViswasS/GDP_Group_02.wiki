@@ -192,19 +192,19 @@
 
 ### 2. Submission of Triage Cases
 
-* Related Tables: TRIAGE_CASE, QUESTIONNAIRE, QUESTION, RESPONSE, IMAGE
+* Related Tables: TRIAGE_CASE, QUESTIONNAIRE, IMAGE
 
 * Description: Patients submit triage cases by responding to questionnaires and uploading images. Each case points to a specific patient, questionnaire, and  doctor association.
 
 ### 3. AI Evaluation and Recommendations
 
-* Related Tables: AI_MODEL, AI_INFERENCE, TRIAGE_RESULT
+* Related Tables: AI_MODEL, TRIAGE_RESULT
 
-* Description: Every case submitted is processed by an AI model. Predictions are recorded in AI_INFERENCE, and the resulting recommendation is stored in TRIAGE_RESULT.
+* Description: Every case submitted is processed by an AI model. Predictions resulting recommendation is stored in TRIAGE_RESULT.
 
 ### 4. Doctor Review and Decision
 
-* Related Tables: ADOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
+* Related Tables: DOCTOR_REVIEW, TRIAGE_CASE, AUDIT_LOG
 
 * Description: Doctors can check or override AI results and add comments. All review operations are traced for auditing purposes.
 
@@ -222,6 +222,6 @@
 
 ### 7. Data Management and AI Governance
 
-* Related Tables: AI_INFERENCE, AI_MODEL, AUDIT_LOG
+* Related Tables: AI_MODEL, AUDIT_LOG
 
-* Description: Tracks model versions, predictions, and their usage in patient triage. All inferences are auditable, ensuring transparency of AI usage.
+* Description: Tracks model versions, predictions, and their usage in patient triage. 
