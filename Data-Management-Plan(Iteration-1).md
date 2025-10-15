@@ -7,7 +7,7 @@
 
 * **User_ID:** Identifier for each user in the system.
 
-* **Role:** Represents the user's role (Admin, Doctor, or Patient).
+* **Role:** Represents the user's role (Admin_Profile, Doctor_Profile, or Patient_Profile).
 
 * **Email:** User's registered email address for authentication.
 
@@ -15,7 +15,7 @@
 
 * **MFA_Enabled:** Multi-Factor Authentication is enabled for the user.
 
-### 2. Admin 
+### 2. Admin Profile
 
 * **Admin_ID:** Identifier for each admin.
 
@@ -39,7 +39,7 @@
 
 * **Consent_Status:** Whether or not the patient has consented previously.
 
-### 5. Questionnaire Information
+### 5. Questionnaire 
 
 * **Questionnaire_ID:** Unique identifier for each question.
 
@@ -52,7 +52,7 @@
 * **Medications:** Optional field listing out any medications used.
 
 
-### 6. Triage Case 
+### 6. Triage_Case 
 
 * **Case_ID:** A unique case identifier for each triage case submitted by a patient.
 
@@ -74,7 +74,7 @@
 
 * **Question_Flags:** Annotations or flags connecting the image to specific questions or conditions.
 
-### 8. AI Model Information
+### 8. AI Model
 
 * **Model_ID:** A unique ID for each AI model version.
 
@@ -82,7 +82,7 @@
 
 * **Version:** The deployed version number of the AI model.
 
-### 9. Triage Result 
+### 9. Triage_Result 
 
 * **Result_ID:** A result ID unique for each triage result.
 
