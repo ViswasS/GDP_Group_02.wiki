@@ -4,11 +4,11 @@
 
 **1. User**
 
-User_ID: Unique identifier for all users in the system.
-Role: Identification of the role of the user (Admin_Profile, Doctor_Profile, or Patient_Profile).
-Email: Email registered for verification.
-Password: Hashed password for secure authentication.
-MFA_Enabled: Flag for enabling Multi-Factor Authentication.
+* User_ID: Unique identifier for all users in the system.
+* Role: Identification of the role of the user (Admin_Profile, Doctor_Profile, or Patient_Profile).
+* Email: Email registered for verification.
+* Password: Hashed password for secure authentication.
+* MFA_Enabled: Flag for enabling Multi-Factor Authentication.
 
 **2. Admin Profile**
 
@@ -36,7 +36,7 @@ Is_Active: To denote if the questionnaire is active.
 Duration: Duration or validity.
 Medications: Optional list of medications in connection with the questionnaire.
 
-6. Triage Case
+**6. Triage Case**
 
 Case_ID: Triunique identifier of each submission to the triage.
 Patient_ID: Refers to the submitting patient.
@@ -44,54 +44,55 @@ Questionnaire_ID: Refers to the related questionnaire.
 Is_Emergency: Indicates whether the case is marked as an emergency.
 Doctor_ID: Refers to the doctor who the case is assigned to.
 
-7. Image
+**7. Image**
 
 Image_ID: Identifier of each image uploaded.
 Case_ID: Refers to the related triage case.
 Question_Flags: Notes or flags associating the image with specific conditions.
 Image: Binarily stored image data securely.
 
-8. Triage Result
+**8. Triage Result**
 
 Result_ID: Identifier of each AI-automated triage result.
 Case_ID: Identifier of the triage case for which the result was produced.
 Recommendation: AI-recommended advice or conclusion (e.g., "Seek care", "Monitor at home").
 
-9. Doctor Review
+**9. Doctor Review**
 
 Review_ID: Identifier for each doctor review.
 Case_ID: Identifier of the triage case being reviewed.
 Doctor_ID: Refers to the reviewing doctor.
 Action_Notes: Doctor's decision, note, or override to AI-recommended actions.
 
-10. Session
+**10. Session**
 
 Session_ID: Unique identifier for each user session.
 User_ID: Refers to the current logged-in user.
 Created_Time: Timestamp when the session was created.
 Expired_Time: Timestamp when the session expired.
 
-11. Notification
+**11. Notification**
 
 Notification_ID: Unique identifier of each notification.
 User_ID: Identifier of the receiving user.
 Message: Message text in the notification message.
 Status: Identifier of whether the message was sent, delivered, or read.
 
-12. Audit Log
+**12. Audit Log**
 
 Audit_ID: Unique identifier of each logged action.
 User_ID: User who initiated the action.
 Action: Type of action (created, updated, deleted).
 
-13. AI Model
+**13. AI Model**
 
 Model_ID: Unique identifier of each AI model.
 Name: Name of prediction-using model.
 Version: Version number of deployed model.
 
 Data Security Plans
-1. Access Controls
+
+**1. Access Controls**
 
 Role-Based Access Control (RBAC): Access by user role and admin level.
 
@@ -105,7 +106,7 @@ Authentication: Safe password policy with optional MFA.
 
 Session Control: Managed through Session table to limit and track all logins.
 
-2. Data Encryption
+**2. Data Encryption**
 
 At Rest: Sensitive data (passwords, emails, images, results) encrypted using AES-256.
 
@@ -117,7 +118,7 @@ USER.password – Stored hashed and salted.
 
 IMAGE.question_flags – Encrypted if it holds identifiable data.
 
-3. Security Audits on Regular Basis
+**3. Security Audits on Regular Basis**
 
 Regular penetration testing and vulnerability scanning.
 
@@ -125,7 +126,7 @@ All admin and doctor actions logged in the AUDIT_LOG table.
 
 Immutable logs stored for compliance purposes.
 
-4. Backups and Recovery
+**4. Backups and Recovery**
 
 Automatic Backups: Daily cloud backup of database and image data on a regular basis.
 
@@ -133,7 +134,7 @@ Version Control: Time-stamped backups for roll back.
 
 Recovery Policy: Supports point-in-time recovery for critical tables such as USER and TRIAGE_CASE.
 
-5. Privacy and Compliance
+**5. Privacy and Compliance**
 
 Patient consent strictly enforced using PATIENT_PROFILE.consent_status.
 
