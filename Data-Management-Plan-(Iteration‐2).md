@@ -2,94 +2,132 @@
 
 ## Summary of Data to be Stored
 
-**1. User**
+### 1. User
 
-* User_ID: Unique identifier for all users in the system.
-* Role: Identification of the role of the user (Admin_Profile, Doctor_Profile, or Patient_Profile).
-* Email: Email registered for verification.
-* Password: Hashed password for secure authentication.
-* MFA_Enabled: Flag for enabling Multi-Factor Authentication.
+* **User_ID:** Identifier for each user in the system.
 
-**2. Admin Profile**
+* **Role:** Represents the user's role (Admin_Profile, Doctor_Profile, or Patient_Profile).
 
-* Admin_ID: Unique identifier for each admin.
-* Admin_Level: Describes the level of authority of the admin (e.g., Super Admin, Data Admin).
+* **Email:** User's registered email address for authentication.
 
-**3. Doctor Profile**
+* **Password:** Password encrypted to enable secure login.
 
-* Doctor_ID: Unique identifier for all doctors.
-* License_Number: Professional license number issued to the doctor.
-* Specialty: Medical specialty of the Doctor (e.g., Dermatology).
-* Experience: Years of experience.
+* **MFA_Enabled:** Multi-Factor Authentication is enabled for the user.
 
-**4. Patient Profile**
+### 2. Admin Profile
 
-* Patient_ID: Individual unique identifier for each patient.
-* Language: Preferred language of communication.
-* Consent_Status: Status to denote if consent is given by the patient.
+* **Admin_ID:** Identifier for each admin.
 
-**5. Questionnaire**
+* **Admin_Level:** Level or authority of the admin in the system (e.g., Super Admin, Data Admin).
 
-* Questionnaire_ID: Unique identifier for each questionnaire.
-* Title: Description or title of the questionnaire.
-* Is_Active: To denote if the questionnaire is active.
-* Duration: Duration or validity.
-* Medications: Optional list of medications in connection with the questionnaire.
+### 3. Doctor Profile
 
-**6. Triage Case**
+* **Doctor_ID:** ID for each doctor.
 
-* Case_ID: Triunique identifier of each submission to the triage.
-* Patient_ID: Refers to the submitting patient.
-* Questionnaire_ID: Refers to the related questionnaire.
-* Is_Emergency: Indicates whether the case is marked as an emergency.
-* Doctor_ID: Refers to the doctor who the case is assigned to.
+* **License_Number:** Professional license number issued to the doctor.
 
-**7. Image**
+* **Specialty:** Medical specialty domain (e.g., Dermatology).
 
-* Image_ID: Identifier of each image uploaded.
-* Case_ID: Refers to the related triage case.
-* Question_Flags: Notes or flags associating the image with specific conditions.
-* Image: Binarily stored image data securely.
+* **Experience:** Years of experience.
 
-**8. Triage Result**
+### 4. Patient Profile
 
-* Result_ID: Identifier of each AI-automated triage result.
-* Case_ID: Identifier of the triage case for which the result was produced.
-* Recommendation: AI-recommended advice or conclusion (e.g., "Seek care", "Monitor at home").
+* **Patient_ID:** ID for each patient.
 
-**9. Doctor Review**
+* **Language:** Preferred language of communication for the patient.
 
-* Review_ID: Identifier for each doctor review.
-* Case_ID: Identifier of the triage case being reviewed.
-* Doctor_ID: Refers to the reviewing doctor.
-* Action_Notes: Doctor's decision, note, or override to AI-recommended actions.
+* **Consent_Status:** Whether or not the patient has consented previously.
 
-**10. Session**
+### 5. Questionnaire 
 
-* Session_ID: Unique identifier for each user session.
-* User_ID: Refers to the current logged-in user.
-* Created_Time: Timestamp when the session was created.
-* Expired_Time: Timestamp when the session expired.
+* **Questionnaire_ID:** Unique identifier for each question.
 
-**11. Notification**
+* **Title:** Description of the problem.
 
-* Notification_ID: Unique identifier of each notification.
-* User_ID: Identifier of the receiving user.
-* Message: Message text in the notification message.
-* Status: Identifier of whether the message was sent, delivered, or read.
+* **Is_Active:** Indicates whether or not the session is active.
 
-**12. Audit Log**
+* **Duration:** Duration of the problem.
 
-* Audit_ID: Unique identifier of each logged action.
-* User_ID: User who initiated the action.
-* Action: Type of action (created, updated, deleted).
+* **Medications:** Optional field listing out any medications used.
 
-**13. AI Model**
 
-* Model_ID: Unique identifier of each AI model.
-* Name: Name of prediction-using model.
-* Version: Version number of deployed model.
+### 6. Triage_Case 
 
+* **Case_ID:** A unique case identifier for each triage case submitted by a patient.
+
+* **Patient_ID:** The patient who submitted the case.
+
+* **Questionnaire_ID:** The questionnaire associated with the case.
+
+* **Is_Emergency:** Indicates whether the case is marked as an emergency.
+
+* **Doctor_ID:** The doctor who is assigned to the case.
+
+
+
+### 7. Image 
+
+* **Image_ID:** A unique ID for each uploaded image.
+
+* **Case_ID:** Points to the case with which the image is associated.
+
+* **Question_Flags:** Annotations or flags connecting the image to specific questions or conditions.
+
+* **Image:** Binarily stored image data securely.
+
+### 8. AI Model
+
+* **Model_ID:** A unique ID for each AI model version.
+
+* **Name:** The name of the used AI model for inference.
+
+* **Version:** The deployed version number of the AI model.
+
+### 9. Triage_Result 
+
+* **Result_ID:** A result ID unique for each triage result.
+
+* **Case_ID:** Refers to the case for which the result is produced.
+
+* **Recommendation:** The final AI-suggested advice or triage recommendation (e.g., "Seek care", "Monitor at home").
+
+### 10. Doctor Review 
+
+* **Review_ID:** A review ID unique for each doctor's review.
+
+* **Case_ID:** Refers to the triage case being reviewed.
+
+* **Doctor_ID:** Refers to the physician performing the review.
+
+* **Action_Notes:** The physician's notes, ruling, or override on the basis of the AI output.
+
+### 11. Notification 
+
+* **Notification_ID:** A unique identifier for each notification.
+
+* **User_ID:** The user to whom the notification is addressed.
+
+* **Message:** Content of the notification message.
+
+* **Status:** Indicates whether the notification has been sent, delivered, or read.
+
+### 12. Session 
+
+* **Session_ID:** A unique identifier for each user session.
+
+* **User_ID:** Refers to the currently logged-in user.
+
+* **Created_Time:** Time stamp indicating when the session was initiated.
+
+* **Expired_Time:** Time and date at which the session ended or expired.
+
+### 13. Audit Log Information
+
+* **Audit_ID:** Unique number for all logged activities.
+
+* **User_ID:** User who took the action.
+
+* **Action:** Action taken (e.g., created, updated, deleted).
 ## Data Security Plans
 
 **1. Access Controls**
@@ -173,3 +211,6 @@
 
 * Associated Tables: AUDIT_LOG
 * Description: Stores operational and administrative history for compliance, monitoring, and governance of data stored.
+
+
+
