@@ -141,3 +141,35 @@
 * Anonymized Personal Health Information (PHI) used for training AI models.
 
 * HIPAA and GDPR compliant.
+
+## Mapping of Functional Requirements to Data Storage
+
+**1. User Registration and Management**
+
+* Linked Tables: USER, ADMIN_PROFILE, DOCTOR_PROFILE, PATIENT_PROFILE, SESSION
+* Description: Stores user data, roles, and session history.
+
+**2. Submission of Triage Cases**
+
+* Linked Tables: CASE, QUESTIONNAIRE, IMAGE
+* Description: Patients submit triage information and images; every case links to patient, questionnaire, and doctor.
+
+**3. Doctor Review and Decision**
+
+* Linked Tables: DOCTOR_REVIEW, CASE, AUDIT_LOG
+* Description: Doctors review submitted triage cases and provide feedback or decisions. Each review activity is logged to ensure accountability.
+
+**4. Notifications**
+
+* Linked Tables: NOTIFICATION
+* Description: Sends and tracks messages to users for case updates, doctor ratings, or critical alerts.
+
+**5. Auditing and Security**
+
+* Associated Tables: USER, ADMIN_PROFILE, SESSION, AUDIT_LOG
+* Description: Logs all user and admin activity, session data, and system changes for transparency and traceability reasons.
+
+**6. Data Management and System Governance**
+
+* Associated Tables: AUDIT_LOG
+* Description: Stores operational and administrative history for compliance, monitoring, and governance of data stored.
