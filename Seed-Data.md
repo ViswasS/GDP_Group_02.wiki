@@ -82,33 +82,7 @@ Instructions to implement using MySQL Workbench:
 
 * Audit Logs: Actions performed by users for tracking.
 
---
--- Database: `edgecare_triage_db`
---
-CREATE DATABASE IF NOT EXISTS `edgecare_triage_db`;
-USE `edgecare_triage_db`;
 
--- --------------------------------------------------------
--- Drop tables in reverse order of dependency
--- --------------------------------------------------------
-DROP TABLE IF EXISTS `Audit_Log`;
-DROP TABLE IF EXISTS `Session`;
-DROP TABLE IF EXISTS `Notification`;
-DROP TABLE IF EXISTS `Doctor_Review`;
-DROP TABLE IF EXISTS `Triage_Result`;
-DROP TABLE IF EXISTS `Image`;
-DROP TABLE IF EXISTS `Triage_Case`;
-DROP TABLE IF EXISTS `AI_Model`;
-DROP TABLE IF EXISTS `Questionnaire`;
-DROP TABLE IF EXISTS `Patient_Profile`;
-DROP TABLE IF EXISTS `Doctor_Profile`;
-DROP TABLE IF EXISTS `Admin_Profile`;
-DROP TABLE IF EXISTS `User`;
-
-
--- --------------------------------------------------------
--- Table structure for table `User`
--- --------------------------------------------------------
 CREATE TABLE `User` (
   `User_ID` INT NOT NULL AUTO_INCREMENT,
   `Role` ENUM('Admin_Profile', 'Doctor_Profile', 'Patient_Profile') NOT NULL,
