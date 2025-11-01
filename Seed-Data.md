@@ -20,7 +20,7 @@ Instructions to implement using MySQL Workbench:
 
 * Open a new SQL tab for your connection.
 
-* Create a new database for testing, say: edgecare_triage_db.
+* Create a new database edgecare_triage_db for testing.
 
 * Please select this database before running any script.
 
