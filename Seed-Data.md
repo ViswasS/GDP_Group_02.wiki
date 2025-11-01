@@ -10,7 +10,7 @@ Instructions to implement using MySQL Workbench:
 
   * Click the + button beside MySQL Connections.
 
-  * Enter a connection name, host (for example, localhost), port (default 3306), username, and password.
+  * Enter a connection name, host, port, username, and password.
 
   * Verify that the connection works by testing it.
 
