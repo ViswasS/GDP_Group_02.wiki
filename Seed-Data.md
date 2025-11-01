@@ -62,26 +62,31 @@ Instructions to implement using MySQL Workbench:
 
 **Sample Data Overview**
 
-* Users: Admins, doctors, and patients with dummy emails and hashed passwords.
+* Users: Admins, doctors, and patients with dummy emails and hashed passwords. Attributes include User_ID (INT, PK, AUTO_INCREMENT), Role (ENUM), Email (VARCHAR(255), UNIQUE), Password (VARCHAR(255)), MFA_Enabled (TINYINT(1)), Created_At (TIMESTAMP).
 
-* Profiles: Admin_Profile, Doctor_Profile, Patient_Profile with IDs matching Users.
+* Profiles:
 
-* Questionnaires: Description of medical cases.
+  * Admin_Profile: Admin_ID (INT, PK, FK → User), Admin_Level (VARCHAR(100), default 'Data Admin').
 
-* Triage Cases: Associated with Patients, can be assigned to a Doctor
+  * Doctor_Profile: Doctor_ID (INT, PK, FK → User), License_Number (VARCHAR(100), UNIQUE), Specialty (VARCHAR(255)), Experience (INT, default 0).
 
-* Images : Binary placeholders with JSON flags.
+  * Patient_Profile: Patient_ID (INT, PK, FK → User), Language (VARCHAR(50), default 'en'), Consent_Status (TINYINT(1), default 0).
 
-* Triage Results: AI recommendations and confidence scores.
+* Questionnaires: Description of medical cases with Questionnaire_ID (INT, PK, AUTO_INCREMENT), Title (VARCHAR(255)), Is_Active (TINYINT(1), default 1), Duration (VARCHAR(100)), Medications (TEXT).
 
-* Doctor Reviews: Physician's confirmation or notes.
+* Triage Cases: Associated with Patients and can be assigned to a Doctor. Attributes: Case_ID (INT, PK, AUTO_INCREMENT), Patient_ID (INT, FK → Patient_Profile), Questionnaire_ID (INT, FK → Questionnaire, UNIQUE), Is_Emergency (TINYINT(1), default 0), Doctor_ID (INT, FK → Doctor_Profile), Status (ENUM: Submitted, In_Review, Closed), Submitted_At (TIMESTAMP).
 
-* Notifications: Messages for Users regarding case updates.
+* Images: Binary placeholders with JSON flags. Attributes: Image_ID (INT, PK, AUTO_INCREMENT), Case_ID (INT, FK → Triage_Case), Question_Flags (TEXT), Image (MEDIUMBLOB), Uploaded_At (TIMESTAMP).
 
-* Sessions: Sample session tokens for login testing.
+* Triage Results: AI recommendations and confidence scores. Attributes: Result_ID (INT, PK, AUTO_INCREMENT), Case_ID (INT, FK → Triage_Case, UNIQUE), Recommendation (TEXT), Confidence_Score (DECIMAL(5,4)), Generated_At (TIMESTAMP).
 
-* Audit Logs: Actions performed by users for tracking.
+* Doctor Reviews: Physician's confirmation or notes. Attributes: Review_ID (INT, PK, AUTO_INCREMENT), Case_ID (INT, FK → Triage_Case), Doctor_ID (INT, FK → Doctor_Profile), Action_Notes (TEXT), Review_Timestamp (TIMESTAMP).
 
+* Notifications: Messages for Users regarding case updates. Attributes: Notification_ID (INT, PK, AUTO_INCREMENT), User_ID (INT, FK → User), Message (TEXT), Status (ENUM: sent, delivered, read), Created_At (TIMESTAMP).
+
+* Sessions: Sample session tokens for login testing. Attributes: Session_ID (VARCHAR(255), PK), User_ID (INT, FK → User), Created_Time (TIMESTAMP), Expired_Time (TIMESTAMP), IP_Address (VARCHAR(45)).
+
+* Audit Logs: Actions performed by users for tracking. Attributes: Audit_ID (INT, PK, AUTO_INCREMENT), User_ID (INT, FK → User), Action (VARCHAR(255)), Target_Table (VARCHAR(100)), Target_ID (INT), Timestamp (TIMESTAMP).
 
 ```sql
 
