@@ -40,7 +40,7 @@
 
 **Scope:**
 
-* Use mockInfer() to compute severity (low/moderate/high) + recommendation (“Monitor at home” / “Seek care”) within ~1–2s.
+* Use mockInfer() to compute severity (low/moderate/high) + recommendation (“Monitor at home” / “Seek care”) within ~5-10s.
 
 **Acceptance Criteria:**
 
