@@ -128,6 +128,6 @@
 
 ## Out-of-Scope
 
-* Real clinical model training & on-device TFLite integration
+* Real clinical model training & on-device TFLite integration.
 
-* EHR integration, e-prescribe, multilingual production rollout Security hardening beyond basic demo auth
+* EHR integration, e-prescribe, multilingual production rollout Security hardening beyond basic demo auth.
