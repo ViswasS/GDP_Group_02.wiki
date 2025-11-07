@@ -52,7 +52,7 @@
 
 **Demo Evidence:**
 
-* **Screen recording:** submit → result; console timestamp logs.
+* **Screen recording:** submit → result.
 
 ## 4) Doctor Portal — Basic Dashboard (Web)
 
