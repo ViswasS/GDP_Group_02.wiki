@@ -20,5 +20,6 @@
 - [Data Management Plan (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan(Iteration-1))
 - [Data Management Plan (Iteration-2)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan-(Iteration%E2%80%902)))
 - [Seed Data](https://github.com/ViswasS/GDP_Group_02/wiki/Seed-Data)
+- [List of Proposed Prototypes Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/List-of-Proposed-Prototypes-Iteration-2)
 
 
