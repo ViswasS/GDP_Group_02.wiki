@@ -9,6 +9,7 @@
 - [Functional Requirements (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Functional-Requirements-(Iteration-1))
 - [Functional Requirements (Iteration-2)](https://github.com/ViswasS/GDP_Group_02/wiki/Functional-Requirements-(Iteration-2))
 - [Proposed-List-of-Prototypes](https://github.com/ViswasS/GDP_Group_02/wiki/Proposed-List-of-Prototypes)
+- [List of Proposed Prototypes Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/List-of-Proposed-Prototypes-Iteration-2)
 - [Usecase-Iteration 1](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-1)
 - [Usecase-Iteration 1 Modified](https://github.com/ViswasS/GDP_Group_02/wiki/usecase-iteration-%E2%80%901-modified)
 - [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2)
@@ -20,6 +21,6 @@
 - [Data Management Plan (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan(Iteration-1))
 - [Data Management Plan (Iteration-2)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan-(Iteration%E2%80%902)))
 - [Seed Data](https://github.com/ViswasS/GDP_Group_02/wiki/Seed-Data)
-- [List of Proposed Prototypes Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/List-of-Proposed-Prototypes-Iteration-2)
+
 
 
