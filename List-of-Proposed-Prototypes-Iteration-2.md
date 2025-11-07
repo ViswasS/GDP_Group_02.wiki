@@ -54,7 +54,7 @@
 
 * **Screen recording:** submit → result.
 
-## 4) Doctor Portal — Basic Dashboard (Web)
+## 4) Doctor Portal
 
 **Scope:**
 
