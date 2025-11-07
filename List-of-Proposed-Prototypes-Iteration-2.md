@@ -10,7 +10,7 @@
 
 * User can fill out and save the form without any errors.
 
-* Data persists across a page refresh/app relaunch (stub or Firestore).
+* Data persists across a page refresh/app relaunch (local stub).
 
 * Visible JSON/log proof of saved structure.
 
