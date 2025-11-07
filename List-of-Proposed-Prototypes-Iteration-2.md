@@ -4,7 +4,7 @@
 
 * **Questionnaire with fields:** durationDays (number), pain (0–10), itch (0–10), recurrence (yes/no), free-text description.
 
-* Client-side validation; values stored in app state and persisted to Firestore or a local stub.
+* Client-side validation; values stored in app state and persisted to a local stub.
 
 **Acceptance Criteria:**
 
