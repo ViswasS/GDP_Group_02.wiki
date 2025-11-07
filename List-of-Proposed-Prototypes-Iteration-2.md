@@ -94,7 +94,7 @@
 
 * Screenshot of report + (optional) exported PDF.
 
-## 6) Database & Seed Data (MySQL or Firestore seed)
+## 6) Database & Seed Data (MySQL)
 
 **Scope:**
 
@@ -106,7 +106,7 @@
 
 * Script executes without errors.
 
-* FK checks pass (or documented if using Firestore).
+* FK checks pass.
 
 * Sample SELECTs demonstrate joins: patient → case → result.
 
@@ -122,7 +122,7 @@
 
 * Week 4: Doctor portal (list + detail + override)
 
-* Week 5: Report preview + seeds + polish
+* Week 5: Report preview + seed data + polish
 
 * Week 6: Demo run, screenshots, wiki tidy-up
 
