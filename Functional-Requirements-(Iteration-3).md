@@ -25,16 +25,16 @@ The system SHALL implement automatic session timeouts and force log-off to prese
 ## The System SHOULD:
 
 ### Adapt Questionnaires Dynamically:
-The system SHOULD dynamically adjust triage questionnaires based on patient input for example, prompting follow-up questions if pain intensity exceeds a certain threshold.
+The system SHOULD present a structured symptom input form that captures key patient details such as duration, severity, and additional notes. Future versions MAY introduce conditional follow-up questions based on patient responses to improve diagnostic accuracy.
 
-### Provide Personalized Health Dashboards:
-The system SHOULD offer a personalized health dashboard that summarizes key metrics such as new symptoms, AI severity scores, and follow-up reminders, instead of only displaying raw history.
+### Provide Personalized Health Reports:
+The system SHOULD display structured triage reports that summarize AI analysis results, doctor feedback, and follow-up recommendations in a clear and organized format.
 
 ### Enable Selective Data Exports:
-The system SHOULD allow patients to export specific data segments —for example, only the previous month’s results or AI-generated versus doctor-approved reports — rather than a complete backup.
+The system SHOULD allow patients to export specific data segments, for example, only the previous month’s results or AI-generated versus doctor-approved reports, rather than a complete backup, just a few recent queries.
 
-### Support Regional Customization:
-The system SHOULD permit customization of questionnaires and medical criteria based on regional health guidelines (e.g., dengue for tropical regions or Lyme disease for temperate zones).
+### Support Regional Skin Condition Customization:
+The system SHOULD allow customization of rash-related questionnaires and diagnostic parameters based on regional environmental factors (e.g., humidity, temperature, common local allergens) that may influence skin conditions.
 
 ## The System MAY:
 
