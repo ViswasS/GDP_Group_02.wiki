@@ -126,7 +126,7 @@
 
 * Week 6: Demo run, screenshots, wiki tidy-up
 
-##Out-of-Scope
+## Out-of-Scope
 
 * Real clinical model training & on-device TFLite integration
 
