@@ -18,3 +18,6 @@
 - [Usecase-Iteration 1 Modified](https://github.com/ViswasS/GDP_Group_02/wiki/usecase-iteration-%E2%80%901-modified) 
 - [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2) 
 
+**Meeting Minutes**
+
+
