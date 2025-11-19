@@ -23,8 +23,9 @@
 - [Data Management Plan (Iteration-1)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan(Iteration-1))
 - [Data Management Plan (Iteration-2)](https://github.com/ViswasS/GDP_Group_02/wiki/Data-Management-Plan-(Iteration%E2%80%902)))
 - [Seed Data](https://github.com/ViswasS/GDP_Group_02/wiki/Seed-Data)
+- [Software-requirements-specification](https://github.com/ViswasS/GDP_Group_02/wiki/Software-requirements-specification-(SRS))
 
--[Software-requirements-specification](https://github.com/ViswasS/GDP_Group_02/wiki/Software-requirements-specification-(SRS))
+
 
 
 
