@@ -19,5 +19,8 @@
 - [Usecase-Iteration 2](https://github.com/ViswasS/GDP_Group_02/wiki/Usecase-Iteration-2) 
 
 **Meeting Minutes**
+- [Client meeting #0](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-0)
+- [Client Meeting #1](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-1)
+- [Client Meeting #2](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-2)
 
 
