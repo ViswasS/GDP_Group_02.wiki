@@ -1,1 +1,1 @@
-**project charter**
+**Project Information**
