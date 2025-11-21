@@ -42,7 +42,6 @@ The system SHALL provide immediate access to emergency contact numbers-e.g., 911
 
 The system SHALL implement automatic session timeouts and force log‑off, to preserve patient privacy if the application is left idle.
 
----
 
 ## The System SHOULD:
 
