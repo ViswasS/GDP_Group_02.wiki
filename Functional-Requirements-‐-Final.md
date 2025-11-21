@@ -1,8 +1,8 @@
 ## Functional Requirements
 
-*The System SHALL:*
+**The System SHALL:**
 
-1. **Provide Mobile and Web Applications:**
+1. **Provide Web Applications:**
 
 The system shall provide a web-based application to ensure wide access regardless of the user type.
 
