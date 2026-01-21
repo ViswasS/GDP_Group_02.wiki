@@ -18,7 +18,7 @@
 
 | Student | Task | Verification |
 |------|------|-------------|
-| Himaja Kaishetty | Implement auth routes (register, login, me) | Postman demo + DB records |
+| Himaja Kaishetty | Implement auth routes (register, login) | Postman demo + DB records |
 | Tharun Guda | RBAC middleware (PATIENT/DOCTOR) | Access denied tests |
 | Viswas Setty | Postman collection + negative tests | Collection shared on wiki |
 | vamshi Krishna | JWT lifecycle + refresh token logic | Token expiry + rotation demo |
