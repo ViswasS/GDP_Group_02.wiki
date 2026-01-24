@@ -41,7 +41,6 @@ Task completion will be demonstrated using the following methods:
 - Validation of correct HTTP status codes (200, 201, 400, 403, 404)
 - Database verification of create, update, and delete operations
 - Successful execution of Postman collection tests
-- Wiki documentation updated with results and links
 
 ---
 
@@ -51,6 +50,5 @@ Task completion will be demonstrated using the following methods:
 - Zod validation schemas for create and update flows
 - RBAC enforced across all Case APIs
 - Postman collection with positive and negative test cases
-- Updated wiki documentation
 
 ---
