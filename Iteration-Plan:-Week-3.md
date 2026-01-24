@@ -29,7 +29,7 @@ All tasks from the previous iteration were completed and verified successfully.
 | Student Name | Task | Verification |
 |--------------|------|--------------|
 | **Himaja Kaishetty** | - Implement Create Case API<br>- Integrate Case DB model<br>- Add Zod schema validation for Create Case | - Case created successfully<br>- Invalid payload rejected (400)<br>- DB record verified |
-| **Tharun Guda** | - Implement View Case APIs (get by ID, list cases by role)<br>- Implement Delete Case API<br>- Enforce RBAC (Patient / Doctor / Admin) | - Authorized users can view/delete<br>- Unauthorized role denied (403)<br>- Deleted case not retrievable |
+| **Tharun Guda** | - Implement View Case APIs (get by ID, list cases by role)<br>- Implement Delete Case API<br>- Enforce RBAC (Patient / Doctor / Admin) on view and delete | - Authorized users can view/delete<br>- Unauthorized role denied (403)<br>- Deleted case not retrievable |
 | **Vamshi Krishna** | - Implement Edit/Update Case API<br>- Add Zod schema for Update Case<br>- Handle partial updates safely | - Case updated correctly<br>- Invalid fields rejected<br>- DB update verified |
 | **Viswas Setty** | - Create Postman collection for Case APIs<br>- Add positive & negative test cases (RBAC + validation)<br>- Validate create, view, edit, delete flows | - Postman runner executed<br>- Collection linked on wiki |
 
