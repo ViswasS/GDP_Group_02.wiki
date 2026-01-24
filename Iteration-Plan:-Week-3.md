@@ -13,8 +13,6 @@ All tasks from the previous iteration have been **successfully completed**.
 ### Verification
 - Live API demonstrations using Postman
 - Database verification for hashed passwords and refresh token storage
-- Wiki documentation updated with results
-
 ---
 
 ## 2. Tasks Moved from Previous Iteration
