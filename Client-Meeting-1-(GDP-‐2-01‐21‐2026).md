@@ -21,10 +21,10 @@ ________________________________________
  ________________________________________
 **4. Specific Answers Given (and By Whom)**
 * Answered By	                                  Response
-* Himaja Kaishetty	        Core authentication routes should include register, login, and a protected profile endpoint.
-* Tharun Guda	                RBAC should initially support PATIENT and DOCTOR roles with strict access control.
-* Viswas Setty	                Both positive and negative test cases must be shown clearly using Postman collections.
-* Vamshi Krishna Balupari	JWT lifecycle, token expiration, and refresh token rotation must be demonstrated end-to-end.
+* Himaja Kaishetty	         - Core authentication routes should include register, login, and a protected profile endpoint.
+* Tharun Guda	                -  RBAC should initially support PATIENT and DOCTOR roles with strict access control.
+* Viswas Setty	                -  Both positive and negative test cases must be shown clearly using Postman collections.
+* Vamshi Krishna Balupari	 - JWT lifecycle, token expiration, and refresh token rotation must be demonstrated end-to-end.
 ________________________________________
 **5. Action Items (What Will Be Shown to the Client Next)**
 * Live demo of authentication routes (register, login) with database persistence.
