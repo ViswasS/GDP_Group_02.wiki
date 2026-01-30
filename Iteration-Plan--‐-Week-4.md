@@ -1,41 +1,53 @@
-1. Status of Previous Iteration
+# Iteration Plan – Week 4
 
+## 1. Status of Previous Iteration
+
+All tasks from the previous iteration have been **successfully completed**.
+
+### Completed Tasks
 All tasks from the previous iteration were completed successfully.
-
-Case Create, View, Update, and Delete APIs were implemented
-
-RBAC enforcement was verified
-
-Zod validation was added and tested
-
-Postman collection with positive and negative test cases was completed
-
+•	Case Create, View, Update, and Delete APIs were implemented
+•	RBAC enforcement was verified
+•	Zod validation was added and tested
+•	Postman collection with positive and negative test cases was completed
 No tasks were carried forward from the previous iteration.
 
-2. Incomplete Tasks from Previous Iteration
+---
 
-None
+## 2. Tasks Moved from Previous Iteration
 
-Reason:
-All planned tasks were completed within the iteration timeline, verified through API testing, database validation, RBAC checks, and Postman test execution.
+**None.**  
+All tasks from the previous iteration were completed and verified successfully.
 
-3. Tasks Moved to Current Iteration
+---
 
-None
+## 3. Task Assignments – Current Iteration
 
-Since all tasks were completed, this iteration focuses on enhancements, testing depth, documentation, and integration readiness.
+| Student Name | Task | Verification |
+|--------------|------|--------------|
+| **Himaja Kaishetty** | - Implement Create Case API<br>- Integrate Case DB model<br>- Add Zod schema validation for Create Case | - Case created successfully<br>- Invalid payload rejected (400)<br>- DB record verified |
+| **Tharun Guda** | - Implement View Case APIs (get by ID, list cases by role)<br>- Implement Delete Case API<br>- Enforce RBAC (Patient / Doctor / Admin) on view and delete | - Authorized users can view/delete<br>- Unauthorized role denied (403)<br>- Deleted case not retrievable |
+| **Vamshi Krishna** | - Implement Edit/Update Case API<br>- Add Zod schema for Update Case<br>- Handle partial updates safely | - Case updated correctly<br>- Invalid fields rejected<br>- DB update verified |
+| **Viswas Setty** | - Create Postman collection for Case APIs<br>- Add positive & negative test cases (RBAC + validation)<br>- Validate create, view, edit, delete flows | - Postman runner executed<br>- Collection linked on wiki |
 
+---
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Student Name | Tasks | Verification
--- | -- | --
-Himaja Kaishetty | Develop patient dashboard interfaceImplement Create Case functionality in the UIDesign Create Case form based on backend API requirementsIntegrate Create Case API and handle success and error responses | Patient can create a case successfullyInvalid inputs show validation errorsAfter creation, case appears in patient case list/dashboard
-Tharun Guda | Implement login UI with validation and error handlingImplement registration UIDevelop forgot password and reset password flowAdd logout functionality with proper session clearing | Login works with correct role-based redirectionRegistration creates user successfullyForgot and reset password flow works correctlyLogout clears session and blocks protected routes
-Vamshi Krishna | Develop admin dashboard to view all casesImplement UI to assign a case to a doctorIntegrate backend APIs for viewing cases and assigning doctorsEnforce role-based access handling on the frontend | Admin can view all casesAdmin can assign a doctor and assignment persistsUnauthorized roles blocked from admin actions with proper error messages
-Viswas Setty | Develop doctor dashboard to view assigned casesImplement case details view for doctorsDevelop doctor profile pageIntegrate profile update functionality with backend APIs | Doctor can view assigned cases and open case detailsProfile data loads correctly and updates are savedValidation errors are displayed clearly in the UI
+## 4. Verification & Demonstration Plan
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+Task completion will be demonstrated using the following methods:
+
+- Live API demonstrations using Postman
+- Validation of correct HTTP status codes (200, 201, 400, 403, 404)
+- Database verification of create, update, and delete operations
+- Successful execution of Postman collection tests
+
+---
+
+## 5. Deliverables
+
+- Fully functional Case Management CRUD APIs
+- Zod validation schemas for create and update flows
+- RBAC enforced across all Case APIs
+- Postman collection with positive and negative test cases
+
+---
