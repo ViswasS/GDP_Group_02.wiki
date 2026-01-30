@@ -27,17 +27,19 @@ All planned tasks were completed within the iteration timeline, verified through
 <p data-start="1021" data-end="1029"><strong data-start="1021" data-end="1029">None</strong></p>
 <p data-start="1031" data-end="1159">Since all tasks were completed, this iteration focuses on enhancements, testing depth, documentation, and integration readiness.</p>
 <hr data-start="1161" data-end="1164">
-<h2 data-start="1166" data-end="1188">4. Task Assignments</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Student Name | Tasks | Verification
 -- | -- | --
-Himaja Kaishetty | - Develop patient dashboard interface- Implement Create Case functionality in the UI- Design Create Case form based on backend API requirements- Integrate Create Case API and handle success and error responses | - Patient can create a case successfully- Invalid inputs show validation errors- After creation, case appears in patient case list/dashboard
-Tharun Guda | - Implement login UI with validation and error handling- Implement registration UI- Develop forgot password and reset password flow- Add logout functionality with proper session clearing | - Login works with correct role-based redirection- Registration creates user successfully- Forgot and reset password flow works correctly- Logout clears session and blocks protected routes
-Vamshi Krishna | - Develop admin dashboard to view all cases- Implement UI to assign a case to a doctor- Integrate backend APIs for viewing cases and assigning doctors- Enforce role-based access handling on the frontend | - Admin can view all cases- Admin can assign a doctor and assignment persists- Unauthorized roles blocked from admin actions with proper error messages
-Viswas Setty | - Develop doctor dashboard to view assigned cases- Implement case details view for doctors- Develop doctor profile page- Integrate profile update functionality with backend APIs | - Doctor can view assigned cases and open case details- Profile data loads correctly and updates are saved- Validation errors are displayed clearly in the UI
+Himaja Kaishetty | Develop patient dashboard interfaceImplement Create Case functionality in the UIDesign Create Case form based on backend API requirementsIntegrate Create Case API and handle success and error responses | Patient can create a case successfullyInvalid inputs show validation errorsAfter creation, case appears in patient case list/dashboard
+Tharun Guda | Implement login UI with validation and error handlingImplement registration UIDevelop forgot password and reset password flowAdd logout functionality with proper session clearing | Login works with correct role-based redirectionRegistration creates user successfullyForgot and reset password flow works correctlyLogout clears session and blocks protected routes
+Vamshi Krishna | Develop admin dashboard to view all casesImplement UI to assign a case to a doctorIntegrate backend APIs for viewing cases and assigning doctorsEnforce role-based access handling on the frontend | Admin can view all casesAdmin can assign a doctor and assignment persistsUnauthorized roles blocked from admin actions with proper error messages
+Viswas Setty | Develop doctor dashboard to view assigned casesImplement case details view for doctorsDevelop doctor profile pageIntegrate profile update functionality with backend APIs | Doctor can view assigned cases and open case detailsProfile data loads correctly and updates are savedValidation errors are displayed clearly in the UI
 
-</div></div>
-<hr data-start="2877" data-end="2880">
+</body></html><!--EndFragment-->
+</body>
+</html>
 <h2 data-start="2882" data-end="2921">5. Verification &amp; Demonstration Plan</h2>
 <p data-start="2923" data-end="2982">Each task will be demonstrated using the following methods:</p>
 <h3 data-start="2984" data-end="3004">UI Demonstration</h3>
