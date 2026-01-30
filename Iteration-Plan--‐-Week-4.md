@@ -5,12 +5,12 @@
 All tasks from the previous iteration have been **successfully completed**.
 
 ### Completed Tasks
-- All tasks from the previous iteration were completed successfully.
-- •	Case Create, View, Update, and Delete APIs were implemented
-- •	RBAC enforcement was verified
-- •	Zod validation was added and tested
-- •	Postman collection with positive and negative test cases was completed
-- No tasks were carried forward from the previous iteration.
+All tasks from the previous iteration were completed successfully.
+- 	Case Create, View, Update, and Delete APIs were implemented
+- 	RBAC enforcement was verified
+- 	Zod validation was added and tested
+- 	Postman collection with positive and negative test cases was completed
+No tasks were carried forward from the previous iteration.
 
 ---
 
