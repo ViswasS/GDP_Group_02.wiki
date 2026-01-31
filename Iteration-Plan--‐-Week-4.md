@@ -26,21 +26,34 @@ All planned tasks were completed within the iteration timeline, verified through
 
 | Student Name | Task | Verification |
 |--------------|------|--------------|
-| **Himaja Kaishetty** | - Develop patient dashboard interface<br>- Implement create case functionality in the UI<br>- Design create case form based on backend API requirements | - Case created successfully<br>- Invalid payload rejected (400)<br>- DB record verified |
-| **Tharun Guda** | - Implement View Case APIs (get by ID, list cases by role)<br>- Implement Delete Case API<br>- Enforce RBAC (Patient / Doctor / Admin) on view and delete | - Authorized users can view/delete<br>- Unauthorized role denied (403)<br>- Deleted case not retrievable |
-| **Vamshi Krishna** | - Implement Edit/Update Case API<br>- Add Zod schema for Update Case<br>- Handle partial updates safely | - Case updated correctly<br>- Invalid fields rejected<br>- DB update verified |
-| **Viswas Setty** | - Create Postman collection for Case APIs<br>- Add positive & negative test cases (RBAC + validation)<br>- Validate create, view, edit, delete flows | - Postman runner executed<br>- Collection linked on wiki |
+| **Himaja Kaishetty** | - Develop patient dashboard interface<br>- Implement create case functionality in the UI<br>- Design create case form based on backend API requirements<br>-Integrate create case API and handle success and error responses | - Patient can create a case successfully<br>- Invalid inputs show validation errors <br>-After create, case appears in patient case list / dashboard |
+| **Tharun Guda** | - Implement login user interface with validation and error handling<br>-Implement registration user interface<br>- Develop forgot password and reset password flow<br>- Add logout functionality with proper session clearing| - Login works with correct role-based redirection<br>- Registration creates user successfully<br>-Forgot and reset password flow works correctly<br>- Logout clears session and blocks protected routes |
+| **Vamshi Krishna** | -Develop admin dashboard to view all cases<br>-Implement user interface to assign a case to a doctor<br>- Integrate backend APIs for viewing cases and assigning doctors<br>-Enforce role-based access handling on the frontend | -Admin can view all cases<br>- Admin can assign a doctor and assignment persists<br>- Unauthorized roles blocked from admin actions with proper error message |
+| **Viswas Setty** | - Develop doctor dashboard to view assigned cases<br>- Implement case details view for doctors<br>- Develop doctor profile page<br>-  Integrate profile update functionality with backend APIs | -Doctor can view assigned cases and open case details<br>- Profile data loads correctly and updates are saved<br>- Validation errors are displayed clearly in the UI |
 
 ---
 
-## 4. Verification & Demonstration Plan
+##4. Verification & Demonstration Plan
 
-Task completion will be demonstrated using the following methods:
+Each task will be demonstrated using the following methods:
 
-- Live API demonstrations using Postman
-- Validation of correct HTTP status codes (200, 201, 400, 403, 404)
-- Database verification of create, update, and delete operations
-- Successful execution of Postman collection tests
+### UI Demonstration
+- Live walkthrough of Patient, Doctor, and Admin dashboards  
+- Role-based navigation and access control shown  
+
+### API Integration Validation
+- Network requests inspected using browser developer tools  
+- Successful and failed API responses handled correctly in the UI  
+
+### Authentication & Authorization
+- Login and logout flows demonstrated  
+- Protected routes blocked after logout  
+- Unauthorized roles prevented from restricted actions  
+
+### End-to-End Flow
+- Patient creates a case → Admin assigns doctor → Doctor views and updates case  
+- All state changes reflected correctly in the UI  
+
 
 ---
 
