@@ -21,8 +21,11 @@ No tasks were carried forward from the previous iteration.
 All planned tasks were completed within the iteration timeline, verified through API testing, database validation, RBAC checks, and Postman test execution.
 
 ---
+## 3. Tasks Moved to Current Iteration
 
-## 3. Task Assignments – Current Iteration
+None. Since all tasks were completed, this iteration focuses on enhancements, testing depth, documentation, and integration readiness.
+---
+## 4. Task Assignments – Current Iteration
 
 | Student Name | Task | Verification |
 |--------------|------|--------------|
@@ -33,7 +36,7 @@ All planned tasks were completed within the iteration timeline, verified through
 
 ---
 
-## 4. Verification & Demonstration Plan
+## 5. Verification & Demonstration Plan
 
 Each task will be demonstrated using the following methods:
 
@@ -57,7 +60,7 @@ Each task will be demonstrated using the following methods:
 
 ---
 
-## 5. Deliverables
+## 6. Deliverables
 
 - Fully functional Patient Dashboard with Create Case form and backend API integration  
 - Complete Authentication UI flow (Login, Registration, Forgot Password, Reset Password, Logout) with role-based redirection  
