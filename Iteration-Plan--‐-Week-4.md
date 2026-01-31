@@ -33,7 +33,7 @@ All planned tasks were completed within the iteration timeline, verified through
 
 ---
 
-##4. Verification & Demonstration Plan
+## 4. Verification & Demonstration Plan
 
 Each task will be demonstrated using the following methods:
 
