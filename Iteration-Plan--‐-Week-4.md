@@ -59,9 +59,12 @@ Each task will be demonstrated using the following methods:
 
 ## 5. Deliverables
 
-- Fully functional Case Management CRUD APIs
-- Zod validation schemas for create and update flows
-- RBAC enforced across all Case APIs
-- Postman collection with positive and negative test cases
+- Fully functional Patient Dashboard with Create Case form and backend API integration  
+- Complete Authentication UI flow (Login, Registration, Forgot Password, Reset Password, Logout) with role-based redirection  
+- Admin Dashboard to view all cases and assign cases to doctors with frontend RBAC enforcement  
+- Doctor Dashboard to view assigned cases, access case details, and manage profile information  
+- Frontend role-based access control and protected routes with proper error handling  
+- Successful end-to-end case workflow: Patient creates case → Admin assigns doctor → Doctor views and updates case  
+
 
 ---
