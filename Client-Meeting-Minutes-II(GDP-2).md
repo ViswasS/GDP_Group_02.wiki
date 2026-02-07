@@ -1,10 +1,10 @@
-# 1.Who Was Present
+**1.Who Was Present**
 
-•Viswas Setty
-•Himaja Kaishetty
-•Vamshi Krishna Balupari
-•Tharun Guda
-•Professor Mark Chai
+* Viswas Setty
+* Himaja Kaishetty
+* Vamshi Krishna Balupari
+* Tharun Guda
+* Professor Mark Chai
 
 ***
 
