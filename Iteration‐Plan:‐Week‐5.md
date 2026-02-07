@@ -3,7 +3,7 @@
 ---
 
 ## 1. Status of Previous Iteration
-All tasks planned for **Iteration 4** were completed and verified.
+All tasks planned for the previous Iteration were completed and verified.
 
 ### Completed Tasks
 - Implemented Case Create, View, Update, and Delete (CRUD) APIs  
@@ -16,7 +16,7 @@ All tasks planned for **Iteration 4** were completed and verified.
   - User Registration  
   - Forgot Password and Reset Password  
 
-No pending or incomplete tasks remain from Iteration 4.
+* No pending or incomplete tasks remain from Iteration 4.
 
 ---
 
