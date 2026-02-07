@@ -4,6 +4,7 @@
 - [Client meeting #0](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-0)
 - [Client Meeting #1](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-1)
 - [Client Meeting #2](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-2)
+- [Client Meeting Minutes II ](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-II(GDP-2))
 - [Client Meeting 1 GDP-2 (01-21-2026)](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-1-(GDP-%E2%80%902-01%E2%80%9021%E2%80%902026))
 - [Problem Statement](https://github.com/ViswasS/GDP_Group_02/wiki/Problem-Statement)
 - [Problem Statement 2](https://github.com/ViswasS/GDP_Group_02/wiki/Problem-Statement-2)
@@ -29,7 +30,7 @@
 - [Iteration-Plan:-Week-2](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan:-Week-2)
 - [Iteration-Plan:-Week-3](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan:-Week-3)
 - [Iteration-Plan:-Week-4](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan--%E2%80%90-Week-4)
-- [Client Meeting Minutes II ](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-II(GDP-2))
+
 
 
 
