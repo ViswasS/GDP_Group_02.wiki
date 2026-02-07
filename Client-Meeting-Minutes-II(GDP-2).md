@@ -1,4 +1,4 @@
-#1.Who Was Present
+# 1.Who Was Present
 
 •Viswas Setty
 •Himaja Kaishetty
