@@ -28,7 +28,7 @@ All Iteration 4 tasks were completed within the planned timeline and validated t
 
 ## 3. Tasks Moved to Current Iteration
 **None.**  
-Iteration 5 focuses on **real-time communication, profile enhancements, and integration stability.
+Iteration 5 focuses on real-time communication, profile enhancements, and integration stability.
 
 ---
 
