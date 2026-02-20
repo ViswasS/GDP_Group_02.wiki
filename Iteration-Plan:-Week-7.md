@@ -1,4 +1,4 @@
-# Iteration Plan – Week 7
+
 
 ## 1. Status of Previous Iteration
 
