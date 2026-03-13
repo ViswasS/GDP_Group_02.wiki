@@ -2,7 +2,7 @@
 
 ## 1. Status of Previous Iteration
 
-All tasks planned for **previous Iteration ** were completed and verified.
+All tasks planned for the previous Iteration were completed and verified.
 
 - Chat functionality between patient and doctor was fully implemented and tested.
 - Case creation and case list workflows were verified with backend API integration.
@@ -17,7 +17,7 @@ All tasks planned for **previous Iteration ** were completed and verified.
 
 None.
 
-All tasks from the previous iteration were completed within the planned timeline and validated through emulator testing, API verification, UI interaction testing, and case workflow validation.
+All tasks from the previous iteration were completed on time and validated through emulator testing, API verification, UI interaction testing, and case workflow validation.
 
 ---
 
@@ -25,7 +25,7 @@ All tasks from the previous iteration were completed within the planned timeline
 
 None.
 
-Iteration 10 focuses on implementing the **patient profile module**, integrating **ML-based rash image analysis**, extending **case creation fields**, and ensuring the same functionality is implemented consistently in the **web application**.
+Iteration 10 focuses on implementing the patient profile module, integrating ML-based rash image analysis, extending case creation fields, and ensuring consistent implementation of the same functionality across the web application.
 
 ---
 
