@@ -34,8 +34,8 @@
 - [Iteration-Plan:-Week-6](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan-%E2%80%90-Week-6)
 - [Iteration-Plan:-Week-7](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan:-Week-7)
 - [Iteration-Plan:-Week-10](https://github.com/ViswasS/GDP_Group_02/wiki/Iteration-Plan:-Week-10)
-
-
+- [Client Meeting 5](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-V)
+- [Client Meeting 4](https://github.com/ViswasS/GDP_Group_02/wiki/Client-Meeting-Minutes-V)
 
 
 
