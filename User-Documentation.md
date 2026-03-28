@@ -208,8 +208,8 @@ Users can create personal accounts and log in securely. This protects patient in
 
 | Role    | Email             | Password  | Use               |
 |---------|------------------|----------|-------------------|
-| Patient | patient@demo.com | Demo@123 | Patient features  |
-| Doctor  | doctor@demo.com  | Demo@123 | Doctor dashboard  |
+| Patient | patient@gmail.com | Test@123 | Patient features  |
+| Doctor  | doctor@gmail.com  | Test@123 | Doctor dashboard  |
 
 What this feature does:
 - stores user details safely  
