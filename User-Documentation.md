@@ -204,8 +204,8 @@ Select feature and follow instructions
 
 | Role | Email | Password | Use |
 |------|------|---------|-----|
-| Patient | patient@demo.com | Demo@123 | Patient |
-| Doctor | doctor@demo.com | Demo@123 | Doctor |
+| Patient | patient@gmail.com | Test@123 | Patient |
+| Doctor | doctor@gmail.com | Test@123 | Doctor |
 
 ---
 
