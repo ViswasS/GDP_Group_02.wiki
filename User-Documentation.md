@@ -21,8 +21,6 @@
 
 EdgeCare-Triage is a healthcare software application designed to help patients describe their symptoms, receive an initial health assessment, and connect with doctors more quickly and easily.
 
-🌐 Website: https://www.edgecareai.tech
-
 The main purpose of the software is to make the first step of healthcare simpler. Sometimes people do not know whether their symptoms are mild, serious, or something that needs emergency care. This system helps guide them by asking questions, analyzing answers, and showing the next recommended step.
 
 In simple terms, EdgeCare-Triage works like a digital health assistant. It does not replace a doctor, but it helps patients understand what to do next and helps doctors review patient cases more efficiently.
