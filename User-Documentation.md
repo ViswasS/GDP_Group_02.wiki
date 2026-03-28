@@ -3,18 +3,17 @@
 ---
 
 ## Table of Contents
-
-1. [Overview](#1-overview)  
-2. [System Requirements](#2-system-requirements)  
-3. [Installation Guide](#3-installation-guide)  
-4. [Getting Started](#4-getting-started)  
-5. [Key Features](#5-key-features)  
-6. [Step-by-Step Instructions](#6-step-by-step-instructions)  
-   - [Patient Tasks](#61-patient-tasks)  
-   - [Doctor Tasks](#62-doctor-tasks)  
-7. [Example Screens](#7-example-screens)  
-8. [Troubleshooting](#8-troubleshooting)  
-9. [Frequently Asked Questions (FAQ)](#9-frequently-asked-questions-faq)  
+1. Overview  
+2. System Requirements  
+3. Installation Guide  
+4. Getting Started  
+5. Key Features  
+6. Step-by-Step Instructions  
+   - 6.1 Patient Tasks  
+   - 6.2 Doctor Tasks  
+7. Example Screens  
+8. Troubleshooting  
+9. Frequently Asked Questions (FAQ)  
 
 ---
 
@@ -22,157 +21,222 @@
 
 ## What is EdgeCare-Triage?
 
-EdgeCare-Triage is a healthcare software application designed to help patients describe their symptoms, receive an initial health assessment, and connect with doctors quickly.
+EdgeCare-Triage is a healthcare software application designed to help patients describe their symptoms, receive an initial health assessment, and connect with doctors more quickly and easily.
 
-It works like a digital health assistant. It does not replace doctors, but helps users understand what to do next.
+The main purpose of the software is to make the first step of healthcare simpler. Sometimes people do not know whether their symptoms are mild, serious, or something that needs emergency care. This system helps guide them by asking questions, analyzing answers, and showing the next recommended step.
 
----
-
-## What the Software Does
-
-- Create account and login  
-- Enter symptoms  
-- Answer guided questionnaire  
-- Receive AI-based recommendation  
-- View results  
-- Chat with doctor  
-- Store reports and history  
+In simple terms, EdgeCare-Triage works like a digital health assistant. It does not replace a doctor, but it helps patients understand what to do next and helps doctors review patient cases more efficiently.
 
 ---
 
-## Who Can Use It?
+## What the software does
+
+EdgeCare-Triage allows users to:
+
+- Create an account and log in securely  
+- Enter symptoms and basic health information  
+- Answer a guided symptom questionnaire  
+- Receive an AI-based triage recommendation  
+- View assessment results  
+- Contact a doctor through the system  
+- Allow doctors to review patient information and respond  
+- Keep track of previous assessments and communication  
+
+---
+
+## Who can use this software?
 
 ### Patients
 - Report symptoms  
-- Get guidance  
-- Chat with doctors  
-- View reports  
+- Get initial guidance  
+- Chat with a doctor  
+- View reports and previous cases  
 
 ### Doctors
-- Review patient cases  
-- View history  
-- Provide guidance  
-- Monitor patients  
+- Review patient symptom submissions  
+- View patient history  
+- Provide medical guidance  
+- Monitor patient cases more effectively  
 
 ---
 
-## Why It Is Useful
+## Why EdgeCare-Triage is useful
 
 - Saves time  
 - Improves communication  
-- Organizes data  
-- Helps prioritize urgent cases  
+- Organizes patient information  
+- Helps doctors focus on urgent cases first  
+- Supports better decision-making  
 
 ---
 
 # 2. System Requirements
 
-## Requirements
+## For Patients and Doctors
 
-- Laptop / Mobile / Tablet  
-- Internet connection  
-- Browser (Chrome, Edge, Firefox, Safari)  
+You need:
 
----
-
-## Recommended Settings
-
-- Updated browser  
-- Stable internet  
-- JavaScript enabled  
+- A desktop computer, laptop, tablet, or smartphone  
+- A stable internet connection  
+- A modern web browser such as:
+  - Google Chrome  
+  - Microsoft Edge  
+  - Mozilla Firefox  
+  - Safari  
 
 ---
 
-## Account Requirement
+## Recommended device settings
 
-- Email  
-- Password  
+- Use the latest version of your web browser  
+- Keep your device updated  
+- Allow internet access without restrictions  
+- Enable JavaScript in the browser if required  
+
+---
+
+## Screen size recommendation
+
+- Laptop/desktop → better for reports  
+- Mobile → quick access  
+
+---
+
+## User account requirement
+
 - Registered account  
+- Valid email  
+- Password  
 
 ---
 
 # 3. Installation Guide
 
-## Web Application
+EdgeCare-Triage may be used as a web application and mobile application.
 
-1. Open browser  
-2. Enter project URL  
-3. Click **Sign Up**  
-4. Login  
+## A. Web Application Installation
 
----
+Steps:
 
-## Mobile Application (Optional)
-
-1. Install app  
-2. Open app  
-3. Login  
+1. Open your browser  
+2. Enter the EdgeCare-Triage website link  
+3. Wait for the homepage to load  
+4. Click on Sign Up if you are a new user  
+5. Log in if you already have an account  
 
 ---
 
-## First-Time Setup
+## B. Mobile Application Installation
 
-1. Launch app  
-2. Select role  
-3. Enter details  
+Steps:
+
+1. Download the application  
+2. Open the app  
+3. Allow permissions  
+4. Login or Sign Up  
+
+---
+
+## C. First-Time Setup
+
+1. Launch the software  
+2. Select your role  
+3. Enter account details  
 4. Complete profile  
+5. Start using dashboard  
+
+---
+
+## Notes
+
+- No programming knowledge needed  
+- Check internet if page doesn’t load  
 
 ---
 
 # 4. Getting Started
 
-## Step 1: Open Application
+## Step 1: Open application
 Open website or app  
 
-## Step 2: Create Account
+## Step 2: Create account
+
 1. Click Sign Up  
 2. Enter details  
 3. Submit  
 
 ## Step 3: Login
-1. Enter email  
-2. Enter password  
+
+1. Click Login  
+2. Enter credentials  
 3. Submit  
 
 ---
 
-## Dashboard
+## Step 4: Dashboard
 
-### Patient
+### Patients
 - Start Assessment  
-- Reports  
-- Chat  
-- Settings  
+- Health Reports  
+- Chat with Doctor  
+- Profile Settings  
 
-### Doctor
+### Doctors
 - Patient Requests  
 - Case Review  
+- Chat  
 - Reports  
+
+---
+
+## Step 5: Begin usage
+Select feature and follow instructions  
 
 ---
 
 # 5. Key Features
 
 ## 1. Secure Login
-- Protects user data  
+- Protects data  
 - Role-based access  
+
+### Demo Accounts (Optional)
+
+| Role | Email | Password | Use |
+|------|------|---------|-----|
+| Patient | patient@demo.com | Demo@123 | Patient |
+| Doctor | doctor@demo.com | Demo@123 | Doctor |
+
+---
 
 ## 2. Symptom Assessment
 - Step-by-step questions  
+- Structured data input  
 
-## 3. AI Recommendation
-- Low Risk  
-- Consult Doctor  
+---
+
+## 3. AI-Based Recommendation
+
+- Low risk  
+- Consult doctor  
 - Emergency  
 
-## 4. Emergency Alerts
+---
+
+## 4. Emergency Alert
 - Detects serious symptoms  
 
+---
+
 ## 5. Communication
-- Chat system  
+- Patient-doctor chat  
+
+---
 
 ## 6. Reports
-- Stores history  
+- View past history  
+
+---
 
 ## 7. Dashboard
 - Easy navigation  
@@ -187,7 +251,7 @@ Open website or app
 
 ### Task 1: Create Account
 
-1. Open app  
+1. Open EdgeCare  
 2. Click Sign Up  
 3. Enter details  
 4. Select Patient  
@@ -212,7 +276,7 @@ Open website or app
 
 ---
 
-### Task 4: View Results
+### Task 4: View Recommendation
 
 - Low Risk  
 - Consult Doctor  
@@ -222,7 +286,7 @@ Open website or app
 
 ### Task 5: Chat with Doctor
 
-1. Open Chat  
+1. Go to Chat  
 2. Select doctor  
 3. Send message  
 
@@ -230,14 +294,14 @@ Open website or app
 
 ### Task 6: View Reports
 
-1. Open Reports  
+1. Click Reports  
 2. Select case  
 
 ---
 
 ### Task 7: Update Profile
 
-1. Open Settings  
+1. Go to Profile  
 2. Edit details  
 3. Save  
 
@@ -258,76 +322,78 @@ Open website or app
 
 1. Open Patient Requests  
 2. Select case  
+3. Review symptoms  
 
 ---
 
 ### Task 3: Provide Guidance
 
 1. Type response  
-2. Send  
+2. Send advice  
 
 ---
 
 ### Task 4: Monitor History
 
-1. Open patient profile  
-2. View history  
+1. Open profile  
+2. View past data  
 
 ---
 
 ### Task 5: Prioritize Cases
 
 1. Check urgent cases  
-2. Respond first  
+2. Respond quickly  
 
 ---
 
 # 7. Example Screens
 
-> Add screenshots here
-
 - Login Page  
-- Dashboard  
-- Symptom Form  
-- Results Page  
+- Symptom Assessment Page  
 - Chat System  
-- Doctor Dashboard  
 
 ---
 
 # 8. Troubleshooting
 
-## Login Issues
-- Check credentials  
-- Reset password  
+## Problem 1: Cannot login
+
+- Check email/password  
+- Register if needed  
 
 ---
 
-## Page Not Loading
+## Problem 2: Page not loading
+
 - Check internet  
-- Refresh page  
+- Refresh browser  
 
 ---
 
-## No Results
+## Problem 3: No result
+
 - Submit again  
 - Check inputs  
 
 ---
 
-## Chat Issues
+## Problem 4: Chat not working
+
 - Refresh  
 - Re-login  
 
 ---
 
-## Missing Reports
+## Problem 5: Missing report
+
 - Check account  
 - Refresh  
 
 ---
 
-## Wrong Recommendation
+## Problem 6: Incorrect recommendation
+
 - Re-enter symptoms  
 - Consult doctor  
 
@@ -335,28 +401,28 @@ Open website or app
 
 # 9. Frequently Asked Questions (FAQ)
 
-### What is EdgeCare-Triage?
-A system to assess symptoms and connect patients with doctors.
+## What is EdgeCare-Triage?
+Healthcare triage system  
 
-### Does it replace doctors?
-No.
+## Does it replace doctors?
+No  
 
-### Is data safe?
-Yes.
+## Is data safe?
+Yes  
 
-### Can I use mobile?
-Yes.
+## Can I use mobile?
+Yes  
 
-### What if emergency alert appears?
-Seek immediate medical help.
+## What if emergency alert?
+Seek medical help  
 
-### Can doctors see my data?
-Yes, authorized doctors only.
+## Can doctors see data?
+Yes  
 
 ---
 
 # Conclusion
 
-EdgeCare-Triage is a simple and effective healthcare system that helps patients and doctors communicate better and make faster decisions.
+EdgeCare-Triage is a simple and user-friendly healthcare system that helps patients understand symptoms and connect with doctors efficiently.
 
 ---
