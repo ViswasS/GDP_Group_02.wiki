@@ -40,6 +40,7 @@
 - [Test Plan](https://github.com/ViswasS/GDP_Group_02/wiki/Test-Plan)
 - [Test Plan Updated](https://github.com/ViswasS/GDP_Group_02/wiki/Test-Plan-Updated)
 - [User Documentation](https://github.com/ViswasS/GDP_Group_02/wiki/User-Documentation)
+- [Developer Documentation](https://github.com/ViswasS/GDP_Group_02/wiki/Developer-Documentation)
 
 
 
