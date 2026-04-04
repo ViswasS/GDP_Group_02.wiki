@@ -1,4 +1,4 @@
-**EdgeCare  
+**EdgeCare Triage
 Developer Guide**
 
 | Project        | EdgeCare                                                                                     |
