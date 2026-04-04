@@ -5,7 +5,7 @@ Developer Guide**
 | -------------- | -------------------------------------------------------------------------------------------- |
 | Document scope | Developer environment setup, local testing, production deployment, and service configuration |
 | Architecture   | Android mobile app + Node.js / Express backend and web UI + FastAPI ML service               |
-| Wiki URL       |                                                                                              |
+                                                                                                    
 
 # **Purpose of This Document**
 
