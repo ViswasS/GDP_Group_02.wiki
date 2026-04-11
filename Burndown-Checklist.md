@@ -1,6 +1,6 @@
 # EdgeCare – Burndown Checklist (Unit Testing Only)
  
----
+
  
 ##  Completed (Completely tested and working)
  
@@ -15,7 +15,7 @@
 | Enable Selective Data Exports | Exports only permitted fields with validation | Unit Testing | TC 7.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
 | Display patient history in the doctor portal | Retrieves patient case history with correct authorization and filtering | Unit Testing |TC 8.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
  
----
+
  
 ##  Completed (Has tests but needs more tests or fixes)
  
@@ -24,7 +24,7 @@
 | Allow editing within the doctor portal | Needs more coverage for audit logs, repeated edits, and edge cases | Unit Testing | TC 9.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
 | Provide Access to Emergency Contacts | Needs UI + integration test | Unit Testing | TC 10.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
  
----
+
  
 ##  Completed (Untestable)
  
@@ -32,7 +32,7 @@
 |---|---|---|
 | None | — | — |
  
----
+
  
 ##  Completed (Untested)
  
@@ -43,7 +43,7 @@
 | Show Triage Results Within 30 Seconds | Performance requirement requiring load testing |
 | Support Regional Skin Condition Customization | Need to perform UI test |
  
----
+
  
 ## Uncompleted
  
