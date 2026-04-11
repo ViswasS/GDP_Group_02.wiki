@@ -12,10 +12,8 @@
 | Maintain Session Security | Validates hashed passwords, tokens, and enforces role-based access | Unit Testing | TC 4.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
 | Dynamically adapt questionnaires | Generates correct follow-up questions based on prior answers | Unit Testing | TC 5.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
 | Provide Personalized Health Reports | Builds normalized patient report from AI output | Unit Testing | TC 6.1  https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
-| Enable Selective Data Exports | Exports only permitted fields with validation | Unit Testing | TC 7.1 
-https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
-| Display patient history in the doctor portal | Retrieves patient case history with correct authorization and filtering | Unit Testing | TC 8.1 
-https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
+| Enable Selective Data Exports | Exports only permitted fields with validation | Unit Testing | TC 7.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
+| Display patient history in the doctor portal | Retrieves patient case history with correct authorization and filtering | Unit Testing |TC 8.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
  
 ---
  
@@ -23,10 +21,8 @@ https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx 
  
 | Requirement | Test Case Description | Test Type | Test Source |
 |---|---|---|---|
-| Allow editing within the doctor portal | Needs more coverage for audit logs, repeated edits, and edge cases | Unit Testing | TC 9.1 
-https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
-| Provide Access to Emergency Contacts | Needs UI + integration test | Unit Testing | TC 10.1 
-https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
+| Allow editing within the doctor portal | Needs more coverage for audit logs, repeated edits, and edge cases | Unit Testing | TC 9.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
+| Provide Access to Emergency Contacts | Needs UI + integration test | Unit Testing | TC 10.1 https://github.com/ViswasS/GDP_Group_02/blob/main/EdgecareTestcasesupdated.xlsx |
  
 ---
  
